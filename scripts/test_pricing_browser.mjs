@@ -31,6 +31,8 @@ async function visit(app) {
   await selector.waitFor();
 }
 async function verify(app, region) {
+  // Comment NL: De blur-afhandeling herstelt ongeldige zoektekst op de volgende eventloop.
+  await page.waitForFunction(region => document.querySelector('input[role="combobox"]')?.value === region, region);
   assert.equal(await selector.inputValue(), region);
   for (const [plan, prices] of Object.entries(data.products[app])) {
     assert.equal(await page.locator(`[data-price-plan="${plan}"]`).textContent(), formatPrice(prices[region]));
@@ -50,9 +52,9 @@ try {
   }
   await visit('pulserecipes');
   await choose(selector, 'United States');
-  assert.match(await page.locator('[data-price-plan]').textContent(), /USD\s12\.99/);
+  assert.match(await page.locator('[data-price-plan]').textContent(), /USD\s5\.99/);
   await choose(selector, 'Albania');
-  assert.match(await page.locator('[data-price-plan]').textContent(), /USD\s14\.99/);
+  assert.match(await page.locator('[data-price-plan]').textContent(), /USD\s6\.99/);
   await page.reload();
   await selector.waitFor();
   await verify('pulserecipes', 'Albania');
@@ -77,7 +79,7 @@ try {
   await choose(second.getByLabel('App Store region', { exact: true }), 'Japan');
   await page.waitForFunction(() => document.querySelector('input[role="combobox"]').value === 'Japan');
   await verify('pulserecipes', 'Japan');
-  assert.match(await page.locator('[data-price-plan]').textContent(), /JPY\s2,000$/);
+  assert.match(await page.locator('[data-price-plan]').textContent(), /JPY\s1,000$/);
   await second.close();
 
   // Comment NL: Zoektekst filtert de opties zonder prijzen te wijzigen tot de gebruiker bevestigt.

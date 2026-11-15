@@ -1,5 +1,13 @@
 # Lokale controle van websiteclaims
 
+## PulseVinyl — aanvullende releasecontrole, 15 november 2026
+
+De [rechtstreeks opgehaalde Nederlandse App Store-listing](https://apps.apple.com/nl/app/pulse-vinyl/id6772808092?l=en-GB) toont versie 1.3.0 met publicatiedatum 9 november 2026; Kuno bevestigt in deze opdracht dat 1.3.0 beschikbaar is. De productpagina gebruikt nu de uitgebrachte ondersteuning voor losse vinyl-/cd-exemplaren, verzamelen zonder Apple Music, aangepaste artwork, discweergave en het delen van collectiefoto's/-video's. De ontbrekende changelogitems 1.2.2 en 1.0.1 zijn toegevoegd; de eerste release is gecorrigeerd naar 23 juni 2026. Broncode is uitsluitend gelezen, niet aangepast of gebouwd.
+
+Release Radar mag op basis van de openbare featurebeschrijving en 1.2.2-releasenotities recente/aankomende muziek en geplande releasemeldingen benoemen. Muziekreleasedatums blijven uitdrukkelijk losstaan van fysieke persingen en winkelvoorraad. De eerdere verplichte neutrale Radar-zin hieronder is hiermee voor PulseVinyl vervangen. Basiswaardes/Radar worden geen exclusief Pro-voordeel; er zijn geen nieuwe exacte free-limieten, proefperiodes of uitgebreide Pro-claims toegevoegd.
+
+De prijsverificatie en herhaalbare bron staan in [PRICING.md](PRICING.md#pulsevinyl-refresh--15-november-2026). De onderstaande oorspronkelijke audit blijft historische context.
+
 ## Scope en bewijs
 
 Deze wijziging gebruikt het aangeleverde bestand dat begint met “Werk uitsluitend in het websiteproject”. Alleen het websiteproject is aangepast. Appcode is niet geopend of gewijzigd. Er is niets gecommit, gepusht of gedeployd.

@@ -1,0 +1,3686 @@
+{
+  "appId": "6751821638",
+  "verifiedAt": "2026-11-15",
+  "productNames": {
+    "monthly": "FX monthly Pro",
+    "yearly": "FX Yearly Pro",
+    "lifetime": "FX Lifetime Access"
+  },
+  "regions": {
+    "Afghanistan": {
+      "storefront": "af",
+      "url": "https://apps.apple.com/af/app/id6751821638?l=en-GB",
+      "prices": {
+        "yearly": {
+          "currency": "USD",
+          "price": "44.99",
+          "displayPrice": "USD 44.99"
+        },
+        "monthly": {
+          "currency": "USD",
+          "price": "5.99",
+          "displayPrice": "USD 5.99"
+        },
+        "lifetime": {
+          "currency": "USD",
+          "price": "99.99",
+          "displayPrice": "USD 99.99"
+        }
+      }
+    },
+    "Albania": {
+      "storefront": "al",
+      "url": "https://apps.apple.com/al/app/id6751821638?l=en-GB",
+      "prices": {
+        "yearly": {
+          "currency": "USD",
+          "price": "49.99",
+          "displayPrice": "USD 49.99"
+        },
+        "monthly": {
+          "currency": "USD",
+          "price": "6.99",
+          "displayPrice": "USD 6.99"
+        },
+        "lifetime": {
+          "currency": "USD",
+          "price": "119.99",
+          "displayPrice": "USD 119.99"
+        }
+      }
+    },
+    "Algeria": {
+      "storefront": "dz",
+      "url": "https://apps.apple.com/dz/app/id6751821638?l=en-GB",
+      "prices": {
+        "yearly": {
+          "currency": "USD",
+          "price": "44.99",
+          "displayPrice": "$44.99"
+        },
+        "monthly": {
+          "currency": "USD",
+          "price": "5.99",
+          "displayPrice": "$5.99"
+        },
+        "lifetime": {
+          "currency": "USD",
+          "price": "99.99",
+          "displayPrice": "$99.99"
+        }
+      }
+    },
+    "Angola": {
+      "storefront": "ao",
+      "url": "https://apps.apple.com/ao/app/id6751821638?l=en-GB",
+      "prices": {
+        "yearly": {
+          "currency": "USD",
+          "price": "44.99",
+          "displayPrice": "USD 44.99"
+        },
+        "monthly": {
+          "currency": "USD",
+          "price": "5.99",
+          "displayPrice": "USD 5.99"
+        },
+        "lifetime": {
+          "currency": "USD",
+          "price": "99.99",
+          "displayPrice": "USD 99.99"
+        }
+      }
+    },
+    "Anguilla": {
+      "storefront": "ai",
+      "url": "https://apps.apple.com/ai/app/id6751821638?l=en-GB",
+      "prices": {
+        "yearly": {
+          "currency": "USD",
+          "price": "44.99",
+          "displayPrice": "USD 44.99"
+        },
+        "monthly": {
+          "currency": "USD",
+          "price": "5.99",
+          "displayPrice": "USD 5.99"
+        },
+        "lifetime": {
+          "currency": "USD",
+          "price": "99.99",
+          "displayPrice": "USD 99.99"
+        }
+      }
+    },
+    "Antigua and Barbuda": {
+      "storefront": "ag",
+      "url": "https://apps.apple.com/ag/app/id6751821638?l=en-GB",
+      "prices": {
+        "yearly": {
+          "currency": "USD",
+          "price": "44.99",
+          "displayPrice": "USD 44.99"
+        },
+        "monthly": {
+          "currency": "USD",
+          "price": "5.99",
+          "displayPrice": "USD 5.99"
+        },
+        "lifetime": {
+          "currency": "USD",
+          "price": "99.99",
+          "displayPrice": "USD 99.99"
+        }
+      }
+    },
+    "Argentina": {
+      "storefront": "ar",
+      "url": "https://apps.apple.com/ar/app/id6751821638?l=en-GB",
+      "prices": {
+        "yearly": {
+          "currency": "USD",
+          "price": "44.99",
+          "displayPrice": "USD 44.99"
+        },
+        "monthly": {
+          "currency": "USD",
+          "price": "5.99",
+          "displayPrice": "USD 5.99"
+        },
+        "lifetime": {
+          "currency": "USD",
+          "price": "99.99",
+          "displayPrice": "USD 99.99"
+        }
+      }
+    },
+    "Armenia": {
+      "storefront": "am",
+      "url": "https://apps.apple.com/am/app/id6751821638?l=en-GB",
+      "prices": {
+        "yearly": {
+          "currency": "USD",
+          "price": "49.99",
+          "displayPrice": "USD 49.99"
+        },
+        "monthly": {
+          "currency": "USD",
+          "price": "6.99",
+          "displayPrice": "USD 6.99"
+        },
+        "lifetime": {
+          "currency": "USD",
+          "price": "119.99",
+          "displayPrice": "USD 119.99"
+        }
+      }
+    },
+    "Australia": {
+      "storefront": "au",
+      "url": "https://apps.apple.com/au/app/id6751821638?l=en-GB",
+      "prices": {
+        "yearly": {
+          "currency": "AUD",
+          "price": "69.99",
+          "displayPrice": "$69.99"
+        },
+        "monthly": {
+          "currency": "AUD",
+          "price": "9.99",
+          "displayPrice": "$9.99"
+        },
+        "lifetime": {
+          "currency": "AUD",
+          "price": "149.99",
+          "displayPrice": "$149.99"
+        }
+      }
+    },
+    "Austria": {
+      "storefront": "at",
+      "url": "https://apps.apple.com/at/app/id6751821638?l=en-GB",
+      "prices": {
+        "yearly": {
+          "currency": "EUR",
+          "price": "49.99",
+          "displayPrice": "49,99 €"
+        },
+        "monthly": {
+          "currency": "EUR",
+          "price": "6.99",
+          "displayPrice": "6,99 €"
+        },
+        "lifetime": {
+          "currency": "EUR",
+          "price": "109.99",
+          "displayPrice": "109,99 €"
+        }
+      }
+    },
+    "Azerbaijan": {
+      "storefront": "az",
+      "url": "https://apps.apple.com/az/app/id6751821638?l=en-GB",
+      "prices": {
+        "yearly": {
+          "currency": "USD",
+          "price": "49.99",
+          "displayPrice": "USD 49.99"
+        },
+        "monthly": {
+          "currency": "USD",
+          "price": "6.99",
+          "displayPrice": "USD 6.99"
+        },
+        "lifetime": {
+          "currency": "USD",
+          "price": "119.99",
+          "displayPrice": "USD 119.99"
+        }
+      }
+    },
+    "Bahamas": {
+      "storefront": "bs",
+      "url": "https://apps.apple.com/bs/app/id6751821638?l=en-GB",
+      "prices": {
+        "yearly": {
+          "currency": "USD",
+          "price": "49.99",
+          "displayPrice": "USD 49.99"
+        },
+        "monthly": {
+          "currency": "USD",
+          "price": "6.99",
+          "displayPrice": "USD 6.99"
+        },
+        "lifetime": {
+          "currency": "USD",
+          "price": "99.99",
+          "displayPrice": "USD 99.99"
+        }
+      }
+    },
+    "Bahrain": {
+      "storefront": "bh",
+      "url": "https://apps.apple.com/bh/app/id6751821638?l=en-GB",
+      "prices": {
+        "yearly": {
+          "currency": "USD",
+          "price": "49.99",
+          "displayPrice": "$49.99"
+        },
+        "monthly": {
+          "currency": "USD",
+          "price": "6.99",
+          "displayPrice": "$6.99"
+        },
+        "lifetime": {
+          "currency": "USD",
+          "price": "99.99",
+          "displayPrice": "$99.99"
+        }
+      }
+    },
+    "Barbados": {
+      "storefront": "bb",
+      "url": "https://apps.apple.com/bb/app/id6751821638?l=en-GB",
+      "prices": {
+        "yearly": {
+          "currency": "USD",
+          "price": "49.99",
+          "displayPrice": "USD 49.99"
+        },
+        "monthly": {
+          "currency": "USD",
+          "price": "6.99",
+          "displayPrice": "USD 6.99"
+        },
+        "lifetime": {
+          "currency": "USD",
+          "price": "119.99",
+          "displayPrice": "USD 119.99"
+        }
+      }
+    },
+    "Belarus": {
+      "storefront": "by",
+      "url": "https://apps.apple.com/by/app/id6751821638?l=en-GB",
+      "prices": {
+        "yearly": {
+          "currency": "USD",
+          "price": "49.99",
+          "displayPrice": "USD 49.99"
+        },
+        "monthly": {
+          "currency": "USD",
+          "price": "6.99",
+          "displayPrice": "USD 6.99"
+        },
+        "lifetime": {
+          "currency": "USD",
+          "price": "119.99",
+          "displayPrice": "USD 119.99"
+        }
+      }
+    },
+    "Belgium": {
+      "storefront": "be",
+      "url": "https://apps.apple.com/be/app/id6751821638?l=en-GB",
+      "prices": {
+        "yearly": {
+          "currency": "EUR",
+          "price": "49.99",
+          "displayPrice": "49,99 €"
+        },
+        "monthly": {
+          "currency": "EUR",
+          "price": "6.99",
+          "displayPrice": "6,99 €"
+        },
+        "lifetime": {
+          "currency": "EUR",
+          "price": "109.99",
+          "displayPrice": "109,99 €"
+        }
+      }
+    },
+    "Belize": {
+      "storefront": "bz",
+      "url": "https://apps.apple.com/bz/app/id6751821638?l=en-GB",
+      "prices": {
+        "yearly": {
+          "currency": "USD",
+          "price": "44.99",
+          "displayPrice": "USD 44.99"
+        },
+        "monthly": {
+          "currency": "USD",
+          "price": "5.99",
+          "displayPrice": "USD 5.99"
+        },
+        "lifetime": {
+          "currency": "USD",
+          "price": "99.99",
+          "displayPrice": "USD 99.99"
+        }
+      }
+    },
+    "Benin": {
+      "storefront": "bj",
+      "url": "https://apps.apple.com/bj/app/id6751821638",
+      "prices": {
+        "yearly": {
+          "currency": "USD",
+          "price": "49.99",
+          "displayPrice": "USD 49.99"
+        },
+        "monthly": {
+          "currency": "USD",
+          "price": "6.99",
+          "displayPrice": "USD 6.99"
+        },
+        "lifetime": {
+          "currency": "USD",
+          "price": "119.99",
+          "displayPrice": "USD 119.99"
+        }
+      }
+    },
+    "Bermuda": {
+      "storefront": "bm",
+      "url": "https://apps.apple.com/bm/app/id6751821638?l=en-GB",
+      "prices": {
+        "yearly": {
+          "currency": "USD",
+          "price": "44.99",
+          "displayPrice": "USD 44.99"
+        },
+        "monthly": {
+          "currency": "USD",
+          "price": "5.99",
+          "displayPrice": "USD 5.99"
+        },
+        "lifetime": {
+          "currency": "USD",
+          "price": "99.99",
+          "displayPrice": "USD 99.99"
+        }
+      }
+    },
+    "Bhutan": {
+      "storefront": "bt",
+      "url": "https://apps.apple.com/bt/app/id6751821638?l=en-GB",
+      "prices": {
+        "yearly": {
+          "currency": "USD",
+          "price": "44.99",
+          "displayPrice": "USD 44.99"
+        },
+        "monthly": {
+          "currency": "USD",
+          "price": "5.99",
+          "displayPrice": "USD 5.99"
+        },
+        "lifetime": {
+          "currency": "USD",
+          "price": "99.99",
+          "displayPrice": "USD 99.99"
+        }
+      }
+    },
+    "Bolivia": {
+      "storefront": "bo",
+      "url": "https://apps.apple.com/bo/app/id6751821638?l=en-GB",
+      "prices": {
+        "yearly": {
+          "currency": "USD",
+          "price": "44.99",
+          "displayPrice": "USD 44.99"
+        },
+        "monthly": {
+          "currency": "USD",
+          "price": "5.99",
+          "displayPrice": "USD 5.99"
+        },
+        "lifetime": {
+          "currency": "USD",
+          "price": "99.99",
+          "displayPrice": "USD 99.99"
+        }
+      }
+    },
+    "Bosnia and Herzegovina": {
+      "storefront": "ba",
+      "url": "https://apps.apple.com/ba/app/id6751821638?l=en-GB",
+      "prices": {
+        "yearly": {
+          "currency": "EUR",
+          "price": "49.99",
+          "displayPrice": "49,99 €"
+        },
+        "monthly": {
+          "currency": "EUR",
+          "price": "6.99",
+          "displayPrice": "6,99 €"
+        },
+        "lifetime": {
+          "currency": "EUR",
+          "price": "109.99",
+          "displayPrice": "109,99 €"
+        }
+      }
+    },
+    "Botswana": {
+      "storefront": "bw",
+      "url": "https://apps.apple.com/bw/app/id6751821638?l=en-GB",
+      "prices": {
+        "yearly": {
+          "currency": "USD",
+          "price": "44.99",
+          "displayPrice": "USD 44.99"
+        },
+        "monthly": {
+          "currency": "USD",
+          "price": "5.99",
+          "displayPrice": "USD 5.99"
+        },
+        "lifetime": {
+          "currency": "USD",
+          "price": "99.99",
+          "displayPrice": "USD 99.99"
+        }
+      }
+    },
+    "Brazil": {
+      "storefront": "br",
+      "url": "https://apps.apple.com/br/app/id6751821638?l=en-GB",
+      "prices": {
+        "yearly": {
+          "currency": "BRL",
+          "price": "299.90",
+          "displayPrice": "R$ 299,90"
+        },
+        "monthly": {
+          "currency": "BRL",
+          "price": "39.90",
+          "displayPrice": "R$ 39,90"
+        },
+        "lifetime": {
+          "currency": "BRL",
+          "price": "599.9",
+          "displayPrice": "R$ 599,90"
+        }
+      }
+    },
+    "British Virgin Islands": {
+      "storefront": "vg",
+      "url": "https://apps.apple.com/vg/app/id6751821638?l=en-GB",
+      "prices": {
+        "yearly": {
+          "currency": "USD",
+          "price": "44.99",
+          "displayPrice": "USD 44.99"
+        },
+        "monthly": {
+          "currency": "USD",
+          "price": "5.99",
+          "displayPrice": "USD 5.99"
+        },
+        "lifetime": {
+          "currency": "USD",
+          "price": "99.99",
+          "displayPrice": "USD 99.99"
+        }
+      }
+    },
+    "Brunei": {
+      "storefront": "bn",
+      "url": "https://apps.apple.com/bn/app/id6751821638?l=en-GB",
+      "prices": {
+        "yearly": {
+          "currency": "USD",
+          "price": "44.99",
+          "displayPrice": "USD 44.99"
+        },
+        "monthly": {
+          "currency": "USD",
+          "price": "5.99",
+          "displayPrice": "USD 5.99"
+        },
+        "lifetime": {
+          "currency": "USD",
+          "price": "99.99",
+          "displayPrice": "USD 99.99"
+        }
+      }
+    },
+    "Bulgaria": {
+      "storefront": "bg",
+      "url": "https://apps.apple.com/bg/app/id6751821638?l=en-GB",
+      "prices": {
+        "yearly": {
+          "currency": "EUR",
+          "price": "49.99",
+          "displayPrice": "49,99 €"
+        },
+        "monthly": {
+          "currency": "EUR",
+          "price": "6.99",
+          "displayPrice": "6,99 €"
+        },
+        "lifetime": {
+          "currency": "EUR",
+          "price": "109.99",
+          "displayPrice": "109,99 €"
+        }
+      }
+    },
+    "Burkina Faso": {
+      "storefront": "bf",
+      "url": "https://apps.apple.com/bf/app/id6751821638",
+      "prices": {
+        "yearly": {
+          "currency": "USD",
+          "price": "44.99",
+          "displayPrice": "USD 44.99"
+        },
+        "monthly": {
+          "currency": "USD",
+          "price": "5.99",
+          "displayPrice": "USD 5.99"
+        },
+        "lifetime": {
+          "currency": "USD",
+          "price": "99.99",
+          "displayPrice": "USD 99.99"
+        }
+      }
+    },
+    "Cambodia": {
+      "storefront": "kh",
+      "url": "https://apps.apple.com/kh/app/id6751821638?l=en-GB",
+      "prices": {
+        "yearly": {
+          "currency": "USD",
+          "price": "49.99",
+          "displayPrice": "USD 49.99"
+        },
+        "monthly": {
+          "currency": "USD",
+          "price": "6.99",
+          "displayPrice": "USD 6.99"
+        },
+        "lifetime": {
+          "currency": "USD",
+          "price": "99.99",
+          "displayPrice": "USD 99.99"
+        }
+      }
+    },
+    "Cameroon": {
+      "storefront": "cm",
+      "url": "https://apps.apple.com/cm/app/id6751821638?l=en-GB",
+      "prices": {
+        "yearly": {
+          "currency": "USD",
+          "price": "49.99",
+          "displayPrice": "US$49.99"
+        },
+        "monthly": {
+          "currency": "USD",
+          "price": "6.99",
+          "displayPrice": "US$6.99"
+        },
+        "lifetime": {
+          "currency": "USD",
+          "price": "119.99",
+          "displayPrice": "US$119.99"
+        }
+      }
+    },
+    "Canada": {
+      "storefront": "ca",
+      "url": "https://apps.apple.com/ca/app/id6751821638?l=en-GB",
+      "prices": {
+        "yearly": {
+          "currency": "CAD",
+          "price": "59.99",
+          "displayPrice": "$59.99"
+        },
+        "monthly": {
+          "currency": "CAD",
+          "price": "7.99",
+          "displayPrice": "$7.99"
+        },
+        "lifetime": {
+          "currency": "CAD",
+          "price": "129.99",
+          "displayPrice": "$129.99"
+        }
+      }
+    },
+    "Cape Verde": {
+      "storefront": "cv",
+      "url": "https://apps.apple.com/cv/app/id6751821638?l=en-GB",
+      "prices": {
+        "yearly": {
+          "currency": "USD",
+          "price": "44.99",
+          "displayPrice": "USD 44.99"
+        },
+        "monthly": {
+          "currency": "USD",
+          "price": "5.99",
+          "displayPrice": "USD 5.99"
+        },
+        "lifetime": {
+          "currency": "USD",
+          "price": "99.99",
+          "displayPrice": "USD 99.99"
+        }
+      }
+    },
+    "Cayman Islands": {
+      "storefront": "ky",
+      "url": "https://apps.apple.com/ky/app/id6751821638?l=en-GB",
+      "prices": {
+        "lifetime": {
+          "currency": "USD",
+          "price": "99.99",
+          "displayPrice": "USD 99.99"
+        },
+        "monthly": {
+          "currency": "USD",
+          "price": "5.99",
+          "displayPrice": "USD 5.99"
+        },
+        "yearly": {
+          "currency": "USD",
+          "price": "44.99",
+          "displayPrice": "USD 44.99"
+        }
+      }
+    },
+    "Chad": {
+      "storefront": "td",
+      "url": "https://apps.apple.com/td/app/id6751821638?l=en-GB",
+      "prices": {
+        "yearly": {
+          "currency": "USD",
+          "price": "44.99",
+          "displayPrice": "USD 44.99"
+        },
+        "monthly": {
+          "currency": "USD",
+          "price": "5.99",
+          "displayPrice": "USD 5.99"
+        },
+        "lifetime": {
+          "currency": "USD",
+          "price": "99.99",
+          "displayPrice": "USD 99.99"
+        }
+      }
+    },
+    "Chile": {
+      "storefront": "cl",
+      "url": "https://apps.apple.com/cl/app/id6751821638?l=en-GB",
+      "prices": {
+        "yearly": {
+          "currency": "CLP",
+          "price": "49990.00",
+          "displayPrice": "$49.990"
+        },
+        "monthly": {
+          "currency": "CLP",
+          "price": "6990.00",
+          "displayPrice": "$6.990"
+        },
+        "lifetime": {
+          "currency": "CLP",
+          "price": "99990",
+          "displayPrice": "$99.990"
+        }
+      }
+    },
+    "China mainland": {
+      "storefront": "cn",
+      "url": "https://apps.apple.com/cn/app/id6751821638?l=en-GB",
+      "prices": {
+        "yearly": {
+          "currency": "CNY",
+          "price": "298.00",
+          "displayPrice": "¥298.00"
+        },
+        "monthly": {
+          "currency": "CNY",
+          "price": "38.00",
+          "displayPrice": "¥38.00"
+        },
+        "lifetime": {
+          "currency": "CNY",
+          "price": "698.0",
+          "displayPrice": "¥698.00"
+        }
+      }
+    },
+    "Colombia": {
+      "storefront": "co",
+      "url": "https://apps.apple.com/co/app/id6751821638?l=en-GB",
+      "prices": {
+        "yearly": {
+          "currency": "COP",
+          "price": "199900.00",
+          "displayPrice": "$ 199.900,00"
+        },
+        "monthly": {
+          "currency": "COP",
+          "price": "29900.00",
+          "displayPrice": "$ 29.900,00"
+        },
+        "lifetime": {
+          "currency": "COP",
+          "price": "499900.0",
+          "displayPrice": "$ 499.900,00"
+        }
+      }
+    },
+    "Congo, Democratic Republic of the": {
+      "storefront": "cd",
+      "url": "https://apps.apple.com/cd/app/id6751821638",
+      "prices": {
+        "yearly": {
+          "currency": "USD",
+          "price": "44.99",
+          "displayPrice": "USD 44.99"
+        },
+        "monthly": {
+          "currency": "USD",
+          "price": "5.99",
+          "displayPrice": "USD 5.99"
+        },
+        "lifetime": {
+          "currency": "USD",
+          "price": "99.99",
+          "displayPrice": "USD 99.99"
+        }
+      }
+    },
+    "Congo, Republic of the": {
+      "storefront": "cg",
+      "url": "https://apps.apple.com/cg/app/id6751821638?l=en-GB",
+      "prices": {
+        "yearly": {
+          "currency": "USD",
+          "price": "49.99",
+          "displayPrice": "USD 49.99"
+        },
+        "monthly": {
+          "currency": "USD",
+          "price": "6.99",
+          "displayPrice": "USD 6.99"
+        },
+        "lifetime": {
+          "currency": "USD",
+          "price": "119.99",
+          "displayPrice": "USD 119.99"
+        }
+      }
+    },
+    "Costa Rica": {
+      "storefront": "cr",
+      "url": "https://apps.apple.com/cr/app/id6751821638?l=en-GB",
+      "prices": {
+        "yearly": {
+          "currency": "USD",
+          "price": "44.99",
+          "displayPrice": "USD 44.99"
+        },
+        "monthly": {
+          "currency": "USD",
+          "price": "5.99",
+          "displayPrice": "USD 5.99"
+        },
+        "lifetime": {
+          "currency": "USD",
+          "price": "99.99",
+          "displayPrice": "USD 99.99"
+        }
+      }
+    },
+    "Croatia": {
+      "storefront": "hr",
+      "url": "https://apps.apple.com/hr/app/id6751821638?l=en-GB",
+      "prices": {
+        "yearly": {
+          "currency": "EUR",
+          "price": "49.99",
+          "displayPrice": "49,99 €"
+        },
+        "monthly": {
+          "currency": "EUR",
+          "price": "6.99",
+          "displayPrice": "6,99 €"
+        },
+        "lifetime": {
+          "currency": "EUR",
+          "price": "109.99",
+          "displayPrice": "109,99 €"
+        }
+      }
+    },
+    "Cyprus": {
+      "storefront": "cy",
+      "url": "https://apps.apple.com/cy/app/id6751821638?l=en-GB",
+      "prices": {
+        "yearly": {
+          "currency": "EUR",
+          "price": "49.99",
+          "displayPrice": "49,99 €"
+        },
+        "monthly": {
+          "currency": "EUR",
+          "price": "6.99",
+          "displayPrice": "6,99 €"
+        },
+        "lifetime": {
+          "currency": "EUR",
+          "price": "109.99",
+          "displayPrice": "109,99 €"
+        }
+      }
+    },
+    "Czech Republic": {
+      "storefront": "cz",
+      "url": "https://apps.apple.com/cz/app/id6751821638?l=en-GB",
+      "prices": {
+        "yearly": {
+          "currency": "CZK",
+          "price": "1190.00",
+          "displayPrice": "1 190,00 Kč"
+        },
+        "monthly": {
+          "currency": "CZK",
+          "price": "149.00",
+          "displayPrice": "149,00 Kč"
+        },
+        "lifetime": {
+          "currency": "CZK",
+          "price": "2790.0",
+          "displayPrice": "2 790,00 Kč"
+        }
+      }
+    },
+    "Côte d’Ivoire": {
+      "storefront": "ci",
+      "url": "https://apps.apple.com/ci/app/id6751821638?l=en-GB",
+      "prices": {
+        "yearly": {
+          "currency": "USD",
+          "price": "49.99",
+          "displayPrice": "$49.99"
+        },
+        "monthly": {
+          "currency": "USD",
+          "price": "6.99",
+          "displayPrice": "$6.99"
+        },
+        "lifetime": {
+          "currency": "USD",
+          "price": "119.99",
+          "displayPrice": "$119.99"
+        }
+      }
+    },
+    "Denmark": {
+      "storefront": "dk",
+      "url": "https://apps.apple.com/dk/app/id6751821638?l=en-GB",
+      "prices": {
+        "yearly": {
+          "currency": "DKK",
+          "price": "399.00",
+          "displayPrice": "399,00 kr"
+        },
+        "monthly": {
+          "currency": "DKK",
+          "price": "49.00",
+          "displayPrice": "49,00 kr"
+        },
+        "lifetime": {
+          "currency": "DKK",
+          "price": "899.0",
+          "displayPrice": "899,00 kr"
+        }
+      }
+    },
+    "Dominica": {
+      "storefront": "dm",
+      "url": "https://apps.apple.com/dm/app/id6751821638?l=en-GB",
+      "prices": {
+        "yearly": {
+          "currency": "USD",
+          "price": "44.99",
+          "displayPrice": "USD 44.99"
+        },
+        "monthly": {
+          "currency": "USD",
+          "price": "5.99",
+          "displayPrice": "USD 5.99"
+        },
+        "lifetime": {
+          "currency": "USD",
+          "price": "99.99",
+          "displayPrice": "USD 99.99"
+        }
+      }
+    },
+    "Dominican Republic": {
+      "storefront": "do",
+      "url": "https://apps.apple.com/do/app/id6751821638?l=en-GB",
+      "prices": {
+        "yearly": {
+          "currency": "USD",
+          "price": "44.99",
+          "displayPrice": "USD 44.99"
+        },
+        "monthly": {
+          "currency": "USD",
+          "price": "5.99",
+          "displayPrice": "USD 5.99"
+        },
+        "lifetime": {
+          "currency": "USD",
+          "price": "99.99",
+          "displayPrice": "USD 99.99"
+        }
+      }
+    },
+    "Ecuador": {
+      "storefront": "ec",
+      "url": "https://apps.apple.com/ec/app/id6751821638?l=en-GB",
+      "prices": {
+        "yearly": {
+          "currency": "USD",
+          "price": "44.99",
+          "displayPrice": "USD 44.99"
+        },
+        "monthly": {
+          "currency": "USD",
+          "price": "5.99",
+          "displayPrice": "USD 5.99"
+        },
+        "lifetime": {
+          "currency": "USD",
+          "price": "99.99",
+          "displayPrice": "USD 99.99"
+        }
+      }
+    },
+    "Egypt": {
+      "storefront": "eg",
+      "url": "https://apps.apple.com/eg/app/id6751821638?l=en-GB",
+      "prices": {
+        "yearly": {
+          "currency": "EGP",
+          "price": "2499.99",
+          "displayPrice": "EGP 2,499.99"
+        },
+        "monthly": {
+          "currency": "EGP",
+          "price": "299.99",
+          "displayPrice": "EGP 299.99"
+        },
+        "lifetime": {
+          "currency": "EGP",
+          "price": "4999.99",
+          "displayPrice": "EGP 4,999.99"
+        }
+      }
+    },
+    "El Salvador": {
+      "storefront": "sv",
+      "url": "https://apps.apple.com/sv/app/id6751821638?l=en-GB",
+      "prices": {
+        "yearly": {
+          "currency": "USD",
+          "price": "44.99",
+          "displayPrice": "USD 44.99"
+        },
+        "monthly": {
+          "currency": "USD",
+          "price": "5.99",
+          "displayPrice": "USD 5.99"
+        },
+        "lifetime": {
+          "currency": "USD",
+          "price": "99.99",
+          "displayPrice": "USD 99.99"
+        }
+      }
+    },
+    "Estonia": {
+      "storefront": "ee",
+      "url": "https://apps.apple.com/ee/app/id6751821638",
+      "prices": {
+        "yearly": {
+          "currency": "EUR",
+          "price": "49.99",
+          "displayPrice": "49,99 €"
+        },
+        "monthly": {
+          "currency": "EUR",
+          "price": "6.99",
+          "displayPrice": "6,99 €"
+        },
+        "lifetime": {
+          "currency": "EUR",
+          "price": "109.99",
+          "displayPrice": "109,99 €"
+        }
+      }
+    },
+    "Eswatini": {
+      "storefront": "sz",
+      "url": "https://apps.apple.com/sz/app/id6751821638",
+      "prices": {
+        "yearly": {
+          "currency": "USD",
+          "price": "44.99",
+          "displayPrice": "USD 44.99"
+        },
+        "monthly": {
+          "currency": "USD",
+          "price": "5.99",
+          "displayPrice": "USD 5.99"
+        },
+        "lifetime": {
+          "currency": "USD",
+          "price": "99.99",
+          "displayPrice": "USD 99.99"
+        }
+      }
+    },
+    "Fiji": {
+      "storefront": "fj",
+      "url": "https://apps.apple.com/fj/app/id6751821638",
+      "prices": {
+        "yearly": {
+          "currency": "USD",
+          "price": "44.99",
+          "displayPrice": "USD 44.99"
+        },
+        "monthly": {
+          "currency": "USD",
+          "price": "5.99",
+          "displayPrice": "USD 5.99"
+        },
+        "lifetime": {
+          "currency": "USD",
+          "price": "99.99",
+          "displayPrice": "USD 99.99"
+        }
+      }
+    },
+    "Finland": {
+      "storefront": "fi",
+      "url": "https://apps.apple.com/fi/app/id6751821638",
+      "prices": {
+        "yearly": {
+          "currency": "EUR",
+          "price": "49.99",
+          "displayPrice": "49,99 €"
+        },
+        "monthly": {
+          "currency": "EUR",
+          "price": "6.99",
+          "displayPrice": "6,99 €"
+        },
+        "lifetime": {
+          "currency": "EUR",
+          "price": "109.99",
+          "displayPrice": "109,99 €"
+        }
+      }
+    },
+    "France": {
+      "storefront": "fr",
+      "url": "https://apps.apple.com/fr/app/id6751821638",
+      "prices": {
+        "yearly": {
+          "currency": "EUR",
+          "price": "49.99",
+          "displayPrice": "49,99 €"
+        },
+        "monthly": {
+          "currency": "EUR",
+          "price": "6.99",
+          "displayPrice": "6,99 €"
+        },
+        "lifetime": {
+          "currency": "EUR",
+          "price": "109.99",
+          "displayPrice": "109,99 €"
+        }
+      }
+    },
+    "Gabon": {
+      "storefront": "ga",
+      "url": "https://apps.apple.com/ga/app/id6751821638",
+      "prices": {
+        "yearly": {
+          "currency": "USD",
+          "price": "44.99",
+          "displayPrice": "USD 44.99"
+        },
+        "monthly": {
+          "currency": "USD",
+          "price": "5.99",
+          "displayPrice": "USD 5.99"
+        },
+        "lifetime": {
+          "currency": "USD",
+          "price": "99.99",
+          "displayPrice": "USD 99.99"
+        }
+      }
+    },
+    "Gambia": {
+      "storefront": "gm",
+      "url": "https://apps.apple.com/gm/app/id6751821638",
+      "prices": {
+        "yearly": {
+          "currency": "USD",
+          "price": "44.99",
+          "displayPrice": "USD 44.99"
+        },
+        "monthly": {
+          "currency": "USD",
+          "price": "5.99",
+          "displayPrice": "USD 5.99"
+        },
+        "lifetime": {
+          "currency": "USD",
+          "price": "99.99",
+          "displayPrice": "USD 99.99"
+        }
+      }
+    },
+    "Georgia": {
+      "storefront": "ge",
+      "url": "https://apps.apple.com/ge/app/id6751821638",
+      "prices": {
+        "yearly": {
+          "currency": "USD",
+          "price": "49.99",
+          "displayPrice": "USD 49.99"
+        },
+        "monthly": {
+          "currency": "USD",
+          "price": "6.99",
+          "displayPrice": "USD 6.99"
+        },
+        "lifetime": {
+          "currency": "USD",
+          "price": "119.99",
+          "displayPrice": "USD 119.99"
+        }
+      }
+    },
+    "Germany": {
+      "storefront": "de",
+      "url": "https://apps.apple.com/de/app/id6751821638",
+      "prices": {
+        "yearly": {
+          "currency": "EUR",
+          "price": "49.99",
+          "displayPrice": "49,99 €"
+        },
+        "monthly": {
+          "currency": "EUR",
+          "price": "6.99",
+          "displayPrice": "6,99 €"
+        },
+        "lifetime": {
+          "currency": "EUR",
+          "price": "109.99",
+          "displayPrice": "109,99 €"
+        }
+      }
+    },
+    "Ghana": {
+      "storefront": "gh",
+      "url": "https://apps.apple.com/gh/app/id6751821638",
+      "prices": {
+        "yearly": {
+          "currency": "USD",
+          "price": "49.99",
+          "displayPrice": "USD 49.99"
+        },
+        "monthly": {
+          "currency": "USD",
+          "price": "6.99",
+          "displayPrice": "USD 6.99"
+        },
+        "lifetime": {
+          "currency": "USD",
+          "price": "119.99",
+          "displayPrice": "USD 119.99"
+        }
+      }
+    },
+    "Greece": {
+      "storefront": "gr",
+      "url": "https://apps.apple.com/gr/app/id6751821638",
+      "prices": {
+        "yearly": {
+          "currency": "EUR",
+          "price": "49.99",
+          "displayPrice": "49,99 €"
+        },
+        "monthly": {
+          "currency": "EUR",
+          "price": "6.99",
+          "displayPrice": "6,99 €"
+        },
+        "lifetime": {
+          "currency": "EUR",
+          "price": "109.99",
+          "displayPrice": "109,99 €"
+        }
+      }
+    },
+    "Grenada": {
+      "storefront": "gd",
+      "url": "https://apps.apple.com/gd/app/id6751821638",
+      "prices": {
+        "yearly": {
+          "currency": "USD",
+          "price": "44.99",
+          "displayPrice": "USD 44.99"
+        },
+        "monthly": {
+          "currency": "USD",
+          "price": "5.99",
+          "displayPrice": "USD 5.99"
+        },
+        "lifetime": {
+          "currency": "USD",
+          "price": "99.99",
+          "displayPrice": "USD 99.99"
+        }
+      }
+    },
+    "Guatemala": {
+      "storefront": "gt",
+      "url": "https://apps.apple.com/gt/app/id6751821638",
+      "prices": {
+        "yearly": {
+          "currency": "USD",
+          "price": "44.99",
+          "displayPrice": "USD 44.99"
+        },
+        "monthly": {
+          "currency": "USD",
+          "price": "5.99",
+          "displayPrice": "USD 5.99"
+        },
+        "lifetime": {
+          "currency": "USD",
+          "price": "99.99",
+          "displayPrice": "USD 99.99"
+        }
+      }
+    },
+    "Guinea-Bissau": {
+      "storefront": "gw",
+      "url": "https://apps.apple.com/gw/app/id6751821638",
+      "prices": {
+        "yearly": {
+          "currency": "USD",
+          "price": "44.99",
+          "displayPrice": "USD 44.99"
+        },
+        "monthly": {
+          "currency": "USD",
+          "price": "5.99",
+          "displayPrice": "USD 5.99"
+        },
+        "lifetime": {
+          "currency": "USD",
+          "price": "99.99",
+          "displayPrice": "USD 99.99"
+        }
+      }
+    },
+    "Guyana": {
+      "storefront": "gy",
+      "url": "https://apps.apple.com/gy/app/id6751821638?l=en-GB",
+      "prices": {
+        "yearly": {
+          "currency": "USD",
+          "price": "44.99",
+          "displayPrice": "USD 44.99"
+        },
+        "monthly": {
+          "currency": "USD",
+          "price": "5.99",
+          "displayPrice": "USD 5.99"
+        },
+        "lifetime": {
+          "currency": "USD",
+          "price": "99.99",
+          "displayPrice": "USD 99.99"
+        }
+      }
+    },
+    "Honduras": {
+      "storefront": "hn",
+      "url": "https://apps.apple.com/hn/app/id6751821638",
+      "prices": {
+        "yearly": {
+          "currency": "USD",
+          "price": "44.99",
+          "displayPrice": "USD 44.99"
+        },
+        "monthly": {
+          "currency": "USD",
+          "price": "5.99",
+          "displayPrice": "USD 5.99"
+        },
+        "lifetime": {
+          "currency": "USD",
+          "price": "99.99",
+          "displayPrice": "USD 99.99"
+        }
+      }
+    },
+    "Hong Kong": {
+      "storefront": "hk",
+      "url": "https://apps.apple.com/hk/app/id6751821638?l=en-GB",
+      "prices": {
+        "yearly": {
+          "currency": "HKD",
+          "price": "368.00",
+          "displayPrice": "HK$ 368.00"
+        },
+        "monthly": {
+          "currency": "HKD",
+          "price": "48.00",
+          "displayPrice": "HK$ 48.00"
+        },
+        "lifetime": {
+          "currency": "HKD",
+          "price": "788.0",
+          "displayPrice": "HK$ 788.00"
+        }
+      }
+    },
+    "Hungary": {
+      "storefront": "hu",
+      "url": "https://apps.apple.com/hu/app/id6751821638?l=en-GB",
+      "prices": {
+        "yearly": {
+          "currency": "HUF",
+          "price": "19990.00",
+          "displayPrice": "HUF19,990.00"
+        },
+        "monthly": {
+          "currency": "HUF",
+          "price": "2490.00",
+          "displayPrice": "HUF2,490.00"
+        },
+        "lifetime": {
+          "currency": "HUF",
+          "price": "44990",
+          "displayPrice": "HUF44,990.00"
+        }
+      }
+    },
+    "Iceland": {
+      "storefront": "is",
+      "url": "https://apps.apple.com/is/app/id6751821638?l=en-GB",
+      "prices": {
+        "yearly": {
+          "currency": "USD",
+          "price": "49.99",
+          "displayPrice": "USD 49.99"
+        },
+        "monthly": {
+          "currency": "USD",
+          "price": "6.99",
+          "displayPrice": "USD 6.99"
+        },
+        "lifetime": {
+          "currency": "USD",
+          "price": "119.99",
+          "displayPrice": "USD 119.99"
+        }
+      }
+    },
+    "India": {
+      "storefront": "in",
+      "url": "https://apps.apple.com/in/app/id6751821638?l=en-GB",
+      "prices": {
+        "yearly": {
+          "currency": "INR",
+          "price": "4999.00",
+          "displayPrice": "₹ 4,999"
+        },
+        "monthly": {
+          "currency": "INR",
+          "price": "599.00",
+          "displayPrice": "₹ 599"
+        },
+        "lifetime": {
+          "currency": "INR",
+          "price": "9900.0",
+          "displayPrice": "₹ 9,900"
+        }
+      }
+    },
+    "Indonesia": {
+      "storefront": "id",
+      "url": "https://apps.apple.com/id/app/id6751821638?l=en-GB",
+      "prices": {
+        "yearly": {
+          "currency": "IDR",
+          "price": "899000.00",
+          "displayPrice": "Rp 899ribu"
+        },
+        "monthly": {
+          "currency": "IDR",
+          "price": "119000.00",
+          "displayPrice": "Rp 119ribu"
+        },
+        "lifetime": {
+          "currency": "IDR",
+          "price": "1999000",
+          "displayPrice": "Rp 1,999juta"
+        }
+      }
+    },
+    "Iraq": {
+      "storefront": "iq",
+      "url": "https://apps.apple.com/iq/app/id6751821638?l=en-GB",
+      "prices": {
+        "yearly": {
+          "currency": "USD",
+          "price": "44.99",
+          "displayPrice": "$44.99"
+        },
+        "monthly": {
+          "currency": "USD",
+          "price": "5.99",
+          "displayPrice": "$5.99"
+        },
+        "lifetime": {
+          "currency": "USD",
+          "price": "99.99",
+          "displayPrice": "$99.99"
+        }
+      }
+    },
+    "Ireland": {
+      "storefront": "ie",
+      "url": "https://apps.apple.com/ie/app/id6751821638?l=en-GB",
+      "prices": {
+        "yearly": {
+          "currency": "EUR",
+          "price": "49.99",
+          "displayPrice": "€49.99"
+        },
+        "monthly": {
+          "currency": "EUR",
+          "price": "6.99",
+          "displayPrice": "€6.99"
+        },
+        "lifetime": {
+          "currency": "EUR",
+          "price": "109.99",
+          "displayPrice": "€109.99"
+        }
+      }
+    },
+    "Israel": {
+      "storefront": "il",
+      "url": "https://apps.apple.com/il/app/id6751821638?l=en-GB",
+      "prices": {
+        "yearly": {
+          "currency": "ILS",
+          "price": "129.90",
+          "displayPrice": "₪129.90"
+        },
+        "monthly": {
+          "currency": "ILS",
+          "price": "19.90",
+          "displayPrice": "₪19.90"
+        },
+        "lifetime": {
+          "currency": "ILS",
+          "price": "299.9",
+          "displayPrice": "₪299.90"
+        }
+      }
+    },
+    "Italy": {
+      "storefront": "it",
+      "url": "https://apps.apple.com/it/app/id6751821638",
+      "prices": {
+        "yearly": {
+          "currency": "EUR",
+          "price": "49.99",
+          "displayPrice": "49,99 €"
+        },
+        "monthly": {
+          "currency": "EUR",
+          "price": "6.99",
+          "displayPrice": "6,99 €"
+        },
+        "lifetime": {
+          "currency": "EUR",
+          "price": "109.99",
+          "displayPrice": "109,99 €"
+        }
+      }
+    },
+    "Jamaica": {
+      "storefront": "jm",
+      "url": "https://apps.apple.com/jm/app/id6751821638?l=en-GB",
+      "prices": {
+        "yearly": {
+          "currency": "USD",
+          "price": "44.99",
+          "displayPrice": "USD 44.99"
+        },
+        "monthly": {
+          "currency": "USD",
+          "price": "5.99",
+          "displayPrice": "USD 5.99"
+        },
+        "lifetime": {
+          "currency": "USD",
+          "price": "99.99",
+          "displayPrice": "USD 99.99"
+        }
+      }
+    },
+    "Japan": {
+      "storefront": "jp",
+      "url": "https://apps.apple.com/jp/app/id6751821638?l=en-GB",
+      "prices": {
+        "yearly": {
+          "currency": "JPY",
+          "price": "7000.00",
+          "displayPrice": "¥7,000"
+        },
+        "monthly": {
+          "currency": "JPY",
+          "price": "1000.00",
+          "displayPrice": "¥1,000"
+        },
+        "lifetime": {
+          "currency": "JPY",
+          "price": "15000",
+          "displayPrice": "¥15,000"
+        }
+      }
+    },
+    "Jordan": {
+      "storefront": "jo",
+      "url": "https://apps.apple.com/jo/app/id6751821638?l=en-GB",
+      "prices": {
+        "yearly": {
+          "currency": "USD",
+          "price": "44.99",
+          "displayPrice": "$44.99"
+        },
+        "monthly": {
+          "currency": "USD",
+          "price": "5.99",
+          "displayPrice": "$5.99"
+        },
+        "lifetime": {
+          "currency": "USD",
+          "price": "99.99",
+          "displayPrice": "$99.99"
+        }
+      }
+    },
+    "Kazakhstan": {
+      "storefront": "kz",
+      "url": "https://apps.apple.com/kz/app/id6751821638?l=en-GB",
+      "prices": {
+        "yearly": {
+          "currency": "KZT",
+          "price": "24990.00",
+          "displayPrice": "24,990.00₸"
+        },
+        "monthly": {
+          "currency": "KZT",
+          "price": "3490.00",
+          "displayPrice": "3,490.00₸"
+        },
+        "lifetime": {
+          "currency": "KZT",
+          "price": "59990.0",
+          "displayPrice": "59,990.00₸"
+        }
+      }
+    },
+    "Kenya": {
+      "storefront": "ke",
+      "url": "https://apps.apple.com/ke/app/id6751821638?l=en-GB",
+      "prices": {
+        "yearly": {
+          "currency": "USD",
+          "price": "49.99",
+          "displayPrice": "USD 49.99"
+        },
+        "monthly": {
+          "currency": "USD",
+          "price": "6.99",
+          "displayPrice": "USD 6.99"
+        },
+        "lifetime": {
+          "currency": "USD",
+          "price": "119.99",
+          "displayPrice": "USD 119.99"
+        }
+      }
+    },
+    "Korea, Republic of": {
+      "storefront": "kr",
+      "url": "https://apps.apple.com/kr/app/id6751821638?l=en-GB",
+      "prices": {
+        "yearly": {
+          "currency": "KRW",
+          "price": "77000.00",
+          "displayPrice": "￦77,000"
+        },
+        "monthly": {
+          "currency": "KRW",
+          "price": "9900.00",
+          "displayPrice": "￦9,900"
+        },
+        "lifetime": {
+          "currency": "KRW",
+          "price": "149000",
+          "displayPrice": "￦149,000"
+        }
+      }
+    },
+    "Kosovo": {
+      "storefront": "xk",
+      "url": "https://apps.apple.com/xk/app/id6751821638?l=en-GB",
+      "prices": {
+        "yearly": {
+          "currency": "EUR",
+          "price": "49.99",
+          "displayPrice": "49,99 €"
+        },
+        "monthly": {
+          "currency": "EUR",
+          "price": "6.99",
+          "displayPrice": "6,99 €"
+        },
+        "lifetime": {
+          "currency": "EUR",
+          "price": "109.99",
+          "displayPrice": "109,99 €"
+        }
+      }
+    },
+    "Kuwait": {
+      "storefront": "kw",
+      "url": "https://apps.apple.com/kw/app/id6751821638?l=en-GB",
+      "prices": {
+        "yearly": {
+          "currency": "USD",
+          "price": "44.99",
+          "displayPrice": "$44.99"
+        },
+        "monthly": {
+          "currency": "USD",
+          "price": "5.99",
+          "displayPrice": "$5.99"
+        },
+        "lifetime": {
+          "currency": "USD",
+          "price": "99.99",
+          "displayPrice": "$99.99"
+        }
+      }
+    },
+    "Kyrgyzstan": {
+      "storefront": "kg",
+      "url": "https://apps.apple.com/kg/app/id6751821638",
+      "prices": {
+        "yearly": {
+          "currency": "USD",
+          "price": "49.99",
+          "displayPrice": "USD 49.99"
+        },
+        "monthly": {
+          "currency": "USD",
+          "price": "6.99",
+          "displayPrice": "USD 6.99"
+        },
+        "lifetime": {
+          "currency": "USD",
+          "price": "99.99",
+          "displayPrice": "USD 99.99"
+        }
+      }
+    },
+    "Laos": {
+      "storefront": "la",
+      "url": "https://apps.apple.com/la/app/id6751821638?l=en-GB",
+      "prices": {
+        "yearly": {
+          "currency": "USD",
+          "price": "49.99",
+          "displayPrice": "USD 49.99"
+        },
+        "monthly": {
+          "currency": "USD",
+          "price": "6.99",
+          "displayPrice": "USD 6.99"
+        },
+        "lifetime": {
+          "currency": "USD",
+          "price": "99.99",
+          "displayPrice": "USD 99.99"
+        }
+      }
+    },
+    "Latvia": {
+      "storefront": "lv",
+      "url": "https://apps.apple.com/lv/app/id6751821638?l=en-GB",
+      "prices": {
+        "lifetime": {
+          "currency": "EUR",
+          "price": "109.99",
+          "displayPrice": "109,99 €"
+        },
+        "monthly": {
+          "currency": "EUR",
+          "price": "6.99",
+          "displayPrice": "6,99 €"
+        },
+        "yearly": {
+          "currency": "EUR",
+          "price": "49.99",
+          "displayPrice": "49,99 €"
+        }
+      }
+    },
+    "Lebanon": {
+      "storefront": "lb",
+      "url": "https://apps.apple.com/lb/app/id6751821638",
+      "prices": {
+        "yearly": {
+          "currency": "USD",
+          "price": "44.99",
+          "displayPrice": "$44.99"
+        },
+        "monthly": {
+          "currency": "USD",
+          "price": "5.99",
+          "displayPrice": "$5.99"
+        },
+        "lifetime": {
+          "currency": "USD",
+          "price": "99.99",
+          "displayPrice": "$99.99"
+        }
+      }
+    },
+    "Liberia": {
+      "storefront": "lr",
+      "url": "https://apps.apple.com/lr/app/id6751821638?l=en-GB",
+      "prices": {
+        "yearly": {
+          "currency": "USD",
+          "price": "44.99",
+          "displayPrice": "USD 44.99"
+        },
+        "monthly": {
+          "currency": "USD",
+          "price": "5.99",
+          "displayPrice": "USD 5.99"
+        },
+        "lifetime": {
+          "currency": "USD",
+          "price": "99.99",
+          "displayPrice": "USD 99.99"
+        }
+      }
+    },
+    "Libya": {
+      "storefront": "ly",
+      "url": "https://apps.apple.com/ly/app/id6751821638?l=en-GB",
+      "prices": {
+        "yearly": {
+          "currency": "USD",
+          "price": "44.99",
+          "displayPrice": "$44.99"
+        },
+        "monthly": {
+          "currency": "USD",
+          "price": "5.99",
+          "displayPrice": "$5.99"
+        },
+        "lifetime": {
+          "currency": "USD",
+          "price": "99.99",
+          "displayPrice": "$99.99"
+        }
+      }
+    },
+    "Lithuania": {
+      "storefront": "lt",
+      "url": "https://apps.apple.com/lt/app/id6751821638?l=en-GB",
+      "prices": {
+        "yearly": {
+          "currency": "EUR",
+          "price": "49.99",
+          "displayPrice": "49,99 €"
+        },
+        "monthly": {
+          "currency": "EUR",
+          "price": "6.99",
+          "displayPrice": "6,99 €"
+        },
+        "lifetime": {
+          "currency": "EUR",
+          "price": "109.99",
+          "displayPrice": "109,99 €"
+        }
+      }
+    },
+    "Luxembourg": {
+      "storefront": "lu",
+      "url": "https://apps.apple.com/lu/app/id6751821638?l=en-GB",
+      "prices": {
+        "yearly": {
+          "currency": "EUR",
+          "price": "49.99",
+          "displayPrice": "49,99 €"
+        },
+        "monthly": {
+          "currency": "EUR",
+          "price": "6.99",
+          "displayPrice": "6,99 €"
+        },
+        "lifetime": {
+          "currency": "EUR",
+          "price": "109.99",
+          "displayPrice": "109,99 €"
+        }
+      }
+    },
+    "Macau": {
+      "storefront": "mo",
+      "url": "https://apps.apple.com/mo/app/id6751821638",
+      "prices": {
+        "yearly": {
+          "currency": "USD",
+          "price": "44.99",
+          "displayPrice": "USD 44.99"
+        },
+        "monthly": {
+          "currency": "USD",
+          "price": "5.99",
+          "displayPrice": "USD 5.99"
+        },
+        "lifetime": {
+          "currency": "USD",
+          "price": "99.99",
+          "displayPrice": "USD 99.99"
+        }
+      }
+    },
+    "Madagascar": {
+      "storefront": "mg",
+      "url": "https://apps.apple.com/mg/app/id6751821638?l=en-GB",
+      "prices": {
+        "yearly": {
+          "currency": "USD",
+          "price": "44.99",
+          "displayPrice": "USD 44.99"
+        },
+        "monthly": {
+          "currency": "USD",
+          "price": "5.99",
+          "displayPrice": "USD 5.99"
+        },
+        "lifetime": {
+          "currency": "USD",
+          "price": "99.99",
+          "displayPrice": "USD 99.99"
+        }
+      }
+    },
+    "Malawi": {
+      "storefront": "mw",
+      "url": "https://apps.apple.com/mw/app/id6751821638?l=en-GB",
+      "prices": {
+        "yearly": {
+          "currency": "USD",
+          "price": "44.99",
+          "displayPrice": "USD 44.99"
+        },
+        "monthly": {
+          "currency": "USD",
+          "price": "5.99",
+          "displayPrice": "USD 5.99"
+        },
+        "lifetime": {
+          "currency": "USD",
+          "price": "99.99",
+          "displayPrice": "USD 99.99"
+        }
+      }
+    },
+    "Malaysia": {
+      "storefront": "my",
+      "url": "https://apps.apple.com/my/app/id6751821638?l=en-GB",
+      "prices": {
+        "yearly": {
+          "currency": "MYR",
+          "price": "199.90",
+          "displayPrice": "RM199.90"
+        },
+        "monthly": {
+          "currency": "MYR",
+          "price": "29.90",
+          "displayPrice": "RM29.90"
+        },
+        "lifetime": {
+          "currency": "MYR",
+          "price": "499.9",
+          "displayPrice": "RM499.90"
+        }
+      }
+    },
+    "Maldives": {
+      "storefront": "mv",
+      "url": "https://apps.apple.com/mv/app/id6751821638",
+      "prices": {
+        "yearly": {
+          "currency": "USD",
+          "price": "44.99",
+          "displayPrice": "USD 44.99"
+        },
+        "monthly": {
+          "currency": "USD",
+          "price": "5.99",
+          "displayPrice": "USD 5.99"
+        },
+        "lifetime": {
+          "currency": "USD",
+          "price": "99.99",
+          "displayPrice": "USD 99.99"
+        }
+      }
+    },
+    "Mali": {
+      "storefront": "ml",
+      "url": "https://apps.apple.com/ml/app/id6751821638",
+      "prices": {
+        "yearly": {
+          "currency": "USD",
+          "price": "44.99",
+          "displayPrice": "USD 44.99"
+        },
+        "monthly": {
+          "currency": "USD",
+          "price": "5.99",
+          "displayPrice": "USD 5.99"
+        },
+        "lifetime": {
+          "currency": "USD",
+          "price": "99.99",
+          "displayPrice": "USD 99.99"
+        }
+      }
+    },
+    "Malta": {
+      "storefront": "mt",
+      "url": "https://apps.apple.com/mt/app/id6751821638",
+      "prices": {
+        "yearly": {
+          "currency": "EUR",
+          "price": "49.99",
+          "displayPrice": "49,99 €"
+        },
+        "monthly": {
+          "currency": "EUR",
+          "price": "6.99",
+          "displayPrice": "6,99 €"
+        },
+        "lifetime": {
+          "currency": "EUR",
+          "price": "109.99",
+          "displayPrice": "109,99 €"
+        }
+      }
+    },
+    "Mauritania": {
+      "storefront": "mr",
+      "url": "https://apps.apple.com/mr/app/id6751821638?l=en-GB",
+      "prices": {
+        "yearly": {
+          "currency": "USD",
+          "price": "44.99",
+          "displayPrice": "$44.99"
+        },
+        "monthly": {
+          "currency": "USD",
+          "price": "5.99",
+          "displayPrice": "$5.99"
+        },
+        "lifetime": {
+          "currency": "USD",
+          "price": "99.99",
+          "displayPrice": "$99.99"
+        }
+      }
+    },
+    "Mauritius": {
+      "storefront": "mu",
+      "url": "https://apps.apple.com/mu/app/id6751821638?l=en-GB",
+      "prices": {
+        "yearly": {
+          "currency": "USD",
+          "price": "49.99",
+          "displayPrice": "USD 49.99"
+        },
+        "monthly": {
+          "currency": "USD",
+          "price": "6.99",
+          "displayPrice": "USD 6.99"
+        },
+        "lifetime": {
+          "currency": "USD",
+          "price": "119.99",
+          "displayPrice": "USD 119.99"
+        }
+      }
+    },
+    "Mexico": {
+      "storefront": "mx",
+      "url": "https://apps.apple.com/mx/app/id6751821638?l=en-GB",
+      "prices": {
+        "lifetime": {
+          "currency": "MXN",
+          "price": "1999.0",
+          "displayPrice": "$1,999.00"
+        },
+        "monthly": {
+          "currency": "MXN",
+          "price": "129.00",
+          "displayPrice": "$129.00"
+        },
+        "yearly": {
+          "currency": "MXN",
+          "price": "999.00",
+          "displayPrice": "$999.00"
+        }
+      }
+    },
+    "Micronesia": {
+      "storefront": "fm",
+      "url": "https://apps.apple.com/fm/app/id6751821638?l=en-GB",
+      "prices": {
+        "yearly": {
+          "currency": "USD",
+          "price": "44.99",
+          "displayPrice": "USD 44.99"
+        },
+        "monthly": {
+          "currency": "USD",
+          "price": "5.99",
+          "displayPrice": "USD 5.99"
+        },
+        "lifetime": {
+          "currency": "USD",
+          "price": "99.99",
+          "displayPrice": "USD 99.99"
+        }
+      }
+    },
+    "Moldova": {
+      "storefront": "md",
+      "url": "https://apps.apple.com/md/app/id6751821638?l=en-GB",
+      "prices": {
+        "yearly": {
+          "currency": "USD",
+          "price": "49.99",
+          "displayPrice": "USD 49.99"
+        },
+        "monthly": {
+          "currency": "USD",
+          "price": "6.99",
+          "displayPrice": "USD 6.99"
+        },
+        "lifetime": {
+          "currency": "USD",
+          "price": "119.99",
+          "displayPrice": "USD 119.99"
+        }
+      }
+    },
+    "Mongolia": {
+      "storefront": "mn",
+      "url": "https://apps.apple.com/mn/app/id6751821638?l=en-GB",
+      "prices": {
+        "yearly": {
+          "currency": "USD",
+          "price": "44.99",
+          "displayPrice": "USD 44.99"
+        },
+        "monthly": {
+          "currency": "USD",
+          "price": "5.99",
+          "displayPrice": "USD 5.99"
+        },
+        "lifetime": {
+          "currency": "USD",
+          "price": "99.99",
+          "displayPrice": "USD 99.99"
+        }
+      }
+    },
+    "Montenegro": {
+      "storefront": "me",
+      "url": "https://apps.apple.com/me/app/id6751821638?l=en-GB",
+      "prices": {
+        "yearly": {
+          "currency": "EUR",
+          "price": "39.99",
+          "displayPrice": "39,99 €"
+        },
+        "monthly": {
+          "currency": "EUR",
+          "price": "5.99",
+          "displayPrice": "5,99 €"
+        },
+        "lifetime": {
+          "currency": "EUR",
+          "price": "99.99",
+          "displayPrice": "99,99 €"
+        }
+      }
+    },
+    "Montserrat": {
+      "storefront": "ms",
+      "url": "https://apps.apple.com/ms/app/id6751821638?l=en-GB",
+      "prices": {
+        "yearly": {
+          "currency": "USD",
+          "price": "44.99",
+          "displayPrice": "USD 44.99"
+        },
+        "monthly": {
+          "currency": "USD",
+          "price": "5.99",
+          "displayPrice": "USD 5.99"
+        },
+        "lifetime": {
+          "currency": "USD",
+          "price": "99.99",
+          "displayPrice": "USD 99.99"
+        }
+      }
+    },
+    "Morocco": {
+      "storefront": "ma",
+      "url": "https://apps.apple.com/ma/app/id6751821638",
+      "prices": {
+        "yearly": {
+          "currency": "USD",
+          "price": "49.99",
+          "displayPrice": "$49.99"
+        },
+        "monthly": {
+          "currency": "USD",
+          "price": "6.99",
+          "displayPrice": "$6.99"
+        },
+        "lifetime": {
+          "currency": "USD",
+          "price": "119.99",
+          "displayPrice": "$119.99"
+        }
+      }
+    },
+    "Mozambique": {
+      "storefront": "mz",
+      "url": "https://apps.apple.com/mz/app/id6751821638?l=en-GB",
+      "prices": {
+        "yearly": {
+          "currency": "USD",
+          "price": "44.99",
+          "displayPrice": "USD 44.99"
+        },
+        "monthly": {
+          "currency": "USD",
+          "price": "5.99",
+          "displayPrice": "USD 5.99"
+        },
+        "lifetime": {
+          "currency": "USD",
+          "price": "99.99",
+          "displayPrice": "USD 99.99"
+        }
+      }
+    },
+    "Myanmar": {
+      "storefront": "mm",
+      "url": "https://apps.apple.com/mm/app/id6751821638?l=en-GB",
+      "prices": {
+        "yearly": {
+          "currency": "USD",
+          "price": "44.99",
+          "displayPrice": "USD 44.99"
+        },
+        "monthly": {
+          "currency": "USD",
+          "price": "5.99",
+          "displayPrice": "USD 5.99"
+        },
+        "lifetime": {
+          "currency": "USD",
+          "price": "99.99",
+          "displayPrice": "USD 99.99"
+        }
+      }
+    },
+    "Namibia": {
+      "storefront": "na",
+      "url": "https://apps.apple.com/na/app/id6751821638?l=en-GB",
+      "prices": {
+        "yearly": {
+          "currency": "USD",
+          "price": "44.99",
+          "displayPrice": "USD 44.99"
+        },
+        "monthly": {
+          "currency": "USD",
+          "price": "5.99",
+          "displayPrice": "USD 5.99"
+        },
+        "lifetime": {
+          "currency": "USD",
+          "price": "99.99",
+          "displayPrice": "USD 99.99"
+        }
+      }
+    },
+    "Nauru": {
+      "storefront": "nr",
+      "url": "https://apps.apple.com/nr/app/id6751821638?l=en-GB",
+      "prices": {
+        "yearly": {
+          "currency": "USD",
+          "price": "44.99",
+          "displayPrice": "USD 44.99"
+        },
+        "monthly": {
+          "currency": "USD",
+          "price": "5.99",
+          "displayPrice": "USD 5.99"
+        },
+        "lifetime": {
+          "currency": "USD",
+          "price": "99.99",
+          "displayPrice": "USD 99.99"
+        }
+      }
+    },
+    "Nepal": {
+      "storefront": "np",
+      "url": "https://apps.apple.com/np/app/id6751821638",
+      "prices": {
+        "yearly": {
+          "currency": "USD",
+          "price": "49.99",
+          "displayPrice": "USD 49.99"
+        },
+        "monthly": {
+          "currency": "USD",
+          "price": "6.99",
+          "displayPrice": "USD 6.99"
+        },
+        "lifetime": {
+          "currency": "USD",
+          "price": "119.99",
+          "displayPrice": "USD 119.99"
+        }
+      }
+    },
+    "Netherlands": {
+      "storefront": "nl",
+      "url": "https://apps.apple.com/nl/app/id6751821638?l=en-GB",
+      "prices": {
+        "lifetime": {
+          "currency": "EUR",
+          "price": "109.99",
+          "displayPrice": "€ 109,99"
+        },
+        "yearly": {
+          "currency": "EUR",
+          "price": "49.99",
+          "displayPrice": "€ 49,99"
+        },
+        "monthly": {
+          "currency": "EUR",
+          "price": "6.99",
+          "displayPrice": "€ 6,99"
+        }
+      }
+    },
+    "New Zealand": {
+      "storefront": "nz",
+      "url": "https://apps.apple.com/nz/app/id6751821638?l=en-GB",
+      "prices": {
+        "yearly": {
+          "currency": "NZD",
+          "price": "79.99",
+          "displayPrice": "$79.99"
+        },
+        "monthly": {
+          "currency": "NZD",
+          "price": "9.99",
+          "displayPrice": "$9.99"
+        },
+        "lifetime": {
+          "currency": "NZD",
+          "price": "199.99",
+          "displayPrice": "$199.99"
+        }
+      }
+    },
+    "Nicaragua": {
+      "storefront": "ni",
+      "url": "https://apps.apple.com/ni/app/id6751821638?l=en-GB",
+      "prices": {
+        "yearly": {
+          "currency": "USD",
+          "price": "44.99",
+          "displayPrice": "USD 44.99"
+        },
+        "monthly": {
+          "currency": "USD",
+          "price": "5.99",
+          "displayPrice": "USD 5.99"
+        },
+        "lifetime": {
+          "currency": "USD",
+          "price": "99.99",
+          "displayPrice": "USD 99.99"
+        }
+      }
+    },
+    "Niger": {
+      "storefront": "ne",
+      "url": "https://apps.apple.com/ne/app/id6751821638?l=en-GB",
+      "prices": {
+        "yearly": {
+          "currency": "USD",
+          "price": "44.99",
+          "displayPrice": "USD 44.99"
+        },
+        "monthly": {
+          "currency": "USD",
+          "price": "5.99",
+          "displayPrice": "USD 5.99"
+        },
+        "lifetime": {
+          "currency": "USD",
+          "price": "99.99",
+          "displayPrice": "USD 99.99"
+        }
+      }
+    },
+    "Nigeria": {
+      "storefront": "ng",
+      "url": "https://apps.apple.com/ng/app/id6751821638?l=en-GB",
+      "prices": {
+        "yearly": {
+          "currency": "NGN",
+          "price": "69900.00",
+          "displayPrice": "₦ 69,900.00"
+        },
+        "monthly": {
+          "currency": "NGN",
+          "price": "9900.00",
+          "displayPrice": "₦ 9,900.00"
+        },
+        "lifetime": {
+          "currency": "NGN",
+          "price": "149900.0",
+          "displayPrice": "₦ 149,900.00"
+        }
+      }
+    },
+    "North Macedonia": {
+      "storefront": "mk",
+      "url": "https://apps.apple.com/mk/app/id6751821638",
+      "prices": {
+        "yearly": {
+          "currency": "USD",
+          "price": "44.99",
+          "displayPrice": "USD 44.99"
+        },
+        "monthly": {
+          "currency": "USD",
+          "price": "5.99",
+          "displayPrice": "USD 5.99"
+        },
+        "lifetime": {
+          "currency": "USD",
+          "price": "99.99",
+          "displayPrice": "USD 99.99"
+        }
+      }
+    },
+    "Norway": {
+      "storefront": "no",
+      "url": "https://apps.apple.com/no/app/id6751821638?l=en-GB",
+      "prices": {
+        "yearly": {
+          "currency": "NOK",
+          "price": "599.00",
+          "displayPrice": "599,00 kr"
+        },
+        "monthly": {
+          "currency": "NOK",
+          "price": "79.00",
+          "displayPrice": "79,00 kr"
+        },
+        "lifetime": {
+          "currency": "NOK",
+          "price": "1290.0",
+          "displayPrice": "1.290,00 kr"
+        }
+      }
+    },
+    "Oman": {
+      "storefront": "om",
+      "url": "https://apps.apple.com/om/app/id6751821638?l=en-GB",
+      "prices": {
+        "yearly": {
+          "currency": "USD",
+          "price": "44.99",
+          "displayPrice": "$44.99"
+        },
+        "monthly": {
+          "currency": "USD",
+          "price": "5.99",
+          "displayPrice": "$5.99"
+        },
+        "lifetime": {
+          "currency": "USD",
+          "price": "99.99",
+          "displayPrice": "$99.99"
+        }
+      }
+    },
+    "Pakistan": {
+      "storefront": "pk",
+      "url": "https://apps.apple.com/pk/app/id6751821638?l=en-GB",
+      "prices": {
+        "yearly": {
+          "currency": "PKR",
+          "price": "11900.00",
+          "displayPrice": "Rs 11,900.00"
+        },
+        "monthly": {
+          "currency": "PKR",
+          "price": "1700.00",
+          "displayPrice": "Rs 1,700.00"
+        },
+        "lifetime": {
+          "currency": "PKR",
+          "price": "24900.0",
+          "displayPrice": "Rs 24,900.00"
+        }
+      }
+    },
+    "Palau": {
+      "storefront": "pw",
+      "url": "https://apps.apple.com/pw/app/id6751821638?l=en-GB",
+      "prices": {
+        "yearly": {
+          "currency": "USD",
+          "price": "44.99",
+          "displayPrice": "USD 44.99"
+        },
+        "monthly": {
+          "currency": "USD",
+          "price": "5.99",
+          "displayPrice": "USD 5.99"
+        },
+        "lifetime": {
+          "currency": "USD",
+          "price": "99.99",
+          "displayPrice": "USD 99.99"
+        }
+      }
+    },
+    "Panama": {
+      "storefront": "pa",
+      "url": "https://apps.apple.com/pa/app/id6751821638?l=en-GB",
+      "prices": {
+        "yearly": {
+          "currency": "USD",
+          "price": "44.99",
+          "displayPrice": "USD 44.99"
+        },
+        "monthly": {
+          "currency": "USD",
+          "price": "5.99",
+          "displayPrice": "USD 5.99"
+        },
+        "lifetime": {
+          "currency": "USD",
+          "price": "99.99",
+          "displayPrice": "USD 99.99"
+        }
+      }
+    },
+    "Papua New Guinea": {
+      "storefront": "pg",
+      "url": "https://apps.apple.com/pg/app/id6751821638?l=en-GB",
+      "prices": {
+        "yearly": {
+          "currency": "USD",
+          "price": "44.99",
+          "displayPrice": "USD 44.99"
+        },
+        "monthly": {
+          "currency": "USD",
+          "price": "5.99",
+          "displayPrice": "USD 5.99"
+        },
+        "lifetime": {
+          "currency": "USD",
+          "price": "99.99",
+          "displayPrice": "USD 99.99"
+        }
+      }
+    },
+    "Paraguay": {
+      "storefront": "py",
+      "url": "https://apps.apple.com/py/app/id6751821638?l=en-GB",
+      "prices": {
+        "yearly": {
+          "currency": "USD",
+          "price": "44.99",
+          "displayPrice": "USD 44.99"
+        },
+        "monthly": {
+          "currency": "USD",
+          "price": "5.99",
+          "displayPrice": "USD 5.99"
+        },
+        "lifetime": {
+          "currency": "USD",
+          "price": "99.99",
+          "displayPrice": "USD 99.99"
+        }
+      }
+    },
+    "Peru": {
+      "storefront": "pe",
+      "url": "https://apps.apple.com/pe/app/id6751821638?l=en-GB",
+      "prices": {
+        "yearly": {
+          "currency": "PEN",
+          "price": "199.90",
+          "displayPrice": "S/ 199.90"
+        },
+        "monthly": {
+          "currency": "PEN",
+          "price": "24.90",
+          "displayPrice": "S/ 24.90"
+        },
+        "lifetime": {
+          "currency": "PEN",
+          "price": "449.9",
+          "displayPrice": "S/ 449.90"
+        }
+      }
+    },
+    "Philippines": {
+      "storefront": "ph",
+      "url": "https://apps.apple.com/ph/app/id6751821638?l=en-GB",
+      "prices": {
+        "yearly": {
+          "currency": "PHP",
+          "price": "2990.00",
+          "displayPrice": "₱ 2,990.00"
+        },
+        "monthly": {
+          "currency": "PHP",
+          "price": "399.00",
+          "displayPrice": "₱ 399.00"
+        },
+        "lifetime": {
+          "currency": "PHP",
+          "price": "5990.0",
+          "displayPrice": "₱ 5,990.00"
+        }
+      }
+    },
+    "Poland": {
+      "storefront": "pl",
+      "url": "https://apps.apple.com/pl/app/id6751821638?l=en-GB",
+      "prices": {
+        "yearly": {
+          "currency": "PLN",
+          "price": "199.99",
+          "displayPrice": "199,99 zł"
+        },
+        "monthly": {
+          "currency": "PLN",
+          "price": "29.99",
+          "displayPrice": "29,99 zł"
+        },
+        "lifetime": {
+          "currency": "PLN",
+          "price": "499.99",
+          "displayPrice": "499,99 zł"
+        }
+      }
+    },
+    "Portugal": {
+      "storefront": "pt",
+      "url": "https://apps.apple.com/pt/app/id6751821638?l=en-GB",
+      "prices": {
+        "yearly": {
+          "currency": "EUR",
+          "price": "49.99",
+          "displayPrice": "49,99 €"
+        },
+        "monthly": {
+          "currency": "EUR",
+          "price": "6.99",
+          "displayPrice": "6,99 €"
+        },
+        "lifetime": {
+          "currency": "EUR",
+          "price": "109.99",
+          "displayPrice": "109,99 €"
+        }
+      }
+    },
+    "Qatar": {
+      "storefront": "qa",
+      "url": "https://apps.apple.com/qa/app/id6751821638?l=en-GB",
+      "prices": {
+        "yearly": {
+          "currency": "QAR",
+          "price": "149.99",
+          "displayPrice": "QAR 149.99"
+        },
+        "monthly": {
+          "currency": "QAR",
+          "price": "19.99",
+          "displayPrice": "QAR 19.99"
+        },
+        "lifetime": {
+          "currency": "QAR",
+          "price": "399.99",
+          "displayPrice": "QAR 399.99"
+        }
+      }
+    },
+    "Romania": {
+      "storefront": "ro",
+      "url": "https://apps.apple.com/ro/app/id6751821638?l=en-GB",
+      "prices": {
+        "yearly": {
+          "currency": "RON",
+          "price": "249.99",
+          "displayPrice": "249,99 lei"
+        },
+        "monthly": {
+          "currency": "RON",
+          "price": "29.99",
+          "displayPrice": "29,99 lei"
+        },
+        "lifetime": {
+          "currency": "RON",
+          "price": "499.99",
+          "displayPrice": "499,99 lei"
+        }
+      }
+    },
+    "Russia": {
+      "storefront": "ru",
+      "url": "https://apps.apple.com/ru/app/id6751821638",
+      "prices": {
+        "yearly": {
+          "currency": "RUB",
+          "price": "3990.00",
+          "displayPrice": "3 990,00 ₽"
+        },
+        "monthly": {
+          "currency": "RUB",
+          "price": "499.00",
+          "displayPrice": "499,00 ₽"
+        },
+        "lifetime": {
+          "currency": "RUB",
+          "price": "8990.0",
+          "displayPrice": "8 990,00 ₽"
+        }
+      }
+    },
+    "Rwanda": {
+      "storefront": "rw",
+      "url": "https://apps.apple.com/rw/app/id6751821638?l=en-GB",
+      "prices": {
+        "yearly": {
+          "currency": "USD",
+          "price": "44.99",
+          "displayPrice": "USD 44.99"
+        },
+        "monthly": {
+          "currency": "USD",
+          "price": "5.99",
+          "displayPrice": "USD 5.99"
+        },
+        "lifetime": {
+          "currency": "USD",
+          "price": "99.99",
+          "displayPrice": "USD 99.99"
+        }
+      }
+    },
+    "Saudi Arabia": {
+      "storefront": "sa",
+      "url": "https://apps.apple.com/sa/app/id6751821638?l=en-GB",
+      "prices": {
+        "yearly": {
+          "currency": "SAR",
+          "price": "199.99",
+          "displayPrice": "SAR 199.99"
+        },
+        "monthly": {
+          "currency": "SAR",
+          "price": "24.99",
+          "displayPrice": "SAR 24.99"
+        },
+        "lifetime": {
+          "currency": "SAR",
+          "price": "399.99",
+          "displayPrice": "SAR 399.99"
+        }
+      }
+    },
+    "Senegal": {
+      "storefront": "sn",
+      "url": "https://apps.apple.com/sn/app/id6751821638?l=en-GB",
+      "prices": {
+        "yearly": {
+          "currency": "USD",
+          "price": "49.99",
+          "displayPrice": "USD 49.99"
+        },
+        "monthly": {
+          "currency": "USD",
+          "price": "6.99",
+          "displayPrice": "USD 6.99"
+        },
+        "lifetime": {
+          "currency": "USD",
+          "price": "119.99",
+          "displayPrice": "USD 119.99"
+        }
+      }
+    },
+    "Serbia": {
+      "storefront": "rs",
+      "url": "https://apps.apple.com/rs/app/id6751821638",
+      "prices": {
+        "yearly": {
+          "currency": "EUR",
+          "price": "49.99",
+          "displayPrice": "49,99 €"
+        },
+        "monthly": {
+          "currency": "EUR",
+          "price": "6.99",
+          "displayPrice": "6,99 €"
+        },
+        "lifetime": {
+          "currency": "EUR",
+          "price": "109.99",
+          "displayPrice": "109,99 €"
+        }
+      }
+    },
+    "Seychelles": {
+      "storefront": "sc",
+      "url": "https://apps.apple.com/sc/app/id6751821638?l=en-GB",
+      "prices": {
+        "yearly": {
+          "currency": "USD",
+          "price": "44.99",
+          "displayPrice": "USD 44.99"
+        },
+        "monthly": {
+          "currency": "USD",
+          "price": "5.99",
+          "displayPrice": "USD 5.99"
+        },
+        "lifetime": {
+          "currency": "USD",
+          "price": "99.99",
+          "displayPrice": "USD 99.99"
+        }
+      }
+    },
+    "Sierra Leone": {
+      "storefront": "sl",
+      "url": "https://apps.apple.com/sl/app/id6751821638?l=en-GB",
+      "prices": {
+        "yearly": {
+          "currency": "USD",
+          "price": "44.99",
+          "displayPrice": "USD 44.99"
+        },
+        "monthly": {
+          "currency": "USD",
+          "price": "5.99",
+          "displayPrice": "USD 5.99"
+        },
+        "lifetime": {
+          "currency": "USD",
+          "price": "99.99",
+          "displayPrice": "USD 99.99"
+        }
+      }
+    },
+    "Singapore": {
+      "storefront": "sg",
+      "url": "https://apps.apple.com/sg/app/id6751821638?l=en-GB",
+      "prices": {
+        "yearly": {
+          "currency": "SGD",
+          "price": "59.98",
+          "displayPrice": "S$ 59.98"
+        },
+        "monthly": {
+          "currency": "SGD",
+          "price": "8.98",
+          "displayPrice": "S$ 8.98"
+        },
+        "lifetime": {
+          "currency": "SGD",
+          "price": "149.98",
+          "displayPrice": "S$ 149.98"
+        }
+      }
+    },
+    "Slovakia": {
+      "storefront": "sk",
+      "url": "https://apps.apple.com/sk/app/id6751821638?l=en-GB",
+      "prices": {
+        "yearly": {
+          "currency": "EUR",
+          "price": "49.99",
+          "displayPrice": "49,99 €"
+        },
+        "monthly": {
+          "currency": "EUR",
+          "price": "6.99",
+          "displayPrice": "6,99 €"
+        },
+        "lifetime": {
+          "currency": "EUR",
+          "price": "109.99",
+          "displayPrice": "109,99 €"
+        }
+      }
+    },
+    "Slovenia": {
+      "storefront": "si",
+      "url": "https://apps.apple.com/si/app/id6751821638?l=en-GB",
+      "prices": {
+        "yearly": {
+          "currency": "EUR",
+          "price": "49.99",
+          "displayPrice": "49,99 €"
+        },
+        "monthly": {
+          "currency": "EUR",
+          "price": "6.99",
+          "displayPrice": "6,99 €"
+        },
+        "lifetime": {
+          "currency": "EUR",
+          "price": "109.99",
+          "displayPrice": "109,99 €"
+        }
+      }
+    },
+    "Solomon Islands": {
+      "storefront": "sb",
+      "url": "https://apps.apple.com/sb/app/id6751821638?l=en-GB",
+      "prices": {
+        "yearly": {
+          "currency": "USD",
+          "price": "44.99",
+          "displayPrice": "USD 44.99"
+        },
+        "monthly": {
+          "currency": "USD",
+          "price": "5.99",
+          "displayPrice": "USD 5.99"
+        },
+        "lifetime": {
+          "currency": "USD",
+          "price": "99.99",
+          "displayPrice": "USD 99.99"
+        }
+      }
+    },
+    "South Africa": {
+      "storefront": "za",
+      "url": "https://apps.apple.com/za/app/id6751821638?l=en-GB",
+      "prices": {
+        "monthly": {
+          "currency": "ZAR",
+          "price": "119.99",
+          "displayPrice": "R119.99"
+        },
+        "yearly": {
+          "currency": "ZAR",
+          "price": "999.99",
+          "displayPrice": "R999.99"
+        },
+        "lifetime": {
+          "currency": "ZAR",
+          "price": "1999.99",
+          "displayPrice": "R1,999.99"
+        }
+      }
+    },
+    "Spain": {
+      "storefront": "es",
+      "url": "https://apps.apple.com/es/app/id6751821638?l=en-GB",
+      "prices": {
+        "yearly": {
+          "currency": "EUR",
+          "price": "49.99",
+          "displayPrice": "49,99 €"
+        },
+        "monthly": {
+          "currency": "EUR",
+          "price": "6.99",
+          "displayPrice": "6,99 €"
+        },
+        "lifetime": {
+          "currency": "EUR",
+          "price": "109.99",
+          "displayPrice": "109,99 €"
+        }
+      }
+    },
+    "Sri Lanka": {
+      "storefront": "lk",
+      "url": "https://apps.apple.com/lk/app/id6751821638?l=en-GB",
+      "prices": {
+        "yearly": {
+          "currency": "USD",
+          "price": "44.99",
+          "displayPrice": "USD 44.99"
+        },
+        "monthly": {
+          "currency": "USD",
+          "price": "5.99",
+          "displayPrice": "USD 5.99"
+        },
+        "lifetime": {
+          "currency": "USD",
+          "price": "99.99",
+          "displayPrice": "USD 99.99"
+        }
+      }
+    },
+    "St. Kitts and Nevis": {
+      "storefront": "kn",
+      "url": "https://apps.apple.com/kn/app/id6751821638?l=en-GB",
+      "prices": {
+        "yearly": {
+          "currency": "USD",
+          "price": "44.99",
+          "displayPrice": "USD 44.99"
+        },
+        "monthly": {
+          "currency": "USD",
+          "price": "5.99",
+          "displayPrice": "USD 5.99"
+        },
+        "lifetime": {
+          "currency": "USD",
+          "price": "99.99",
+          "displayPrice": "USD 99.99"
+        }
+      }
+    },
+    "St. Lucia": {
+      "storefront": "lc",
+      "url": "https://apps.apple.com/lc/app/id6751821638?l=en-GB",
+      "prices": {
+        "yearly": {
+          "currency": "USD",
+          "price": "44.99",
+          "displayPrice": "USD 44.99"
+        },
+        "monthly": {
+          "currency": "USD",
+          "price": "5.99",
+          "displayPrice": "USD 5.99"
+        },
+        "lifetime": {
+          "currency": "USD",
+          "price": "99.99",
+          "displayPrice": "USD 99.99"
+        }
+      }
+    },
+    "St. Vincent and the Grenadines": {
+      "storefront": "vc",
+      "url": "https://apps.apple.com/vc/app/id6751821638?l=en-GB",
+      "prices": {
+        "yearly": {
+          "currency": "USD",
+          "price": "44.99",
+          "displayPrice": "USD 44.99"
+        },
+        "monthly": {
+          "currency": "USD",
+          "price": "5.99",
+          "displayPrice": "USD 5.99"
+        },
+        "lifetime": {
+          "currency": "USD",
+          "price": "99.99",
+          "displayPrice": "USD 99.99"
+        }
+      }
+    },
+    "Suriname": {
+      "storefront": "sr",
+      "url": "https://apps.apple.com/sr/app/id6751821638?l=en-GB",
+      "prices": {
+        "yearly": {
+          "currency": "USD",
+          "price": "49.99",
+          "displayPrice": "USD 49.99"
+        },
+        "monthly": {
+          "currency": "USD",
+          "price": "6.99",
+          "displayPrice": "USD 6.99"
+        },
+        "lifetime": {
+          "currency": "USD",
+          "price": "99.99",
+          "displayPrice": "USD 99.99"
+        }
+      }
+    },
+    "Sweden": {
+      "storefront": "se",
+      "url": "https://apps.apple.com/se/app/id6751821638",
+      "prices": {
+        "yearly": {
+          "currency": "SEK",
+          "price": "599.00",
+          "displayPrice": "599,00 kr"
+        },
+        "monthly": {
+          "currency": "SEK",
+          "price": "79.00",
+          "displayPrice": "79,00 kr"
+        },
+        "lifetime": {
+          "currency": "SEK",
+          "price": "1295.0",
+          "displayPrice": "1 295,00 kr"
+        }
+      }
+    },
+    "Switzerland": {
+      "storefront": "ch",
+      "url": "https://apps.apple.com/ch/app/id6751821638?l=en-GB",
+      "prices": {
+        "yearly": {
+          "currency": "CHF",
+          "price": "40.00",
+          "displayPrice": "CHF 40.00"
+        },
+        "monthly": {
+          "currency": "CHF",
+          "price": "5.00",
+          "displayPrice": "CHF 5.00"
+        },
+        "lifetime": {
+          "currency": "CHF",
+          "price": "90.0",
+          "displayPrice": "CHF 90.00"
+        }
+      }
+    },
+    "São Tomé and Príncipe": {
+      "storefront": "st",
+      "url": "https://apps.apple.com/st/app/id6751821638?l=en-GB",
+      "prices": {
+        "yearly": {
+          "currency": "USD",
+          "price": "44.99",
+          "displayPrice": "USD 44.99"
+        },
+        "monthly": {
+          "currency": "USD",
+          "price": "5.99",
+          "displayPrice": "USD 5.99"
+        },
+        "lifetime": {
+          "currency": "USD",
+          "price": "99.99",
+          "displayPrice": "USD 99.99"
+        }
+      }
+    },
+    "Taiwan": {
+      "storefront": "tw",
+      "url": "https://apps.apple.com/tw/app/id6751821638?l=en-GB",
+      "prices": {
+        "yearly": {
+          "currency": "TWD",
+          "price": "1490.00",
+          "displayPrice": "NT$1,490.00"
+        },
+        "monthly": {
+          "currency": "TWD",
+          "price": "190.00",
+          "displayPrice": "NT$190.00"
+        },
+        "lifetime": {
+          "currency": "TWD",
+          "price": "2990",
+          "displayPrice": "NT$2,990.00"
+        }
+      }
+    },
+    "Tajikistan": {
+      "storefront": "tj",
+      "url": "https://apps.apple.com/tj/app/id6751821638?l=en-GB",
+      "prices": {
+        "yearly": {
+          "currency": "USD",
+          "price": "49.99",
+          "displayPrice": "USD 49.99"
+        },
+        "monthly": {
+          "currency": "USD",
+          "price": "6.99",
+          "displayPrice": "USD 6.99"
+        },
+        "lifetime": {
+          "currency": "USD",
+          "price": "99.99",
+          "displayPrice": "USD 99.99"
+        }
+      }
+    },
+    "Tanzania": {
+      "storefront": "tz",
+      "url": "https://apps.apple.com/tz/app/id6751821638?l=en-GB",
+      "prices": {
+        "yearly": {
+          "currency": "TZS",
+          "price": "129900.00",
+          "displayPrice": "129,900.00 TZS"
+        },
+        "monthly": {
+          "currency": "TZS",
+          "price": "17900.00",
+          "displayPrice": "17,900.00 TZS"
+        },
+        "lifetime": {
+          "currency": "TZS",
+          "price": "299900.0",
+          "displayPrice": "299,900.00 TZS"
+        }
+      }
+    },
+    "Thailand": {
+      "storefront": "th",
+      "url": "https://apps.apple.com/th/app/id6751821638?l=en-GB",
+      "prices": {
+        "yearly": {
+          "currency": "THB",
+          "price": "1490.00",
+          "displayPrice": "฿1,490.00"
+        },
+        "monthly": {
+          "currency": "THB",
+          "price": "199.00",
+          "displayPrice": "฿199.00"
+        },
+        "lifetime": {
+          "currency": "THB",
+          "price": "3990.0",
+          "displayPrice": "฿3,990.00"
+        }
+      }
+    },
+    "Tonga": {
+      "storefront": "to",
+      "url": "https://apps.apple.com/to/app/id6751821638?l=en-GB",
+      "prices": {
+        "yearly": {
+          "currency": "USD",
+          "price": "44.99",
+          "displayPrice": "USD 44.99"
+        },
+        "monthly": {
+          "currency": "USD",
+          "price": "5.99",
+          "displayPrice": "USD 5.99"
+        },
+        "lifetime": {
+          "currency": "USD",
+          "price": "99.99",
+          "displayPrice": "USD 99.99"
+        }
+      }
+    },
+    "Trinidad and Tobago": {
+      "storefront": "tt",
+      "url": "https://apps.apple.com/tt/app/id6751821638?l=en-GB",
+      "prices": {
+        "lifetime": {
+          "currency": "USD",
+          "price": "99.99",
+          "displayPrice": "USD 99.99"
+        },
+        "monthly": {
+          "currency": "USD",
+          "price": "5.99",
+          "displayPrice": "USD 5.99"
+        },
+        "yearly": {
+          "currency": "USD",
+          "price": "44.99",
+          "displayPrice": "USD 44.99"
+        }
+      }
+    },
+    "Tunisia": {
+      "storefront": "tn",
+      "url": "https://apps.apple.com/tn/app/id6751821638?l=en-GB",
+      "prices": {
+        "yearly": {
+          "currency": "USD",
+          "price": "44.99",
+          "displayPrice": "$44.99"
+        },
+        "monthly": {
+          "currency": "USD",
+          "price": "5.99",
+          "displayPrice": "$5.99"
+        },
+        "lifetime": {
+          "currency": "USD",
+          "price": "99.99",
+          "displayPrice": "$99.99"
+        }
+      }
+    },
+    "Turkmenistan": {
+      "storefront": "tm",
+      "url": "https://apps.apple.com/tm/app/id6751821638?l=en-GB",
+      "prices": {
+        "lifetime": {
+          "currency": "USD",
+          "price": "99.99",
+          "displayPrice": "USD 99.99"
+        },
+        "monthly": {
+          "currency": "USD",
+          "price": "5.99",
+          "displayPrice": "USD 5.99"
+        },
+        "yearly": {
+          "currency": "USD",
+          "price": "44.99",
+          "displayPrice": "USD 44.99"
+        }
+      }
+    },
+    "Turks and Caicos Islands": {
+      "storefront": "tc",
+      "url": "https://apps.apple.com/tc/app/id6751821638?l=en-GB",
+      "prices": {
+        "yearly": {
+          "currency": "USD",
+          "price": "44.99",
+          "displayPrice": "USD 44.99"
+        },
+        "monthly": {
+          "currency": "USD",
+          "price": "5.99",
+          "displayPrice": "USD 5.99"
+        },
+        "lifetime": {
+          "currency": "USD",
+          "price": "99.99",
+          "displayPrice": "USD 99.99"
+        }
+      }
+    },
+    "Türkiye": {
+      "storefront": "tr",
+      "url": "https://apps.apple.com/tr/app/id6751821638?l=en-GB",
+      "prices": {
+        "yearly": {
+          "currency": "TRY",
+          "price": "2499.99",
+          "displayPrice": "₺2.499,99"
+        },
+        "monthly": {
+          "currency": "TRY",
+          "price": "299.99",
+          "displayPrice": "₺299,99"
+        },
+        "lifetime": {
+          "currency": "TRY",
+          "price": "4999.99",
+          "displayPrice": "₺4.999,99"
+        }
+      }
+    },
+    "Uganda": {
+      "storefront": "ug",
+      "url": "https://apps.apple.com/ug/app/id6751821638?l=en-GB",
+      "prices": {
+        "yearly": {
+          "currency": "USD",
+          "price": "49.99",
+          "displayPrice": "USD 49.99"
+        },
+        "monthly": {
+          "currency": "USD",
+          "price": "6.99",
+          "displayPrice": "USD 6.99"
+        },
+        "lifetime": {
+          "currency": "USD",
+          "price": "119.99",
+          "displayPrice": "USD 119.99"
+        }
+      }
+    },
+    "Ukraine": {
+      "storefront": "ua",
+      "url": "https://apps.apple.com/ua/app/id6751821638",
+      "prices": {
+        "yearly": {
+          "currency": "USD",
+          "price": "49.99",
+          "displayPrice": "49,99 USD"
+        },
+        "monthly": {
+          "currency": "USD",
+          "price": "6.99",
+          "displayPrice": "6,99 USD"
+        },
+        "lifetime": {
+          "currency": "USD",
+          "price": "119.99",
+          "displayPrice": "119,99 USD"
+        }
+      }
+    },
+    "United Arab Emirates": {
+      "storefront": "ae",
+      "url": "https://apps.apple.com/ae/app/id6751821638?l=en-GB",
+      "prices": {
+        "yearly": {
+          "currency": "AED",
+          "price": "179.99",
+          "displayPrice": "AED 179.99"
+        },
+        "monthly": {
+          "currency": "AED",
+          "price": "22.99",
+          "displayPrice": "AED 22.99"
+        },
+        "lifetime": {
+          "currency": "AED",
+          "price": "399.99",
+          "displayPrice": "AED 399.99"
+        }
+      }
+    },
+    "United Kingdom": {
+      "storefront": "gb",
+      "url": "https://apps.apple.com/gb/app/id6751821638",
+      "prices": {
+        "yearly": {
+          "currency": "GBP",
+          "price": "44.99",
+          "displayPrice": "£44.99"
+        },
+        "monthly": {
+          "currency": "GBP",
+          "price": "5.99",
+          "displayPrice": "£5.99"
+        },
+        "lifetime": {
+          "currency": "GBP",
+          "price": "99.99",
+          "displayPrice": "£99.99"
+        }
+      }
+    },
+    "United States": {
+      "storefront": "us",
+      "url": "https://apps.apple.com/us/app/id6751821638?l=en-GB",
+      "prices": {
+        "yearly": {
+          "currency": "USD",
+          "price": "44.99",
+          "displayPrice": "$44.99"
+        },
+        "monthly": {
+          "currency": "USD",
+          "price": "5.99",
+          "displayPrice": "$5.99"
+        },
+        "lifetime": {
+          "currency": "USD",
+          "price": "99.99",
+          "displayPrice": "$99.99"
+        }
+      }
+    },
+    "Uruguay": {
+      "storefront": "uy",
+      "url": "https://apps.apple.com/uy/app/id6751821638?l=en-GB",
+      "prices": {
+        "yearly": {
+          "currency": "USD",
+          "price": "44.99",
+          "displayPrice": "USD 44.99"
+        },
+        "monthly": {
+          "currency": "USD",
+          "price": "5.99",
+          "displayPrice": "USD 5.99"
+        },
+        "lifetime": {
+          "currency": "USD",
+          "price": "99.99",
+          "displayPrice": "USD 99.99"
+        }
+      }
+    },
+    "Uzbekistan": {
+      "storefront": "uz",
+      "url": "https://apps.apple.com/uz/app/id6751821638?l=en-GB",
+      "prices": {
+        "yearly": {
+          "currency": "USD",
+          "price": "49.99",
+          "displayPrice": "USD 49.99"
+        },
+        "monthly": {
+          "currency": "USD",
+          "price": "6.99",
+          "displayPrice": "USD 6.99"
+        },
+        "lifetime": {
+          "currency": "USD",
+          "price": "99.99",
+          "displayPrice": "USD 99.99"
+        }
+      }
+    },
+    "Vanuatu": {
+      "storefront": "vu",
+      "url": "https://apps.apple.com/vu/app/id6751821638?l=en-GB",
+      "prices": {
+        "yearly": {
+          "currency": "USD",
+          "price": "44.99",
+          "displayPrice": "USD 44.99"
+        },
+        "monthly": {
+          "currency": "USD",
+          "price": "5.99",
+          "displayPrice": "USD 5.99"
+        },
+        "lifetime": {
+          "currency": "USD",
+          "price": "99.99",
+          "displayPrice": "USD 99.99"
+        }
+      }
+    },
+    "Venezuela": {
+      "storefront": "ve",
+      "url": "https://apps.apple.com/ve/app/id6751821638?l=en-GB",
+      "prices": {
+        "yearly": {
+          "currency": "USD",
+          "price": "44.99",
+          "displayPrice": "USD 44.99"
+        },
+        "monthly": {
+          "currency": "USD",
+          "price": "5.99",
+          "displayPrice": "USD 5.99"
+        },
+        "lifetime": {
+          "currency": "USD",
+          "price": "99.99",
+          "displayPrice": "USD 99.99"
+        }
+      }
+    },
+    "Vietnam": {
+      "storefront": "vn",
+      "url": "https://apps.apple.com/vn/app/id6751821638?l=en-GB",
+      "prices": {
+        "yearly": {
+          "currency": "VND",
+          "price": "1299000.00",
+          "displayPrice": "1.299.000đ"
+        },
+        "monthly": {
+          "currency": "VND",
+          "price": "199000.00",
+          "displayPrice": "199.000đ"
+        },
+        "lifetime": {
+          "currency": "VND",
+          "price": "2999000",
+          "displayPrice": "2.999.000đ"
+        }
+      }
+    },
+    "Yemen": {
+      "storefront": "ye",
+      "url": "https://apps.apple.com/ye/app/id6751821638?l=en-GB",
+      "prices": {
+        "yearly": {
+          "currency": "USD",
+          "price": "44.99",
+          "displayPrice": "$44.99"
+        },
+        "monthly": {
+          "currency": "USD",
+          "price": "5.99",
+          "displayPrice": "$5.99"
+        },
+        "lifetime": {
+          "currency": "USD",
+          "price": "99.99",
+          "displayPrice": "$99.99"
+        }
+      }
+    },
+    "Zambia": {
+      "storefront": "zm",
+      "url": "https://apps.apple.com/zm/app/id6751821638?l=en-GB",
+      "prices": {
+        "yearly": {
+          "currency": "USD",
+          "price": "49.99",
+          "displayPrice": "USD 49.99"
+        },
+        "monthly": {
+          "currency": "USD",
+          "price": "6.99",
+          "displayPrice": "USD 6.99"
+        },
+        "lifetime": {
+          "currency": "USD",
+          "price": "119.99",
+          "displayPrice": "USD 119.99"
+        }
+      }
+    },
+    "Zimbabwe": {
+      "storefront": "zw",
+      "url": "https://apps.apple.com/zw/app/id6751821638?l=en-GB",
+      "prices": {
+        "lifetime": {
+          "currency": "USD",
+          "price": "119.99",
+          "displayPrice": "USD 119.99"
+        },
+        "monthly": {
+          "currency": "USD",
+          "price": "6.99",
+          "displayPrice": "USD 6.99"
+        },
+        "yearly": {
+          "currency": "USD",
+          "price": "49.99",
+          "displayPrice": "USD 49.99"
+        }
+      }
+    }
+  }
+}

@@ -1,5 +1,45 @@
 # Regional App Store pricing
 
+## PulseRecipes refresh — 15 November 2026
+
+PulseRecipes Lifetime prices were checked against Apple's public listing for all 175 existing App Store regions. The Netherlands price is now **EUR 6.99**, down from EUR 14.99. Other verified prices include USD 5.99 in the United States, GBP 5.99 in the United Kingdom and JPY 1,000 in Japan. Each response's storefront was checked; region names and currency codes are preserved. Only PulseRecipes prices were updated in this refresh.
+
+Sources: [Netherlands App Store](https://apps.apple.com/nl/app/id6760773764), [United States App Store](https://apps.apple.com/us/app/pulse-recipes/id6760773764?l=en-US&platform=iphone). Other regions use their own storefront code and the same app ID. Localized separators were normalized; the Indonesian display `Rp 119ribu` represents IDR 119,000. The consumer-only source CSV and per-region verification records are outside the repository in `/private/tmp/pulserecipes-prices-2026-11-15/`.
+
+The durable public-only source is `scripts/price-sources/pulserecipes-app-store.json`. The importer uses this snapshot for PulseRecipes instead of the outdated September CSV in Downloads. It validates the app/product identity, storefront URL and normalized amount against the original App Store display, including Indonesian thousand notation. The source stays outside the public build. Future refreshes should replace it with newly verified records. Run `python3 scripts/import_prices.py --source-dir "$HOME/Downloads" --app pulserecipes --check` to verify all 175 PulseRecipes amounts while preserving other apps. The dataset's `importedAt` timestamp records the latest import, while the verification date in this section applies to PulseRecipes.
+
+The changelog now includes **1.1.0, 4 November 2026**, using the English release notes from [Apple's lookup endpoint](https://itunes.apple.com/lookup?id=6760773764&country=us&lang=en_us). The initial 1.0.0 release is preserved.
+
+## PulseFX refresh — 15 November 2026
+
+PulseFX prices were checked directly against Apple's public listing in all 175 existing App Store regions. All 525 plan/region combinations were present; 350 consumer prices changed. Only PulseFX amounts changed; region names, currency codes and every other app's prices are preserved.
+
+The Netherlands baseline is now **EUR 6.99 monthly, EUR 49.99 yearly and EUR 109.99 lifetime**. The United States baseline is USD 5.99, USD 44.99 and USD 99.99 respectively. Sources: [Netherlands App Store](https://apps.apple.com/nl/app/id6751821638?l=en-GB), [United States App Store](https://apps.apple.com/us/app/id6751821638?l=en-GB); other regions use the same app ID and their own storefront code. Each response's storefront was checked before accepting its prices. Currency symbols were checked against the existing region currency; localized decimal/group separators and Indonesian `ribu`/`juta` amounts were normalized without currency conversion.
+
+The reviewed public snapshot is retained in `scripts/price-sources/pulsefx-app-store.json`, including each exact storefront URL, displayed price, currency and normalized amount. It supersedes the September PulseFX CSVs and is excluded from the static build. The importer and source-comparison tests use this snapshot for PulseFX, so older exports cannot overwrite the refresh. Replace the snapshot with newly reviewed prices for future updates. `importedAt` records the dataset import; the snapshot's `verifiedAt` records the PulseFX App Store check.
+
+```sh
+python3 scripts/import_prices.py --source-dir "$HOME/Downloads" --app pulsefx
+python3 scripts/import_prices.py --source-dir "$HOME/Downloads" --app pulsefx --check
+```
+
+The changelog was verified against the iOS and macOS listings: the latest public release is **2.0.2, October 28, 2026**. Version 2.1.0 is present in local development sources but was not listed as released, so it is excluded. The 1.1 release date is February 16, 2026.
+
+## PulseVinyl refresh — 15 November 2026
+
+All **525 PulseVinyl prices across 175 App Store regions** were refreshed on 15 November 2026. PulseVinyl uses the reviewed public App Store snapshot in `scripts/price-sources/pulsevinyl-app-store.json`. Each record retains its exact storefront URL and displayed consumer prices. Regular Monthly, Yearly and Lifetime products are selected by their full product names; the separate launch Lifetime offer is excluded. Localized decimal and grouping separators are normalized without currency conversion. This snapshot supersedes the September PulseVinyl CSV exports.
+
+The Netherlands prices are **EUR 1.99 monthly, EUR 8.99 yearly and EUR 29.99 lifetime**. The US and UK prices are respectively USD/GBP 1.99, 7.99 and 24.99. Source: [Netherlands App Store](https://apps.apple.com/nl/app/pulse-vinyl/id6772808092?l=en-GB). Public version **1.3.0 was released on 9 November 2026**; the site also includes the missing 1.2.2 and 1.0.1 entries and corrects the initial release date to 23 June 2026.
+
+Update only PulseVinyl with the commands below. `--app` preserves every other app's current prices, including independent refreshes. The source directory is not read for PulseVinyl because its current source is the checked-in public snapshot.
+
+```sh
+python3 scripts/import_prices.py --source-dir "$HOME/Downloads" --app pulsevinyl
+python3 scripts/import_prices.py --source-dir "$HOME/Downloads" --app pulsevinyl --check
+```
+
+For a future price change, replace the snapshot with newly reviewed storefront prices before importing. The source keeps consumer amounts only and is excluded from the static build. `importedAt` records the dataset import, while the snapshot's `verifiedAt` records this App Store check. Full imports for other apps still need fresh exports; do not use their outdated September files.
+
 ## Updating prices
 
 Keep the original App Store exports outside this repository, for example in Downloads. Never place them in `data/`, `images/`, or `dist/`: they contain private proceeds fields.

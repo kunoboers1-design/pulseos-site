@@ -1,0 +1,1934 @@
+{
+  "appId": "6760773764",
+  "verifiedAt": "2026-11-15T14:22:33+00:00",
+  "productNames": {
+    "lifetime": "Pulse Recipes Premium"
+  },
+  "regions": {
+    "Afghanistan": {
+      "storefront": "af",
+      "url": "https://apps.apple.com/af/app/id6760773764",
+      "prices": {
+        "lifetime": {
+          "currency": "USD",
+          "price": "5.99",
+          "displayPrice": "USD 5.99"
+        }
+      }
+    },
+    "Albania": {
+      "storefront": "al",
+      "url": "https://apps.apple.com/al/app/id6760773764",
+      "prices": {
+        "lifetime": {
+          "currency": "USD",
+          "price": "6.99",
+          "displayPrice": "USD 6.99"
+        }
+      }
+    },
+    "Algeria": {
+      "storefront": "dz",
+      "url": "https://apps.apple.com/dz/app/id6760773764",
+      "prices": {
+        "lifetime": {
+          "currency": "USD",
+          "price": "5.99",
+          "displayPrice": "$5.99"
+        }
+      }
+    },
+    "Angola": {
+      "storefront": "ao",
+      "url": "https://apps.apple.com/ao/app/id6760773764",
+      "prices": {
+        "lifetime": {
+          "currency": "USD",
+          "price": "5.99",
+          "displayPrice": "USD 5.99"
+        }
+      }
+    },
+    "Anguilla": {
+      "storefront": "ai",
+      "url": "https://apps.apple.com/ai/app/id6760773764",
+      "prices": {
+        "lifetime": {
+          "currency": "USD",
+          "price": "5.99",
+          "displayPrice": "USD 5.99"
+        }
+      }
+    },
+    "Antigua and Barbuda": {
+      "storefront": "ag",
+      "url": "https://apps.apple.com/ag/app/id6760773764",
+      "prices": {
+        "lifetime": {
+          "currency": "USD",
+          "price": "5.99",
+          "displayPrice": "USD 5.99"
+        }
+      }
+    },
+    "Argentina": {
+      "storefront": "ar",
+      "url": "https://apps.apple.com/ar/app/id6760773764",
+      "prices": {
+        "lifetime": {
+          "currency": "USD",
+          "price": "5.99",
+          "displayPrice": "USD 5.99"
+        }
+      }
+    },
+    "Armenia": {
+      "storefront": "am",
+      "url": "https://apps.apple.com/am/app/id6760773764",
+      "prices": {
+        "lifetime": {
+          "currency": "USD",
+          "price": "6.99",
+          "displayPrice": "USD 6.99"
+        }
+      }
+    },
+    "Australia": {
+      "storefront": "au",
+      "url": "https://apps.apple.com/au/app/id6760773764",
+      "prices": {
+        "lifetime": {
+          "currency": "AUD",
+          "price": "9.99",
+          "displayPrice": "$9.99"
+        }
+      }
+    },
+    "Austria": {
+      "storefront": "at",
+      "url": "https://apps.apple.com/at/app/id6760773764",
+      "prices": {
+        "lifetime": {
+          "currency": "EUR",
+          "price": "6.99",
+          "displayPrice": "6,99 €"
+        }
+      }
+    },
+    "Azerbaijan": {
+      "storefront": "az",
+      "url": "https://apps.apple.com/az/app/id6760773764",
+      "prices": {
+        "lifetime": {
+          "currency": "USD",
+          "price": "6.99",
+          "displayPrice": "USD 6.99"
+        }
+      }
+    },
+    "Bahamas": {
+      "storefront": "bs",
+      "url": "https://apps.apple.com/bs/app/id6760773764",
+      "prices": {
+        "lifetime": {
+          "currency": "USD",
+          "price": "6.99",
+          "displayPrice": "USD 6.99"
+        }
+      }
+    },
+    "Bahrain": {
+      "storefront": "bh",
+      "url": "https://apps.apple.com/bh/app/id6760773764",
+      "prices": {
+        "lifetime": {
+          "currency": "USD",
+          "price": "6.99",
+          "displayPrice": "$6.99"
+        }
+      }
+    },
+    "Barbados": {
+      "storefront": "bb",
+      "url": "https://apps.apple.com/bb/app/id6760773764",
+      "prices": {
+        "lifetime": {
+          "currency": "USD",
+          "price": "6.99",
+          "displayPrice": "USD 6.99"
+        }
+      }
+    },
+    "Belarus": {
+      "storefront": "by",
+      "url": "https://apps.apple.com/by/app/id6760773764",
+      "prices": {
+        "lifetime": {
+          "currency": "USD",
+          "price": "6.99",
+          "displayPrice": "USD 6.99"
+        }
+      }
+    },
+    "Belgium": {
+      "storefront": "be",
+      "url": "https://apps.apple.com/be/app/id6760773764",
+      "prices": {
+        "lifetime": {
+          "currency": "EUR",
+          "price": "6.99",
+          "displayPrice": "6,99 €"
+        }
+      }
+    },
+    "Belize": {
+      "storefront": "bz",
+      "url": "https://apps.apple.com/bz/app/id6760773764",
+      "prices": {
+        "lifetime": {
+          "currency": "USD",
+          "price": "5.99",
+          "displayPrice": "USD 5.99"
+        }
+      }
+    },
+    "Benin": {
+      "storefront": "bj",
+      "url": "https://apps.apple.com/bj/app/id6760773764?l=en-GB",
+      "prices": {
+        "lifetime": {
+          "currency": "USD",
+          "price": "6.99",
+          "displayPrice": "USD 6.99"
+        }
+      }
+    },
+    "Bermuda": {
+      "storefront": "bm",
+      "url": "https://apps.apple.com/bm/app/id6760773764",
+      "prices": {
+        "lifetime": {
+          "currency": "USD",
+          "price": "5.99",
+          "displayPrice": "USD 5.99"
+        }
+      }
+    },
+    "Bhutan": {
+      "storefront": "bt",
+      "url": "https://apps.apple.com/bt/app/id6760773764",
+      "prices": {
+        "lifetime": {
+          "currency": "USD",
+          "price": "5.99",
+          "displayPrice": "USD 5.99"
+        }
+      }
+    },
+    "Bolivia": {
+      "storefront": "bo",
+      "url": "https://apps.apple.com/bo/app/id6760773764",
+      "prices": {
+        "lifetime": {
+          "currency": "USD",
+          "price": "5.99",
+          "displayPrice": "USD 5.99"
+        }
+      }
+    },
+    "Bosnia and Herzegovina": {
+      "storefront": "ba",
+      "url": "https://apps.apple.com/ba/app/id6760773764",
+      "prices": {
+        "lifetime": {
+          "currency": "EUR",
+          "price": "6.99",
+          "displayPrice": "6,99 €"
+        }
+      }
+    },
+    "Botswana": {
+      "storefront": "bw",
+      "url": "https://apps.apple.com/bw/app/id6760773764",
+      "prices": {
+        "lifetime": {
+          "currency": "USD",
+          "price": "5.99",
+          "displayPrice": "USD 5.99"
+        }
+      }
+    },
+    "Brazil": {
+      "storefront": "br",
+      "url": "https://apps.apple.com/br/app/id6760773764",
+      "prices": {
+        "lifetime": {
+          "currency": "BRL",
+          "price": "39.90",
+          "displayPrice": "R$ 39,90"
+        }
+      }
+    },
+    "British Virgin Islands": {
+      "storefront": "vg",
+      "url": "https://apps.apple.com/vg/app/id6760773764",
+      "prices": {
+        "lifetime": {
+          "currency": "USD",
+          "price": "5.99",
+          "displayPrice": "USD 5.99"
+        }
+      }
+    },
+    "Brunei": {
+      "storefront": "bn",
+      "url": "https://apps.apple.com/bn/app/id6760773764",
+      "prices": {
+        "lifetime": {
+          "currency": "USD",
+          "price": "5.99",
+          "displayPrice": "USD 5.99"
+        }
+      }
+    },
+    "Bulgaria": {
+      "storefront": "bg",
+      "url": "https://apps.apple.com/bg/app/id6760773764",
+      "prices": {
+        "lifetime": {
+          "currency": "EUR",
+          "price": "6.99",
+          "displayPrice": "6,99 €"
+        }
+      }
+    },
+    "Burkina Faso": {
+      "storefront": "bf",
+      "url": "https://apps.apple.com/bf/app/id6760773764?l=en-GB",
+      "prices": {
+        "lifetime": {
+          "currency": "USD",
+          "price": "5.99",
+          "displayPrice": "USD 5.99"
+        }
+      }
+    },
+    "Cambodia": {
+      "storefront": "kh",
+      "url": "https://apps.apple.com/kh/app/id6760773764",
+      "prices": {
+        "lifetime": {
+          "currency": "USD",
+          "price": "6.99",
+          "displayPrice": "USD 6.99"
+        }
+      }
+    },
+    "Cameroon": {
+      "storefront": "cm",
+      "url": "https://apps.apple.com/cm/app/id6760773764",
+      "prices": {
+        "lifetime": {
+          "currency": "USD",
+          "price": "6.99",
+          "displayPrice": "6,99 $US"
+        }
+      }
+    },
+    "Canada": {
+      "storefront": "ca",
+      "url": "https://apps.apple.com/ca/app/id6760773764",
+      "prices": {
+        "lifetime": {
+          "currency": "CAD",
+          "price": "7.99",
+          "displayPrice": "$7.99"
+        }
+      }
+    },
+    "Cape Verde": {
+      "storefront": "cv",
+      "url": "https://apps.apple.com/cv/app/id6760773764",
+      "prices": {
+        "lifetime": {
+          "currency": "USD",
+          "price": "5.99",
+          "displayPrice": "USD 5.99"
+        }
+      }
+    },
+    "Cayman Islands": {
+      "storefront": "ky",
+      "url": "https://apps.apple.com/ky/app/id6760773764",
+      "prices": {
+        "lifetime": {
+          "currency": "USD",
+          "price": "5.99",
+          "displayPrice": "USD 5.99"
+        }
+      }
+    },
+    "Chad": {
+      "storefront": "td",
+      "url": "https://apps.apple.com/td/app/id6760773764",
+      "prices": {
+        "lifetime": {
+          "currency": "USD",
+          "price": "5.99",
+          "displayPrice": "USD 5.99"
+        }
+      }
+    },
+    "Chile": {
+      "storefront": "cl",
+      "url": "https://apps.apple.com/cl/app/id6760773764",
+      "prices": {
+        "lifetime": {
+          "currency": "CLP",
+          "price": "6990",
+          "displayPrice": "$6.990"
+        }
+      }
+    },
+    "China mainland": {
+      "storefront": "cn",
+      "url": "https://apps.apple.com/cn/app/id6760773764",
+      "prices": {
+        "lifetime": {
+          "currency": "CNY",
+          "price": "38.00",
+          "displayPrice": "¥38.00"
+        }
+      }
+    },
+    "Colombia": {
+      "storefront": "co",
+      "url": "https://apps.apple.com/co/app/id6760773764",
+      "prices": {
+        "lifetime": {
+          "currency": "COP",
+          "price": "29900.00",
+          "displayPrice": "$ 29.900,00"
+        }
+      }
+    },
+    "Congo, Democratic Republic of the": {
+      "storefront": "cd",
+      "url": "https://apps.apple.com/cd/app/id6760773764",
+      "prices": {
+        "lifetime": {
+          "currency": "USD",
+          "price": "5.99",
+          "displayPrice": "USD 5.99"
+        }
+      }
+    },
+    "Congo, Republic of the": {
+      "storefront": "cg",
+      "url": "https://apps.apple.com/cg/app/id6760773764",
+      "prices": {
+        "lifetime": {
+          "currency": "USD",
+          "price": "6.99",
+          "displayPrice": "USD 6.99"
+        }
+      }
+    },
+    "Costa Rica": {
+      "storefront": "cr",
+      "url": "https://apps.apple.com/cr/app/id6760773764",
+      "prices": {
+        "lifetime": {
+          "currency": "USD",
+          "price": "5.99",
+          "displayPrice": "USD 5.99"
+        }
+      }
+    },
+    "Croatia": {
+      "storefront": "hr",
+      "url": "https://apps.apple.com/hr/app/id6760773764",
+      "prices": {
+        "lifetime": {
+          "currency": "EUR",
+          "price": "6.99",
+          "displayPrice": "6,99 €"
+        }
+      }
+    },
+    "Cyprus": {
+      "storefront": "cy",
+      "url": "https://apps.apple.com/cy/app/id6760773764",
+      "prices": {
+        "lifetime": {
+          "currency": "EUR",
+          "price": "6.99",
+          "displayPrice": "6,99 €"
+        }
+      }
+    },
+    "Czech Republic": {
+      "storefront": "cz",
+      "url": "https://apps.apple.com/cz/app/id6760773764",
+      "prices": {
+        "lifetime": {
+          "currency": "CZK",
+          "price": "149.00",
+          "displayPrice": "149,00 Kč"
+        }
+      }
+    },
+    "Côte d’Ivoire": {
+      "storefront": "ci",
+      "url": "https://apps.apple.com/ci/app/id6760773764",
+      "prices": {
+        "lifetime": {
+          "currency": "USD",
+          "price": "6.99",
+          "displayPrice": "6,99 $US"
+        }
+      }
+    },
+    "Denmark": {
+      "storefront": "dk",
+      "url": "https://apps.apple.com/dk/app/id6760773764",
+      "prices": {
+        "lifetime": {
+          "currency": "DKK",
+          "price": "49.00",
+          "displayPrice": "49,00 kr"
+        }
+      }
+    },
+    "Dominica": {
+      "storefront": "dm",
+      "url": "https://apps.apple.com/dm/app/id6760773764",
+      "prices": {
+        "lifetime": {
+          "currency": "USD",
+          "price": "5.99",
+          "displayPrice": "USD 5.99"
+        }
+      }
+    },
+    "Dominican Republic": {
+      "storefront": "do",
+      "url": "https://apps.apple.com/do/app/id6760773764",
+      "prices": {
+        "lifetime": {
+          "currency": "USD",
+          "price": "5.99",
+          "displayPrice": "USD 5.99"
+        }
+      }
+    },
+    "Ecuador": {
+      "storefront": "ec",
+      "url": "https://apps.apple.com/ec/app/id6760773764",
+      "prices": {
+        "lifetime": {
+          "currency": "USD",
+          "price": "5.99",
+          "displayPrice": "USD 5.99"
+        }
+      }
+    },
+    "Egypt": {
+      "storefront": "eg",
+      "url": "https://apps.apple.com/eg/app/id6760773764",
+      "prices": {
+        "lifetime": {
+          "currency": "EGP",
+          "price": "299.99",
+          "displayPrice": "EGP 299.99"
+        }
+      }
+    },
+    "El Salvador": {
+      "storefront": "sv",
+      "url": "https://apps.apple.com/sv/app/id6760773764",
+      "prices": {
+        "lifetime": {
+          "currency": "USD",
+          "price": "5.99",
+          "displayPrice": "USD 5.99"
+        }
+      }
+    },
+    "Estonia": {
+      "storefront": "ee",
+      "url": "https://apps.apple.com/ee/app/id6760773764",
+      "prices": {
+        "lifetime": {
+          "currency": "EUR",
+          "price": "6.99",
+          "displayPrice": "6,99 €"
+        }
+      }
+    },
+    "Eswatini": {
+      "storefront": "sz",
+      "url": "https://apps.apple.com/sz/app/id6760773764",
+      "prices": {
+        "lifetime": {
+          "currency": "USD",
+          "price": "5.99",
+          "displayPrice": "USD 5.99"
+        }
+      }
+    },
+    "Fiji": {
+      "storefront": "fj",
+      "url": "https://apps.apple.com/fj/app/id6760773764",
+      "prices": {
+        "lifetime": {
+          "currency": "USD",
+          "price": "5.99",
+          "displayPrice": "USD 5.99"
+        }
+      }
+    },
+    "Finland": {
+      "storefront": "fi",
+      "url": "https://apps.apple.com/fi/app/id6760773764",
+      "prices": {
+        "lifetime": {
+          "currency": "EUR",
+          "price": "6.99",
+          "displayPrice": "6,99 €"
+        }
+      }
+    },
+    "France": {
+      "storefront": "fr",
+      "url": "https://apps.apple.com/fr/app/id6760773764?l=en-GB",
+      "prices": {
+        "lifetime": {
+          "currency": "EUR",
+          "price": "6.99",
+          "displayPrice": "6,99 €"
+        }
+      }
+    },
+    "Gabon": {
+      "storefront": "ga",
+      "url": "https://apps.apple.com/ga/app/id6760773764",
+      "prices": {
+        "lifetime": {
+          "currency": "USD",
+          "price": "5.99",
+          "displayPrice": "USD 5.99"
+        }
+      }
+    },
+    "Gambia": {
+      "storefront": "gm",
+      "url": "https://apps.apple.com/gm/app/id6760773764",
+      "prices": {
+        "lifetime": {
+          "currency": "USD",
+          "price": "5.99",
+          "displayPrice": "USD 5.99"
+        }
+      }
+    },
+    "Georgia": {
+      "storefront": "ge",
+      "url": "https://apps.apple.com/ge/app/id6760773764",
+      "prices": {
+        "lifetime": {
+          "currency": "USD",
+          "price": "6.99",
+          "displayPrice": "USD 6.99"
+        }
+      }
+    },
+    "Germany": {
+      "storefront": "de",
+      "url": "https://apps.apple.com/de/app/id6760773764",
+      "prices": {
+        "lifetime": {
+          "currency": "EUR",
+          "price": "6.99",
+          "displayPrice": "6,99 €"
+        }
+      }
+    },
+    "Ghana": {
+      "storefront": "gh",
+      "url": "https://apps.apple.com/gh/app/id6760773764",
+      "prices": {
+        "lifetime": {
+          "currency": "USD",
+          "price": "6.99",
+          "displayPrice": "USD 6.99"
+        }
+      }
+    },
+    "Greece": {
+      "storefront": "gr",
+      "url": "https://apps.apple.com/gr/app/id6760773764",
+      "prices": {
+        "lifetime": {
+          "currency": "EUR",
+          "price": "6.99",
+          "displayPrice": "6,99 €"
+        }
+      }
+    },
+    "Grenada": {
+      "storefront": "gd",
+      "url": "https://apps.apple.com/gd/app/id6760773764",
+      "prices": {
+        "lifetime": {
+          "currency": "USD",
+          "price": "5.99",
+          "displayPrice": "USD 5.99"
+        }
+      }
+    },
+    "Guatemala": {
+      "storefront": "gt",
+      "url": "https://apps.apple.com/gt/app/id6760773764",
+      "prices": {
+        "lifetime": {
+          "currency": "USD",
+          "price": "5.99",
+          "displayPrice": "USD 5.99"
+        }
+      }
+    },
+    "Guinea-Bissau": {
+      "storefront": "gw",
+      "url": "https://apps.apple.com/gw/app/id6760773764",
+      "prices": {
+        "lifetime": {
+          "currency": "USD",
+          "price": "5.99",
+          "displayPrice": "USD 5.99"
+        }
+      }
+    },
+    "Guyana": {
+      "storefront": "gy",
+      "url": "https://apps.apple.com/gy/app/id6760773764",
+      "prices": {
+        "lifetime": {
+          "currency": "USD",
+          "price": "5.99",
+          "displayPrice": "USD 5.99"
+        }
+      }
+    },
+    "Honduras": {
+      "storefront": "hn",
+      "url": "https://apps.apple.com/hn/app/id6760773764",
+      "prices": {
+        "lifetime": {
+          "currency": "USD",
+          "price": "5.99",
+          "displayPrice": "USD 5.99"
+        }
+      }
+    },
+    "Hong Kong": {
+      "storefront": "hk",
+      "url": "https://apps.apple.com/hk/app/id6760773764",
+      "prices": {
+        "lifetime": {
+          "currency": "HKD",
+          "price": "48.00",
+          "displayPrice": "HK$ 48.00"
+        }
+      }
+    },
+    "Hungary": {
+      "storefront": "hu",
+      "url": "https://apps.apple.com/hu/app/id6760773764",
+      "prices": {
+        "lifetime": {
+          "currency": "HUF",
+          "price": "2490.00",
+          "displayPrice": "HUF2,490.00"
+        }
+      }
+    },
+    "Iceland": {
+      "storefront": "is",
+      "url": "https://apps.apple.com/is/app/id6760773764",
+      "prices": {
+        "lifetime": {
+          "currency": "USD",
+          "price": "6.99",
+          "displayPrice": "USD 6.99"
+        }
+      }
+    },
+    "India": {
+      "storefront": "in",
+      "url": "https://apps.apple.com/in/app/id6760773764",
+      "prices": {
+        "lifetime": {
+          "currency": "INR",
+          "price": "599",
+          "displayPrice": "₹ 599"
+        }
+      }
+    },
+    "Indonesia": {
+      "storefront": "id",
+      "url": "https://apps.apple.com/id/app/id6760773764",
+      "prices": {
+        "lifetime": {
+          "currency": "IDR",
+          "price": "119000",
+          "displayPrice": "Rp 119ribu"
+        }
+      }
+    },
+    "Iraq": {
+      "storefront": "iq",
+      "url": "https://apps.apple.com/iq/app/id6760773764",
+      "prices": {
+        "lifetime": {
+          "currency": "USD",
+          "price": "5.99",
+          "displayPrice": "$5.99"
+        }
+      }
+    },
+    "Ireland": {
+      "storefront": "ie",
+      "url": "https://apps.apple.com/ie/app/id6760773764",
+      "prices": {
+        "lifetime": {
+          "currency": "EUR",
+          "price": "6.99",
+          "displayPrice": "€6.99"
+        }
+      }
+    },
+    "Israel": {
+      "storefront": "il",
+      "url": "https://apps.apple.com/il/app/id6760773764",
+      "prices": {
+        "lifetime": {
+          "currency": "ILS",
+          "price": "19.90",
+          "displayPrice": "₪19.90"
+        }
+      }
+    },
+    "Italy": {
+      "storefront": "it",
+      "url": "https://apps.apple.com/it/app/id6760773764",
+      "prices": {
+        "lifetime": {
+          "currency": "EUR",
+          "price": "6.99",
+          "displayPrice": "6,99 €"
+        }
+      }
+    },
+    "Jamaica": {
+      "storefront": "jm",
+      "url": "https://apps.apple.com/jm/app/id6760773764",
+      "prices": {
+        "lifetime": {
+          "currency": "USD",
+          "price": "5.99",
+          "displayPrice": "USD 5.99"
+        }
+      }
+    },
+    "Japan": {
+      "storefront": "jp",
+      "url": "https://apps.apple.com/jp/app/id6760773764",
+      "prices": {
+        "lifetime": {
+          "currency": "JPY",
+          "price": "1000",
+          "displayPrice": "¥1,000"
+        }
+      }
+    },
+    "Jordan": {
+      "storefront": "jo",
+      "url": "https://apps.apple.com/jo/app/id6760773764",
+      "prices": {
+        "lifetime": {
+          "currency": "USD",
+          "price": "5.99",
+          "displayPrice": "$5.99"
+        }
+      }
+    },
+    "Kazakhstan": {
+      "storefront": "kz",
+      "url": "https://apps.apple.com/kz/app/id6760773764",
+      "prices": {
+        "lifetime": {
+          "currency": "KZT",
+          "price": "3490.00",
+          "displayPrice": "3,490.00₸"
+        }
+      }
+    },
+    "Kenya": {
+      "storefront": "ke",
+      "url": "https://apps.apple.com/ke/app/id6760773764",
+      "prices": {
+        "lifetime": {
+          "currency": "USD",
+          "price": "6.99",
+          "displayPrice": "USD 6.99"
+        }
+      }
+    },
+    "Korea, Republic of": {
+      "storefront": "kr",
+      "url": "https://apps.apple.com/kr/app/id6760773764",
+      "prices": {
+        "lifetime": {
+          "currency": "KRW",
+          "price": "9900",
+          "displayPrice": "￦9,900"
+        }
+      }
+    },
+    "Kosovo": {
+      "storefront": "xk",
+      "url": "https://apps.apple.com/xk/app/id6760773764",
+      "prices": {
+        "lifetime": {
+          "currency": "EUR",
+          "price": "6.99",
+          "displayPrice": "6,99 €"
+        }
+      }
+    },
+    "Kuwait": {
+      "storefront": "kw",
+      "url": "https://apps.apple.com/kw/app/id6760773764",
+      "prices": {
+        "lifetime": {
+          "currency": "USD",
+          "price": "5.99",
+          "displayPrice": "$5.99"
+        }
+      }
+    },
+    "Kyrgyzstan": {
+      "storefront": "kg",
+      "url": "https://apps.apple.com/kg/app/id6760773764",
+      "prices": {
+        "lifetime": {
+          "currency": "USD",
+          "price": "6.99",
+          "displayPrice": "USD 6.99"
+        }
+      }
+    },
+    "Laos": {
+      "storefront": "la",
+      "url": "https://apps.apple.com/la/app/id6760773764",
+      "prices": {
+        "lifetime": {
+          "currency": "USD",
+          "price": "6.99",
+          "displayPrice": "USD 6.99"
+        }
+      }
+    },
+    "Latvia": {
+      "storefront": "lv",
+      "url": "https://apps.apple.com/lv/app/id6760773764",
+      "prices": {
+        "lifetime": {
+          "currency": "EUR",
+          "price": "6.99",
+          "displayPrice": "6,99 €"
+        }
+      }
+    },
+    "Lebanon": {
+      "storefront": "lb",
+      "url": "https://apps.apple.com/lb/app/id6760773764",
+      "prices": {
+        "lifetime": {
+          "currency": "USD",
+          "price": "5.99",
+          "displayPrice": "$5.99"
+        }
+      }
+    },
+    "Liberia": {
+      "storefront": "lr",
+      "url": "https://apps.apple.com/lr/app/id6760773764",
+      "prices": {
+        "lifetime": {
+          "currency": "USD",
+          "price": "5.99",
+          "displayPrice": "USD 5.99"
+        }
+      }
+    },
+    "Libya": {
+      "storefront": "ly",
+      "url": "https://apps.apple.com/ly/app/id6760773764",
+      "prices": {
+        "lifetime": {
+          "currency": "USD",
+          "price": "5.99",
+          "displayPrice": "$5.99"
+        }
+      }
+    },
+    "Lithuania": {
+      "storefront": "lt",
+      "url": "https://apps.apple.com/lt/app/id6760773764",
+      "prices": {
+        "lifetime": {
+          "currency": "EUR",
+          "price": "6.99",
+          "displayPrice": "6,99 €"
+        }
+      }
+    },
+    "Luxembourg": {
+      "storefront": "lu",
+      "url": "https://apps.apple.com/lu/app/id6760773764",
+      "prices": {
+        "lifetime": {
+          "currency": "EUR",
+          "price": "6.99",
+          "displayPrice": "6,99 €"
+        }
+      }
+    },
+    "Macau": {
+      "storefront": "mo",
+      "url": "https://apps.apple.com/mo/app/id6760773764",
+      "prices": {
+        "lifetime": {
+          "currency": "USD",
+          "price": "5.99",
+          "displayPrice": "USD 5.99"
+        }
+      }
+    },
+    "Madagascar": {
+      "storefront": "mg",
+      "url": "https://apps.apple.com/mg/app/id6760773764",
+      "prices": {
+        "lifetime": {
+          "currency": "USD",
+          "price": "5.99",
+          "displayPrice": "USD 5.99"
+        }
+      }
+    },
+    "Malawi": {
+      "storefront": "mw",
+      "url": "https://apps.apple.com/mw/app/id6760773764",
+      "prices": {
+        "lifetime": {
+          "currency": "USD",
+          "price": "5.99",
+          "displayPrice": "USD 5.99"
+        }
+      }
+    },
+    "Malaysia": {
+      "storefront": "my",
+      "url": "https://apps.apple.com/my/app/id6760773764",
+      "prices": {
+        "lifetime": {
+          "currency": "MYR",
+          "price": "29.90",
+          "displayPrice": "RM29.90"
+        }
+      }
+    },
+    "Maldives": {
+      "storefront": "mv",
+      "url": "https://apps.apple.com/mv/app/id6760773764",
+      "prices": {
+        "lifetime": {
+          "currency": "USD",
+          "price": "5.99",
+          "displayPrice": "USD 5.99"
+        }
+      }
+    },
+    "Mali": {
+      "storefront": "ml",
+      "url": "https://apps.apple.com/ml/app/id6760773764",
+      "prices": {
+        "lifetime": {
+          "currency": "USD",
+          "price": "5.99",
+          "displayPrice": "USD 5.99"
+        }
+      }
+    },
+    "Malta": {
+      "storefront": "mt",
+      "url": "https://apps.apple.com/mt/app/id6760773764",
+      "prices": {
+        "lifetime": {
+          "currency": "EUR",
+          "price": "6.99",
+          "displayPrice": "6,99 €"
+        }
+      }
+    },
+    "Mauritania": {
+      "storefront": "mr",
+      "url": "https://apps.apple.com/mr/app/id6760773764",
+      "prices": {
+        "lifetime": {
+          "currency": "USD",
+          "price": "5.99",
+          "displayPrice": "$5.99"
+        }
+      }
+    },
+    "Mauritius": {
+      "storefront": "mu",
+      "url": "https://apps.apple.com/mu/app/id6760773764",
+      "prices": {
+        "lifetime": {
+          "currency": "USD",
+          "price": "6.99",
+          "displayPrice": "USD 6.99"
+        }
+      }
+    },
+    "Mexico": {
+      "storefront": "mx",
+      "url": "https://apps.apple.com/mx/app/id6760773764",
+      "prices": {
+        "lifetime": {
+          "currency": "MXN",
+          "price": "129.00",
+          "displayPrice": "$129.00"
+        }
+      }
+    },
+    "Micronesia": {
+      "storefront": "fm",
+      "url": "https://apps.apple.com/fm/app/id6760773764",
+      "prices": {
+        "lifetime": {
+          "currency": "USD",
+          "price": "5.99",
+          "displayPrice": "USD 5.99"
+        }
+      }
+    },
+    "Moldova": {
+      "storefront": "md",
+      "url": "https://apps.apple.com/md/app/id6760773764",
+      "prices": {
+        "lifetime": {
+          "currency": "USD",
+          "price": "6.99",
+          "displayPrice": "USD 6.99"
+        }
+      }
+    },
+    "Mongolia": {
+      "storefront": "mn",
+      "url": "https://apps.apple.com/mn/app/id6760773764",
+      "prices": {
+        "lifetime": {
+          "currency": "USD",
+          "price": "5.99",
+          "displayPrice": "USD 5.99"
+        }
+      }
+    },
+    "Montenegro": {
+      "storefront": "me",
+      "url": "https://apps.apple.com/me/app/id6760773764",
+      "prices": {
+        "lifetime": {
+          "currency": "EUR",
+          "price": "5.99",
+          "displayPrice": "5,99 €"
+        }
+      }
+    },
+    "Montserrat": {
+      "storefront": "ms",
+      "url": "https://apps.apple.com/ms/app/id6760773764",
+      "prices": {
+        "lifetime": {
+          "currency": "USD",
+          "price": "5.99",
+          "displayPrice": "USD 5.99"
+        }
+      }
+    },
+    "Morocco": {
+      "storefront": "ma",
+      "url": "https://apps.apple.com/ma/app/id6760773764",
+      "prices": {
+        "lifetime": {
+          "currency": "USD",
+          "price": "6.99",
+          "displayPrice": "$6.99"
+        }
+      }
+    },
+    "Mozambique": {
+      "storefront": "mz",
+      "url": "https://apps.apple.com/mz/app/id6760773764",
+      "prices": {
+        "lifetime": {
+          "currency": "USD",
+          "price": "5.99",
+          "displayPrice": "USD 5.99"
+        }
+      }
+    },
+    "Myanmar": {
+      "storefront": "mm",
+      "url": "https://apps.apple.com/mm/app/id6760773764",
+      "prices": {
+        "lifetime": {
+          "currency": "USD",
+          "price": "5.99",
+          "displayPrice": "USD 5.99"
+        }
+      }
+    },
+    "Namibia": {
+      "storefront": "na",
+      "url": "https://apps.apple.com/na/app/id6760773764",
+      "prices": {
+        "lifetime": {
+          "currency": "USD",
+          "price": "5.99",
+          "displayPrice": "USD 5.99"
+        }
+      }
+    },
+    "Nauru": {
+      "storefront": "nr",
+      "url": "https://apps.apple.com/nr/app/id6760773764",
+      "prices": {
+        "lifetime": {
+          "currency": "USD",
+          "price": "5.99",
+          "displayPrice": "USD 5.99"
+        }
+      }
+    },
+    "Nepal": {
+      "storefront": "np",
+      "url": "https://apps.apple.com/np/app/id6760773764",
+      "prices": {
+        "lifetime": {
+          "currency": "USD",
+          "price": "6.99",
+          "displayPrice": "USD 6.99"
+        }
+      }
+    },
+    "Netherlands": {
+      "storefront": "nl",
+      "url": "https://apps.apple.com/nl/app/id6760773764",
+      "prices": {
+        "lifetime": {
+          "currency": "EUR",
+          "price": "6.99",
+          "displayPrice": "€ 6,99"
+        }
+      }
+    },
+    "New Zealand": {
+      "storefront": "nz",
+      "url": "https://apps.apple.com/nz/app/id6760773764",
+      "prices": {
+        "lifetime": {
+          "currency": "NZD",
+          "price": "9.99",
+          "displayPrice": "$9.99"
+        }
+      }
+    },
+    "Nicaragua": {
+      "storefront": "ni",
+      "url": "https://apps.apple.com/ni/app/id6760773764",
+      "prices": {
+        "lifetime": {
+          "currency": "USD",
+          "price": "5.99",
+          "displayPrice": "USD 5.99"
+        }
+      }
+    },
+    "Niger": {
+      "storefront": "ne",
+      "url": "https://apps.apple.com/ne/app/id6760773764",
+      "prices": {
+        "lifetime": {
+          "currency": "USD",
+          "price": "5.99",
+          "displayPrice": "USD 5.99"
+        }
+      }
+    },
+    "Nigeria": {
+      "storefront": "ng",
+      "url": "https://apps.apple.com/ng/app/id6760773764",
+      "prices": {
+        "lifetime": {
+          "currency": "NGN",
+          "price": "9900.00",
+          "displayPrice": "₦ 9,900.00"
+        }
+      }
+    },
+    "North Macedonia": {
+      "storefront": "mk",
+      "url": "https://apps.apple.com/mk/app/id6760773764",
+      "prices": {
+        "lifetime": {
+          "currency": "USD",
+          "price": "5.99",
+          "displayPrice": "USD 5.99"
+        }
+      }
+    },
+    "Norway": {
+      "storefront": "no",
+      "url": "https://apps.apple.com/no/app/id6760773764",
+      "prices": {
+        "lifetime": {
+          "currency": "NOK",
+          "price": "79.00",
+          "displayPrice": "79,00 kr"
+        }
+      }
+    },
+    "Oman": {
+      "storefront": "om",
+      "url": "https://apps.apple.com/om/app/id6760773764",
+      "prices": {
+        "lifetime": {
+          "currency": "USD",
+          "price": "5.99",
+          "displayPrice": "$5.99"
+        }
+      }
+    },
+    "Pakistan": {
+      "storefront": "pk",
+      "url": "https://apps.apple.com/pk/app/id6760773764",
+      "prices": {
+        "lifetime": {
+          "currency": "PKR",
+          "price": "1700.00",
+          "displayPrice": "Rs 1,700.00"
+        }
+      }
+    },
+    "Palau": {
+      "storefront": "pw",
+      "url": "https://apps.apple.com/pw/app/id6760773764",
+      "prices": {
+        "lifetime": {
+          "currency": "USD",
+          "price": "5.99",
+          "displayPrice": "USD 5.99"
+        }
+      }
+    },
+    "Panama": {
+      "storefront": "pa",
+      "url": "https://apps.apple.com/pa/app/id6760773764",
+      "prices": {
+        "lifetime": {
+          "currency": "USD",
+          "price": "5.99",
+          "displayPrice": "USD 5.99"
+        }
+      }
+    },
+    "Papua New Guinea": {
+      "storefront": "pg",
+      "url": "https://apps.apple.com/pg/app/id6760773764",
+      "prices": {
+        "lifetime": {
+          "currency": "USD",
+          "price": "5.99",
+          "displayPrice": "USD 5.99"
+        }
+      }
+    },
+    "Paraguay": {
+      "storefront": "py",
+      "url": "https://apps.apple.com/py/app/id6760773764",
+      "prices": {
+        "lifetime": {
+          "currency": "USD",
+          "price": "5.99",
+          "displayPrice": "USD 5.99"
+        }
+      }
+    },
+    "Peru": {
+      "storefront": "pe",
+      "url": "https://apps.apple.com/pe/app/id6760773764",
+      "prices": {
+        "lifetime": {
+          "currency": "PEN",
+          "price": "24.90",
+          "displayPrice": "S/ 24.90"
+        }
+      }
+    },
+    "Philippines": {
+      "storefront": "ph",
+      "url": "https://apps.apple.com/ph/app/id6760773764",
+      "prices": {
+        "lifetime": {
+          "currency": "PHP",
+          "price": "399.00",
+          "displayPrice": "₱ 399.00"
+        }
+      }
+    },
+    "Poland": {
+      "storefront": "pl",
+      "url": "https://apps.apple.com/pl/app/id6760773764",
+      "prices": {
+        "lifetime": {
+          "currency": "PLN",
+          "price": "29.99",
+          "displayPrice": "29,99 zł"
+        }
+      }
+    },
+    "Portugal": {
+      "storefront": "pt",
+      "url": "https://apps.apple.com/pt/app/id6760773764",
+      "prices": {
+        "lifetime": {
+          "currency": "EUR",
+          "price": "6.99",
+          "displayPrice": "6,99 €"
+        }
+      }
+    },
+    "Qatar": {
+      "storefront": "qa",
+      "url": "https://apps.apple.com/qa/app/id6760773764",
+      "prices": {
+        "lifetime": {
+          "currency": "QAR",
+          "price": "19.99",
+          "displayPrice": "QAR 19.99"
+        }
+      }
+    },
+    "Romania": {
+      "storefront": "ro",
+      "url": "https://apps.apple.com/ro/app/id6760773764",
+      "prices": {
+        "lifetime": {
+          "currency": "RON",
+          "price": "29.99",
+          "displayPrice": "29,99 lei"
+        }
+      }
+    },
+    "Russia": {
+      "storefront": "ru",
+      "url": "https://apps.apple.com/ru/app/id6760773764?l=en-GB",
+      "prices": {
+        "lifetime": {
+          "currency": "RUB",
+          "price": "499.00",
+          "displayPrice": "499.00 RUB"
+        }
+      }
+    },
+    "Rwanda": {
+      "storefront": "rw",
+      "url": "https://apps.apple.com/rw/app/id6760773764",
+      "prices": {
+        "lifetime": {
+          "currency": "USD",
+          "price": "5.99",
+          "displayPrice": "USD 5.99"
+        }
+      }
+    },
+    "Saudi Arabia": {
+      "storefront": "sa",
+      "url": "https://apps.apple.com/sa/app/id6760773764",
+      "prices": {
+        "lifetime": {
+          "currency": "SAR",
+          "price": "24.99",
+          "displayPrice": "SAR 24.99"
+        }
+      }
+    },
+    "Senegal": {
+      "storefront": "sn",
+      "url": "https://apps.apple.com/sn/app/id6760773764",
+      "prices": {
+        "lifetime": {
+          "currency": "USD",
+          "price": "6.99",
+          "displayPrice": "USD 6.99"
+        }
+      }
+    },
+    "Serbia": {
+      "storefront": "rs",
+      "url": "https://apps.apple.com/rs/app/pulse-recipes/id6760773764?l=en-US&platform=iphone",
+      "prices": {
+        "lifetime": {
+          "currency": "EUR",
+          "price": "6.99",
+          "displayPrice": "6,99 €"
+        }
+      }
+    },
+    "Seychelles": {
+      "storefront": "sc",
+      "url": "https://apps.apple.com/sc/app/id6760773764",
+      "prices": {
+        "lifetime": {
+          "currency": "USD",
+          "price": "5.99",
+          "displayPrice": "USD 5.99"
+        }
+      }
+    },
+    "Sierra Leone": {
+      "storefront": "sl",
+      "url": "https://apps.apple.com/sl/app/id6760773764",
+      "prices": {
+        "lifetime": {
+          "currency": "USD",
+          "price": "5.99",
+          "displayPrice": "USD 5.99"
+        }
+      }
+    },
+    "Singapore": {
+      "storefront": "sg",
+      "url": "https://apps.apple.com/sg/app/id6760773764",
+      "prices": {
+        "lifetime": {
+          "currency": "SGD",
+          "price": "8.98",
+          "displayPrice": "S$ 8.98"
+        }
+      }
+    },
+    "Slovakia": {
+      "storefront": "sk",
+      "url": "https://apps.apple.com/sk/app/id6760773764",
+      "prices": {
+        "lifetime": {
+          "currency": "EUR",
+          "price": "6.99",
+          "displayPrice": "6,99 €"
+        }
+      }
+    },
+    "Slovenia": {
+      "storefront": "si",
+      "url": "https://apps.apple.com/si/app/id6760773764",
+      "prices": {
+        "lifetime": {
+          "currency": "EUR",
+          "price": "6.99",
+          "displayPrice": "6,99 €"
+        }
+      }
+    },
+    "Solomon Islands": {
+      "storefront": "sb",
+      "url": "https://apps.apple.com/sb/app/id6760773764",
+      "prices": {
+        "lifetime": {
+          "currency": "USD",
+          "price": "5.99",
+          "displayPrice": "USD 5.99"
+        }
+      }
+    },
+    "South Africa": {
+      "storefront": "za",
+      "url": "https://apps.apple.com/za/app/id6760773764",
+      "prices": {
+        "lifetime": {
+          "currency": "ZAR",
+          "price": "119.99",
+          "displayPrice": "R119.99"
+        }
+      }
+    },
+    "Spain": {
+      "storefront": "es",
+      "url": "https://apps.apple.com/es/app/id6760773764",
+      "prices": {
+        "lifetime": {
+          "currency": "EUR",
+          "price": "6.99",
+          "displayPrice": "6,99 €"
+        }
+      }
+    },
+    "Sri Lanka": {
+      "storefront": "lk",
+      "url": "https://apps.apple.com/lk/app/id6760773764",
+      "prices": {
+        "lifetime": {
+          "currency": "USD",
+          "price": "5.99",
+          "displayPrice": "USD 5.99"
+        }
+      }
+    },
+    "St. Kitts and Nevis": {
+      "storefront": "kn",
+      "url": "https://apps.apple.com/kn/app/id6760773764",
+      "prices": {
+        "lifetime": {
+          "currency": "USD",
+          "price": "5.99",
+          "displayPrice": "USD 5.99"
+        }
+      }
+    },
+    "St. Lucia": {
+      "storefront": "lc",
+      "url": "https://apps.apple.com/lc/app/id6760773764",
+      "prices": {
+        "lifetime": {
+          "currency": "USD",
+          "price": "5.99",
+          "displayPrice": "USD 5.99"
+        }
+      }
+    },
+    "St. Vincent and the Grenadines": {
+      "storefront": "vc",
+      "url": "https://apps.apple.com/vc/app/id6760773764",
+      "prices": {
+        "lifetime": {
+          "currency": "USD",
+          "price": "5.99",
+          "displayPrice": "USD 5.99"
+        }
+      }
+    },
+    "Suriname": {
+      "storefront": "sr",
+      "url": "https://apps.apple.com/sr/app/id6760773764",
+      "prices": {
+        "lifetime": {
+          "currency": "USD",
+          "price": "6.99",
+          "displayPrice": "USD 6.99"
+        }
+      }
+    },
+    "Sweden": {
+      "storefront": "se",
+      "url": "https://apps.apple.com/se/app/id6760773764?l=en-GB",
+      "prices": {
+        "lifetime": {
+          "currency": "SEK",
+          "price": "79.00",
+          "displayPrice": "79,00 kr"
+        }
+      }
+    },
+    "Switzerland": {
+      "storefront": "ch",
+      "url": "https://apps.apple.com/ch/app/id6760773764?l=en-GB",
+      "prices": {
+        "lifetime": {
+          "currency": "CHF",
+          "price": "5.00",
+          "displayPrice": "CHF 5.00"
+        }
+      }
+    },
+    "São Tomé and Príncipe": {
+      "storefront": "st",
+      "url": "https://apps.apple.com/st/app/id6760773764?l=en-GB",
+      "prices": {
+        "lifetime": {
+          "currency": "USD",
+          "price": "5.99",
+          "displayPrice": "USD 5.99"
+        }
+      }
+    },
+    "Taiwan": {
+      "storefront": "tw",
+      "url": "https://apps.apple.com/tw/app/id6760773764?l=en-GB",
+      "prices": {
+        "lifetime": {
+          "currency": "TWD",
+          "price": "190.00",
+          "displayPrice": "NT$190.00"
+        }
+      }
+    },
+    "Tajikistan": {
+      "storefront": "tj",
+      "url": "https://apps.apple.com/tj/app/id6760773764?l=en-GB",
+      "prices": {
+        "lifetime": {
+          "currency": "USD",
+          "price": "6.99",
+          "displayPrice": "USD 6.99"
+        }
+      }
+    },
+    "Tanzania": {
+      "storefront": "tz",
+      "url": "https://apps.apple.com/tz/app/id6760773764?l=en-GB",
+      "prices": {
+        "lifetime": {
+          "currency": "TZS",
+          "price": "17900.00",
+          "displayPrice": "17,900.00 TZS"
+        }
+      }
+    },
+    "Thailand": {
+      "storefront": "th",
+      "url": "https://apps.apple.com/th/app/id6760773764?l=en-GB",
+      "prices": {
+        "lifetime": {
+          "currency": "THB",
+          "price": "199.00",
+          "displayPrice": "฿199.00"
+        }
+      }
+    },
+    "Tonga": {
+      "storefront": "to",
+      "url": "https://apps.apple.com/to/app/id6760773764?l=en-GB",
+      "prices": {
+        "lifetime": {
+          "currency": "USD",
+          "price": "5.99",
+          "displayPrice": "USD 5.99"
+        }
+      }
+    },
+    "Trinidad and Tobago": {
+      "storefront": "tt",
+      "url": "https://apps.apple.com/tt/app/id6760773764?l=en-GB",
+      "prices": {
+        "lifetime": {
+          "currency": "USD",
+          "price": "5.99",
+          "displayPrice": "USD 5.99"
+        }
+      }
+    },
+    "Tunisia": {
+      "storefront": "tn",
+      "url": "https://apps.apple.com/tn/app/id6760773764?l=en-GB",
+      "prices": {
+        "lifetime": {
+          "currency": "USD",
+          "price": "5.99",
+          "displayPrice": "$5.99"
+        }
+      }
+    },
+    "Turkmenistan": {
+      "storefront": "tm",
+      "url": "https://apps.apple.com/tm/app/id6760773764?l=en-GB",
+      "prices": {
+        "lifetime": {
+          "currency": "USD",
+          "price": "5.99",
+          "displayPrice": "USD 5.99"
+        }
+      }
+    },
+    "Turks and Caicos Islands": {
+      "storefront": "tc",
+      "url": "https://apps.apple.com/tc/app/id6760773764?l=en-GB",
+      "prices": {
+        "lifetime": {
+          "currency": "USD",
+          "price": "5.99",
+          "displayPrice": "USD 5.99"
+        }
+      }
+    },
+    "Türkiye": {
+      "storefront": "tr",
+      "url": "https://apps.apple.com/tr/app/pulse-recipes/id6760773764?l=en-US&platform=iphone",
+      "prices": {
+        "lifetime": {
+          "currency": "TRY",
+          "price": "299.99",
+          "displayPrice": "₺299,99"
+        }
+      }
+    },
+    "Uganda": {
+      "storefront": "ug",
+      "url": "https://apps.apple.com/ug/app/pulse-recipes/id6760773764?l=en-US&platform=iphone",
+      "prices": {
+        "lifetime": {
+          "currency": "USD",
+          "price": "6.99",
+          "displayPrice": "USD 6.99"
+        }
+      }
+    },
+    "Ukraine": {
+      "storefront": "ua",
+      "url": "https://apps.apple.com/ua/app/pulse-recipes/id6760773764?l=en-US&platform=iphone",
+      "prices": {
+        "lifetime": {
+          "currency": "USD",
+          "price": "6.99",
+          "displayPrice": "6,99 USD"
+        }
+      }
+    },
+    "United Arab Emirates": {
+      "storefront": "ae",
+      "url": "https://apps.apple.com/ae/app/pulse-recipes/id6760773764?l=en-US&platform=iphone",
+      "prices": {
+        "lifetime": {
+          "currency": "AED",
+          "price": "22.99",
+          "displayPrice": "AED 22.99"
+        }
+      }
+    },
+    "United Kingdom": {
+      "storefront": "gb",
+      "url": "https://apps.apple.com/gb/app/pulse-recipes/id6760773764?l=en-US&platform=iphone",
+      "prices": {
+        "lifetime": {
+          "currency": "GBP",
+          "price": "5.99",
+          "displayPrice": "£5.99"
+        }
+      }
+    },
+    "United States": {
+      "storefront": "us",
+      "url": "https://apps.apple.com/us/app/pulse-recipes/id6760773764?l=en-US&platform=iphone",
+      "prices": {
+        "lifetime": {
+          "currency": "USD",
+          "price": "5.99",
+          "displayPrice": "$5.99"
+        }
+      }
+    },
+    "Uruguay": {
+      "storefront": "uy",
+      "url": "https://apps.apple.com/uy/app/pulse-recipes/id6760773764?l=en-US&platform=iphone",
+      "prices": {
+        "lifetime": {
+          "currency": "USD",
+          "price": "5.99",
+          "displayPrice": "USD 5.99"
+        }
+      }
+    },
+    "Uzbekistan": {
+      "storefront": "uz",
+      "url": "https://apps.apple.com/uz/app/pulse-recipes/id6760773764?l=en-US&platform=iphone",
+      "prices": {
+        "lifetime": {
+          "currency": "USD",
+          "price": "6.99",
+          "displayPrice": "USD 6.99"
+        }
+      }
+    },
+    "Vanuatu": {
+      "storefront": "vu",
+      "url": "https://apps.apple.com/vu/app/pulse-recipes/id6760773764?l=en-US&platform=iphone",
+      "prices": {
+        "lifetime": {
+          "currency": "USD",
+          "price": "5.99",
+          "displayPrice": "USD 5.99"
+        }
+      }
+    },
+    "Venezuela": {
+      "storefront": "ve",
+      "url": "https://apps.apple.com/ve/app/pulse-recipes/id6760773764?l=en-US&platform=iphone",
+      "prices": {
+        "lifetime": {
+          "currency": "USD",
+          "price": "5.99",
+          "displayPrice": "USD 5.99"
+        }
+      }
+    },
+    "Vietnam": {
+      "storefront": "vn",
+      "url": "https://apps.apple.com/vn/app/pulse-recipes/id6760773764?l=en-US&platform=iphone",
+      "prices": {
+        "lifetime": {
+          "currency": "VND",
+          "price": "199000",
+          "displayPrice": "199.000đ"
+        }
+      }
+    },
+    "Yemen": {
+      "storefront": "ye",
+      "url": "https://apps.apple.com/ye/app/pulse-recipes/id6760773764?l=en-US&platform=iphone",
+      "prices": {
+        "lifetime": {
+          "currency": "USD",
+          "price": "5.99",
+          "displayPrice": "$5.99"
+        }
+      }
+    },
+    "Zambia": {
+      "storefront": "zm",
+      "url": "https://apps.apple.com/zm/app/pulse-recipes/id6760773764?l=en-US&platform=iphone",
+      "prices": {
+        "lifetime": {
+          "currency": "USD",
+          "price": "6.99",
+          "displayPrice": "USD 6.99"
+        }
+      }
+    },
+    "Zimbabwe": {
+      "storefront": "zw",
+      "url": "https://apps.apple.com/zw/app/pulse-recipes/id6760773764?l=en-US&platform=iphone",
+      "prices": {
+        "lifetime": {
+          "currency": "USD",
+          "price": "6.99",
+          "displayPrice": "USD 6.99"
+        }
+      }
+    }
+  }
+}

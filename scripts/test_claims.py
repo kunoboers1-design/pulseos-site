@@ -74,10 +74,11 @@ def main():
     assert 'subject to change' in texts['pulsehabits']
     assert 'does not collect, hold or transfer money' in texts['pulsewiish']
 
-    # Comment NL: Radar blijft exact neutraal; basiswaarde en Radar worden geen Pro-voordeel.
+    # Comment NL: Radar beschrijft muziekreleases; fysieke persingen en winkelvoorraad blijven afzonderlijke claims.
     vinyl = pages['pulsevinyl']
     radar = re.search(r'<summary>Release Radar</summary>(.*?)</details>', vinyl, re.S)[1]
-    assert public_text(radar) == 'Explore Release Radar for music discoveries.'
+    assert 'Music release dates do not confirm a vinyl or CD pressing' in public_text(radar)
+    assert 'scheduled release notifications' in public_text(radar)
     for plan in re.findall(r'<ul class="vinyl-plan-features">(.*?)</ul>', vinyl, re.S):
         assert not re.search(r'Radar|collection value', plan, re.I)
     assert 'Full Rescan' not in texts['pulsevinyl']

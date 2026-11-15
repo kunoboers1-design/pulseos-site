@@ -1,5 +1,5 @@
 {
-  "importedAt": "2026-09-15T16:40:42+00:00",
+  "importedAt": "2026-11-15T14:26:13+00:00",
   "regions": [
     "Afghanistan",
     "Albania",
@@ -182,703 +182,703 @@
       "lifetime": {
         "Afghanistan": {
           "currency": "USD",
-          "price": "12.99"
+          "price": "5.99"
         },
         "Albania": {
           "currency": "USD",
-          "price": "14.99"
+          "price": "6.99"
         },
         "Algeria": {
           "currency": "USD",
-          "price": "12.99"
+          "price": "5.99"
         },
         "Angola": {
           "currency": "USD",
-          "price": "12.99"
+          "price": "5.99"
         },
         "Anguilla": {
           "currency": "USD",
-          "price": "12.99"
+          "price": "5.99"
         },
         "Antigua and Barbuda": {
           "currency": "USD",
-          "price": "12.99"
+          "price": "5.99"
         },
         "Argentina": {
           "currency": "USD",
-          "price": "12.99"
+          "price": "5.99"
         },
         "Armenia": {
           "currency": "USD",
-          "price": "14.99"
+          "price": "6.99"
         },
         "Australia": {
           "currency": "AUD",
-          "price": "19.99"
+          "price": "9.99"
         },
         "Austria": {
           "currency": "EUR",
-          "price": "14.99"
+          "price": "6.99"
         },
         "Azerbaijan": {
           "currency": "USD",
-          "price": "14.99"
+          "price": "6.99"
         },
         "Bahamas": {
           "currency": "USD",
-          "price": "14.99"
+          "price": "6.99"
         },
         "Bahrain": {
           "currency": "USD",
-          "price": "14.99"
+          "price": "6.99"
         },
         "Barbados": {
           "currency": "USD",
-          "price": "14.99"
+          "price": "6.99"
         },
         "Belarus": {
           "currency": "USD",
-          "price": "14.99"
+          "price": "6.99"
         },
         "Belgium": {
           "currency": "EUR",
-          "price": "14.99"
+          "price": "6.99"
         },
         "Belize": {
           "currency": "USD",
-          "price": "12.99"
+          "price": "5.99"
         },
         "Benin": {
           "currency": "USD",
-          "price": "14.99"
+          "price": "6.99"
         },
         "Bermuda": {
           "currency": "USD",
-          "price": "12.99"
+          "price": "5.99"
         },
         "Bhutan": {
           "currency": "USD",
-          "price": "12.99"
+          "price": "5.99"
         },
         "Bolivia": {
           "currency": "USD",
-          "price": "12.99"
+          "price": "5.99"
         },
         "Bosnia and Herzegovina": {
           "currency": "EUR",
-          "price": "14.99"
+          "price": "6.99"
         },
         "Botswana": {
           "currency": "USD",
-          "price": "12.99"
+          "price": "5.99"
         },
         "Brazil": {
           "currency": "BRL",
-          "price": "79.9"
+          "price": "39.90"
         },
         "British Virgin Islands": {
           "currency": "USD",
-          "price": "12.99"
+          "price": "5.99"
         },
         "Brunei": {
           "currency": "USD",
-          "price": "12.99"
+          "price": "5.99"
         },
         "Bulgaria": {
           "currency": "EUR",
-          "price": "14.99"
+          "price": "6.99"
         },
         "Burkina Faso": {
           "currency": "USD",
-          "price": "12.99"
+          "price": "5.99"
         },
         "Cambodia": {
           "currency": "USD",
-          "price": "14.99"
+          "price": "6.99"
         },
         "Cameroon": {
           "currency": "USD",
-          "price": "14.99"
+          "price": "6.99"
         },
         "Canada": {
           "currency": "CAD",
-          "price": "17.99"
+          "price": "7.99"
         },
         "Cape Verde": {
           "currency": "USD",
-          "price": "12.99"
+          "price": "5.99"
         },
         "Cayman Islands": {
           "currency": "USD",
-          "price": "12.99"
+          "price": "5.99"
         },
         "Chad": {
           "currency": "USD",
-          "price": "12.99"
+          "price": "5.99"
         },
         "Chile": {
           "currency": "CLP",
-          "price": "14990"
+          "price": "6990"
         },
         "China mainland": {
           "currency": "CNY",
-          "price": "88.0"
+          "price": "38.00"
         },
         "Colombia": {
           "currency": "COP",
-          "price": "59900.0"
+          "price": "29900.00"
         },
         "Congo, Democratic Republic of the": {
           "currency": "USD",
-          "price": "12.99"
+          "price": "5.99"
         },
         "Congo, Republic of the": {
           "currency": "USD",
-          "price": "14.99"
+          "price": "6.99"
         },
         "Costa Rica": {
           "currency": "USD",
-          "price": "12.99"
+          "price": "5.99"
         },
         "Croatia": {
           "currency": "EUR",
-          "price": "14.99"
+          "price": "6.99"
         },
         "Cyprus": {
           "currency": "EUR",
-          "price": "14.99"
+          "price": "6.99"
         },
         "Czech Republic": {
           "currency": "CZK",
-          "price": "349.0"
+          "price": "149.00"
         },
         "Côte d’Ivoire": {
           "currency": "USD",
-          "price": "14.99"
+          "price": "6.99"
         },
         "Denmark": {
           "currency": "DKK",
-          "price": "99.0"
+          "price": "49.00"
         },
         "Dominica": {
           "currency": "USD",
-          "price": "12.99"
+          "price": "5.99"
         },
         "Dominican Republic": {
           "currency": "USD",
-          "price": "12.99"
+          "price": "5.99"
         },
         "Ecuador": {
           "currency": "USD",
-          "price": "12.99"
+          "price": "5.99"
         },
         "Egypt": {
           "currency": "EGP",
-          "price": "699.99"
+          "price": "299.99"
         },
         "El Salvador": {
           "currency": "USD",
-          "price": "12.99"
+          "price": "5.99"
         },
         "Estonia": {
           "currency": "EUR",
-          "price": "14.99"
+          "price": "6.99"
         },
         "Eswatini": {
           "currency": "USD",
-          "price": "12.99"
+          "price": "5.99"
         },
         "Fiji": {
           "currency": "USD",
-          "price": "12.99"
+          "price": "5.99"
         },
         "Finland": {
           "currency": "EUR",
-          "price": "14.99"
+          "price": "6.99"
         },
         "France": {
           "currency": "EUR",
-          "price": "14.99"
+          "price": "6.99"
         },
         "Gabon": {
           "currency": "USD",
-          "price": "12.99"
+          "price": "5.99"
         },
         "Gambia": {
           "currency": "USD",
-          "price": "12.99"
+          "price": "5.99"
         },
         "Georgia": {
           "currency": "USD",
-          "price": "14.99"
+          "price": "6.99"
         },
         "Germany": {
           "currency": "EUR",
-          "price": "14.99"
+          "price": "6.99"
         },
         "Ghana": {
           "currency": "USD",
-          "price": "14.99"
+          "price": "6.99"
         },
         "Greece": {
           "currency": "EUR",
-          "price": "14.99"
+          "price": "6.99"
         },
         "Grenada": {
           "currency": "USD",
-          "price": "12.99"
+          "price": "5.99"
         },
         "Guatemala": {
           "currency": "USD",
-          "price": "12.99"
+          "price": "5.99"
         },
         "Guinea-Bissau": {
           "currency": "USD",
-          "price": "12.99"
+          "price": "5.99"
         },
         "Guyana": {
           "currency": "USD",
-          "price": "12.99"
+          "price": "5.99"
         },
         "Honduras": {
           "currency": "USD",
-          "price": "12.99"
+          "price": "5.99"
         },
         "Hong Kong": {
           "currency": "HKD",
-          "price": "98.0"
+          "price": "48.00"
         },
         "Hungary": {
           "currency": "HUF",
-          "price": "5990"
+          "price": "2490.00"
         },
         "Iceland": {
           "currency": "USD",
-          "price": "14.99"
+          "price": "6.99"
         },
         "India": {
           "currency": "INR",
-          "price": "1299.0"
+          "price": "599"
         },
         "Indonesia": {
           "currency": "IDR",
-          "price": "249000"
+          "price": "119000"
         },
         "Iraq": {
           "currency": "USD",
-          "price": "12.99"
+          "price": "5.99"
         },
         "Ireland": {
           "currency": "EUR",
-          "price": "14.99"
+          "price": "6.99"
         },
         "Israel": {
           "currency": "ILS",
-          "price": "39.9"
+          "price": "19.90"
         },
         "Italy": {
           "currency": "EUR",
-          "price": "14.99"
+          "price": "6.99"
         },
         "Jamaica": {
           "currency": "USD",
-          "price": "12.99"
+          "price": "5.99"
         },
         "Japan": {
           "currency": "JPY",
-          "price": "2000"
+          "price": "1000"
         },
         "Jordan": {
           "currency": "USD",
-          "price": "12.99"
+          "price": "5.99"
         },
         "Kazakhstan": {
           "currency": "KZT",
-          "price": "7990.0"
+          "price": "3490.00"
         },
         "Kenya": {
           "currency": "USD",
-          "price": "14.99"
+          "price": "6.99"
         },
         "Korea, Republic of": {
           "currency": "KRW",
-          "price": "22000"
+          "price": "9900"
         },
         "Kosovo": {
           "currency": "EUR",
-          "price": "14.99"
+          "price": "6.99"
         },
         "Kuwait": {
           "currency": "USD",
-          "price": "12.99"
+          "price": "5.99"
         },
         "Kyrgyzstan": {
           "currency": "USD",
-          "price": "14.99"
+          "price": "6.99"
         },
         "Laos": {
           "currency": "USD",
-          "price": "14.99"
+          "price": "6.99"
         },
         "Latvia": {
           "currency": "EUR",
-          "price": "14.99"
+          "price": "6.99"
         },
         "Lebanon": {
           "currency": "USD",
-          "price": "12.99"
+          "price": "5.99"
         },
         "Liberia": {
           "currency": "USD",
-          "price": "12.99"
+          "price": "5.99"
         },
         "Libya": {
           "currency": "USD",
-          "price": "12.99"
+          "price": "5.99"
         },
         "Lithuania": {
           "currency": "EUR",
-          "price": "14.99"
+          "price": "6.99"
         },
         "Luxembourg": {
           "currency": "EUR",
-          "price": "14.99"
+          "price": "6.99"
         },
         "Macau": {
           "currency": "USD",
-          "price": "12.99"
+          "price": "5.99"
         },
         "Madagascar": {
           "currency": "USD",
-          "price": "12.99"
+          "price": "5.99"
         },
         "Malawi": {
           "currency": "USD",
-          "price": "12.99"
+          "price": "5.99"
         },
         "Malaysia": {
           "currency": "MYR",
-          "price": "59.9"
+          "price": "29.90"
         },
         "Maldives": {
           "currency": "USD",
-          "price": "12.99"
+          "price": "5.99"
         },
         "Mali": {
           "currency": "USD",
-          "price": "12.99"
+          "price": "5.99"
         },
         "Malta": {
           "currency": "EUR",
-          "price": "14.99"
+          "price": "6.99"
         },
         "Mauritania": {
           "currency": "USD",
-          "price": "12.99"
+          "price": "5.99"
         },
         "Mauritius": {
           "currency": "USD",
-          "price": "14.99"
+          "price": "6.99"
         },
         "Mexico": {
           "currency": "MXN",
-          "price": "299.0"
+          "price": "129.00"
         },
         "Micronesia": {
           "currency": "USD",
-          "price": "12.99"
+          "price": "5.99"
         },
         "Moldova": {
           "currency": "USD",
-          "price": "14.99"
+          "price": "6.99"
         },
         "Mongolia": {
           "currency": "USD",
-          "price": "12.99"
+          "price": "5.99"
         },
         "Montenegro": {
           "currency": "EUR",
-          "price": "11.99"
+          "price": "5.99"
         },
         "Montserrat": {
           "currency": "USD",
-          "price": "12.99"
+          "price": "5.99"
         },
         "Morocco": {
           "currency": "USD",
-          "price": "14.99"
+          "price": "6.99"
         },
         "Mozambique": {
           "currency": "USD",
-          "price": "12.99"
+          "price": "5.99"
         },
         "Myanmar": {
           "currency": "USD",
-          "price": "12.99"
+          "price": "5.99"
         },
         "Namibia": {
           "currency": "USD",
-          "price": "12.99"
+          "price": "5.99"
         },
         "Nauru": {
           "currency": "USD",
-          "price": "12.99"
+          "price": "5.99"
         },
         "Nepal": {
           "currency": "USD",
-          "price": "14.99"
+          "price": "6.99"
         },
         "Netherlands": {
           "currency": "EUR",
-          "price": "14.99"
+          "price": "6.99"
         },
         "New Zealand": {
           "currency": "NZD",
-          "price": "22.99"
+          "price": "9.99"
         },
         "Nicaragua": {
           "currency": "USD",
-          "price": "12.99"
+          "price": "5.99"
         },
         "Niger": {
           "currency": "USD",
-          "price": "12.99"
+          "price": "5.99"
         },
         "Nigeria": {
           "currency": "NGN",
-          "price": "19900.0"
+          "price": "9900.00"
         },
         "North Macedonia": {
           "currency": "USD",
-          "price": "12.99"
+          "price": "5.99"
         },
         "Norway": {
           "currency": "NOK",
-          "price": "179.0"
+          "price": "79.00"
         },
         "Oman": {
           "currency": "USD",
-          "price": "12.99"
+          "price": "5.99"
         },
         "Pakistan": {
           "currency": "PKR",
-          "price": "3500.0"
+          "price": "1700.00"
         },
         "Palau": {
           "currency": "USD",
-          "price": "12.99"
+          "price": "5.99"
         },
         "Panama": {
           "currency": "USD",
-          "price": "12.99"
+          "price": "5.99"
         },
         "Papua New Guinea": {
           "currency": "USD",
-          "price": "12.99"
+          "price": "5.99"
         },
         "Paraguay": {
           "currency": "USD",
-          "price": "12.99"
+          "price": "5.99"
         },
         "Peru": {
           "currency": "PEN",
-          "price": "59.9"
+          "price": "24.90"
         },
         "Philippines": {
           "currency": "PHP",
-          "price": "799.0"
+          "price": "399.00"
         },
         "Poland": {
           "currency": "PLN",
-          "price": "59.99"
+          "price": "29.99"
         },
         "Portugal": {
           "currency": "EUR",
-          "price": "14.99"
+          "price": "6.99"
         },
         "Qatar": {
           "currency": "QAR",
-          "price": "49.99"
+          "price": "19.99"
         },
         "Romania": {
           "currency": "RON",
-          "price": "69.99"
+          "price": "29.99"
         },
         "Russia": {
           "currency": "RUB",
-          "price": "999.0"
+          "price": "499.00"
         },
         "Rwanda": {
           "currency": "USD",
-          "price": "12.99"
+          "price": "5.99"
         },
         "Saudi Arabia": {
           "currency": "SAR",
-          "price": "59.99"
+          "price": "24.99"
         },
         "Senegal": {
           "currency": "USD",
-          "price": "14.99"
+          "price": "6.99"
         },
         "Serbia": {
           "currency": "EUR",
-          "price": "14.99"
+          "price": "6.99"
         },
         "Seychelles": {
           "currency": "USD",
-          "price": "12.99"
+          "price": "5.99"
         },
         "Sierra Leone": {
           "currency": "USD",
-          "price": "12.99"
+          "price": "5.99"
         },
         "Singapore": {
           "currency": "SGD",
-          "price": "19.98"
+          "price": "8.98"
         },
         "Slovakia": {
           "currency": "EUR",
-          "price": "14.99"
+          "price": "6.99"
         },
         "Slovenia": {
           "currency": "EUR",
-          "price": "14.99"
+          "price": "6.99"
         },
         "Solomon Islands": {
           "currency": "USD",
-          "price": "12.99"
+          "price": "5.99"
         },
         "South Africa": {
           "currency": "ZAR",
-          "price": "249.99"
+          "price": "119.99"
         },
         "Spain": {
           "currency": "EUR",
-          "price": "14.99"
+          "price": "6.99"
         },
         "Sri Lanka": {
           "currency": "USD",
-          "price": "12.99"
+          "price": "5.99"
         },
         "St. Kitts and Nevis": {
           "currency": "USD",
-          "price": "12.99"
+          "price": "5.99"
         },
         "St. Lucia": {
           "currency": "USD",
-          "price": "12.99"
+          "price": "5.99"
         },
         "St. Vincent and the Grenadines": {
           "currency": "USD",
-          "price": "12.99"
+          "price": "5.99"
         },
         "Suriname": {
           "currency": "USD",
-          "price": "14.99"
+          "price": "6.99"
         },
         "Sweden": {
           "currency": "SEK",
-          "price": "179.0"
+          "price": "79.00"
         },
         "Switzerland": {
           "currency": "CHF",
-          "price": "10.0"
+          "price": "5.00"
         },
         "São Tomé and Príncipe": {
           "currency": "USD",
-          "price": "12.99"
+          "price": "5.99"
         },
         "Taiwan": {
           "currency": "TWD",
-          "price": "390"
+          "price": "190.00"
         },
         "Tajikistan": {
           "currency": "USD",
-          "price": "14.99"
+          "price": "6.99"
         },
         "Tanzania": {
           "currency": "TZS",
-          "price": "39900.0"
+          "price": "17900.00"
         },
         "Thailand": {
           "currency": "THB",
-          "price": "499.0"
+          "price": "199.00"
         },
         "Tonga": {
           "currency": "USD",
-          "price": "12.99"
+          "price": "5.99"
         },
         "Trinidad and Tobago": {
           "currency": "USD",
-          "price": "12.99"
+          "price": "5.99"
         },
         "Tunisia": {
           "currency": "USD",
-          "price": "12.99"
+          "price": "5.99"
         },
         "Turkmenistan": {
           "currency": "USD",
-          "price": "12.99"
+          "price": "5.99"
         },
         "Turks and Caicos Islands": {
           "currency": "USD",
-          "price": "12.99"
+          "price": "5.99"
         },
         "Türkiye": {
           "currency": "TRY",
-          "price": "699.99"
+          "price": "299.99"
         },
         "Uganda": {
           "currency": "USD",
-          "price": "14.99"
+          "price": "6.99"
         },
         "Ukraine": {
           "currency": "USD",
-          "price": "14.99"
+          "price": "6.99"
         },
         "United Arab Emirates": {
           "currency": "AED",
-          "price": "49.99"
+          "price": "22.99"
         },
         "United Kingdom": {
           "currency": "GBP",
-          "price": "12.99"
+          "price": "5.99"
         },
         "United States": {
           "currency": "USD",
-          "price": "12.99"
+          "price": "5.99"
         },
         "Uruguay": {
           "currency": "USD",
-          "price": "12.99"
+          "price": "5.99"
         },
         "Uzbekistan": {
           "currency": "USD",
-          "price": "14.99"
+          "price": "6.99"
         },
         "Vanuatu": {
           "currency": "USD",
-          "price": "12.99"
+          "price": "5.99"
         },
         "Venezuela": {
           "currency": "USD",
-          "price": "12.99"
+          "price": "5.99"
         },
         "Vietnam": {
           "currency": "VND",
-          "price": "399000"
+          "price": "199000"
         },
         "Yemen": {
           "currency": "USD",
-          "price": "12.99"
+          "price": "5.99"
         },
         "Zambia": {
           "currency": "USD",
-          "price": "14.99"
+          "price": "6.99"
         },
         "Zimbabwe": {
           "currency": "USD",
-          "price": "14.99"
+          "price": "6.99"
         }
       }
     },
@@ -886,1451 +886,47 @@
       "lifetime": {
         "Afghanistan": {
           "currency": "USD",
-          "price": "49.99"
+          "price": "24.99"
         },
         "Albania": {
           "currency": "USD",
-          "price": "59.99"
+          "price": "29.99"
         },
         "Algeria": {
           "currency": "USD",
-          "price": "49.99"
+          "price": "24.99"
         },
         "Angola": {
           "currency": "USD",
-          "price": "49.99"
+          "price": "24.99"
         },
         "Anguilla": {
           "currency": "USD",
-          "price": "49.99"
+          "price": "24.99"
         },
         "Antigua and Barbuda": {
           "currency": "USD",
-          "price": "49.99"
+          "price": "24.99"
         },
         "Argentina": {
           "currency": "USD",
-          "price": "49.99"
+          "price": "24.99"
         },
         "Armenia": {
           "currency": "USD",
-          "price": "59.99"
+          "price": "29.99"
         },
         "Australia": {
           "currency": "AUD",
-          "price": "79.99"
+          "price": "39.99"
         },
         "Austria": {
           "currency": "EUR",
-          "price": "59.99"
+          "price": "29.99"
         },
         "Azerbaijan": {
           "currency": "USD",
-          "price": "59.99"
-        },
-        "Bahamas": {
-          "currency": "USD",
-          "price": "49.99"
-        },
-        "Bahrain": {
-          "currency": "USD",
-          "price": "49.99"
-        },
-        "Barbados": {
-          "currency": "USD",
-          "price": "59.99"
-        },
-        "Belarus": {
-          "currency": "USD",
-          "price": "59.99"
-        },
-        "Belgium": {
-          "currency": "EUR",
-          "price": "59.99"
-        },
-        "Belize": {
-          "currency": "USD",
-          "price": "49.99"
-        },
-        "Benin": {
-          "currency": "USD",
-          "price": "59.99"
-        },
-        "Bermuda": {
-          "currency": "USD",
-          "price": "49.99"
-        },
-        "Bhutan": {
-          "currency": "USD",
-          "price": "49.99"
-        },
-        "Bolivia": {
-          "currency": "USD",
-          "price": "49.99"
-        },
-        "Bosnia and Herzegovina": {
-          "currency": "EUR",
-          "price": "59.99"
-        },
-        "Botswana": {
-          "currency": "USD",
-          "price": "49.99"
-        },
-        "Brazil": {
-          "currency": "BRL",
-          "price": "299.9"
-        },
-        "British Virgin Islands": {
-          "currency": "USD",
-          "price": "49.99"
-        },
-        "Brunei": {
-          "currency": "USD",
-          "price": "49.99"
-        },
-        "Bulgaria": {
-          "currency": "EUR",
-          "price": "59.99"
-        },
-        "Burkina Faso": {
-          "currency": "USD",
-          "price": "49.99"
-        },
-        "Cambodia": {
-          "currency": "USD",
-          "price": "49.99"
-        },
-        "Cameroon": {
-          "currency": "USD",
-          "price": "59.99"
-        },
-        "Canada": {
-          "currency": "CAD",
-          "price": "69.99"
-        },
-        "Cape Verde": {
-          "currency": "USD",
-          "price": "49.99"
-        },
-        "Cayman Islands": {
-          "currency": "USD",
-          "price": "49.99"
-        },
-        "Chad": {
-          "currency": "USD",
-          "price": "49.99"
-        },
-        "Chile": {
-          "currency": "CLP",
-          "price": "59990"
-        },
-        "China mainland": {
-          "currency": "CNY",
-          "price": "328.0"
-        },
-        "Colombia": {
-          "currency": "COP",
-          "price": "229900.0"
-        },
-        "Congo, Democratic Republic of the": {
-          "currency": "USD",
-          "price": "49.99"
-        },
-        "Congo, Republic of the": {
-          "currency": "USD",
-          "price": "59.99"
-        },
-        "Costa Rica": {
-          "currency": "USD",
-          "price": "49.99"
-        },
-        "Croatia": {
-          "currency": "EUR",
-          "price": "59.99"
-        },
-        "Cyprus": {
-          "currency": "EUR",
-          "price": "59.99"
-        },
-        "Czech Republic": {
-          "currency": "CZK",
-          "price": "1290.0"
-        },
-        "Côte d’Ivoire": {
-          "currency": "USD",
-          "price": "59.99"
-        },
-        "Denmark": {
-          "currency": "DKK",
-          "price": "399.0"
-        },
-        "Dominica": {
-          "currency": "USD",
-          "price": "49.99"
-        },
-        "Dominican Republic": {
-          "currency": "USD",
-          "price": "49.99"
-        },
-        "Ecuador": {
-          "currency": "USD",
-          "price": "49.99"
-        },
-        "Egypt": {
-          "currency": "EGP",
-          "price": "2499.99"
-        },
-        "El Salvador": {
-          "currency": "USD",
-          "price": "49.99"
-        },
-        "Estonia": {
-          "currency": "EUR",
-          "price": "59.99"
-        },
-        "Eswatini": {
-          "currency": "USD",
-          "price": "49.99"
-        },
-        "Fiji": {
-          "currency": "USD",
-          "price": "49.99"
-        },
-        "Finland": {
-          "currency": "EUR",
-          "price": "59.99"
-        },
-        "France": {
-          "currency": "EUR",
-          "price": "59.99"
-        },
-        "Gabon": {
-          "currency": "USD",
-          "price": "49.99"
-        },
-        "Gambia": {
-          "currency": "USD",
-          "price": "49.99"
-        },
-        "Georgia": {
-          "currency": "USD",
-          "price": "59.99"
-        },
-        "Germany": {
-          "currency": "EUR",
-          "price": "59.99"
-        },
-        "Ghana": {
-          "currency": "USD",
-          "price": "59.99"
-        },
-        "Greece": {
-          "currency": "EUR",
-          "price": "59.99"
-        },
-        "Grenada": {
-          "currency": "USD",
-          "price": "49.99"
-        },
-        "Guatemala": {
-          "currency": "USD",
-          "price": "49.99"
-        },
-        "Guinea-Bissau": {
-          "currency": "USD",
-          "price": "49.99"
-        },
-        "Guyana": {
-          "currency": "USD",
-          "price": "49.99"
-        },
-        "Honduras": {
-          "currency": "USD",
-          "price": "49.99"
-        },
-        "Hong Kong": {
-          "currency": "HKD",
-          "price": "388.0"
-        },
-        "Hungary": {
-          "currency": "HUF",
-          "price": "22990"
-        },
-        "Iceland": {
-          "currency": "USD",
-          "price": "59.99"
-        },
-        "India": {
-          "currency": "INR",
-          "price": "4999.0"
-        },
-        "Indonesia": {
-          "currency": "IDR",
-          "price": "999000"
-        },
-        "Iraq": {
-          "currency": "USD",
-          "price": "49.99"
-        },
-        "Ireland": {
-          "currency": "EUR",
-          "price": "59.99"
-        },
-        "Israel": {
-          "currency": "ILS",
-          "price": "149.9"
-        },
-        "Italy": {
-          "currency": "EUR",
-          "price": "59.99"
-        },
-        "Jamaica": {
-          "currency": "USD",
-          "price": "49.99"
-        },
-        "Japan": {
-          "currency": "JPY",
-          "price": "8000"
-        },
-        "Jordan": {
-          "currency": "USD",
-          "price": "49.99"
-        },
-        "Kazakhstan": {
-          "currency": "KZT",
-          "price": "29990.0"
-        },
-        "Kenya": {
-          "currency": "USD",
-          "price": "59.99"
-        },
-        "Korea, Republic of": {
-          "currency": "KRW",
-          "price": "77000"
-        },
-        "Kosovo": {
-          "currency": "EUR",
-          "price": "59.99"
-        },
-        "Kuwait": {
-          "currency": "USD",
-          "price": "49.99"
-        },
-        "Kyrgyzstan": {
-          "currency": "USD",
-          "price": "49.99"
-        },
-        "Laos": {
-          "currency": "USD",
-          "price": "49.99"
-        },
-        "Latvia": {
-          "currency": "EUR",
-          "price": "59.99"
-        },
-        "Lebanon": {
-          "currency": "USD",
-          "price": "49.99"
-        },
-        "Liberia": {
-          "currency": "USD",
-          "price": "49.99"
-        },
-        "Libya": {
-          "currency": "USD",
-          "price": "49.99"
-        },
-        "Lithuania": {
-          "currency": "EUR",
-          "price": "59.99"
-        },
-        "Luxembourg": {
-          "currency": "EUR",
-          "price": "59.99"
-        },
-        "Macau": {
-          "currency": "USD",
-          "price": "49.99"
-        },
-        "Madagascar": {
-          "currency": "USD",
-          "price": "49.99"
-        },
-        "Malawi": {
-          "currency": "USD",
-          "price": "49.99"
-        },
-        "Malaysia": {
-          "currency": "MYR",
-          "price": "229.9"
-        },
-        "Maldives": {
-          "currency": "USD",
-          "price": "49.99"
-        },
-        "Mali": {
-          "currency": "USD",
-          "price": "49.99"
-        },
-        "Malta": {
-          "currency": "EUR",
-          "price": "59.99"
-        },
-        "Mauritania": {
-          "currency": "USD",
-          "price": "49.99"
-        },
-        "Mauritius": {
-          "currency": "USD",
-          "price": "59.99"
-        },
-        "Mexico": {
-          "currency": "MXN",
-          "price": "999.0"
-        },
-        "Micronesia": {
-          "currency": "USD",
-          "price": "49.99"
-        },
-        "Moldova": {
-          "currency": "USD",
-          "price": "59.99"
-        },
-        "Mongolia": {
-          "currency": "USD",
-          "price": "49.99"
-        },
-        "Montenegro": {
-          "currency": "EUR",
-          "price": "49.99"
-        },
-        "Montserrat": {
-          "currency": "USD",
-          "price": "49.99"
-        },
-        "Morocco": {
-          "currency": "USD",
-          "price": "59.99"
-        },
-        "Mozambique": {
-          "currency": "USD",
-          "price": "49.99"
-        },
-        "Myanmar": {
-          "currency": "USD",
-          "price": "49.99"
-        },
-        "Namibia": {
-          "currency": "USD",
-          "price": "49.99"
-        },
-        "Nauru": {
-          "currency": "USD",
-          "price": "49.99"
-        },
-        "Nepal": {
-          "currency": "USD",
-          "price": "59.99"
-        },
-        "Netherlands": {
-          "currency": "EUR",
-          "price": "59.99"
-        },
-        "New Zealand": {
-          "currency": "NZD",
-          "price": "99.99"
-        },
-        "Nicaragua": {
-          "currency": "USD",
-          "price": "49.99"
-        },
-        "Niger": {
-          "currency": "USD",
-          "price": "49.99"
-        },
-        "Nigeria": {
-          "currency": "NGN",
-          "price": "79900.0"
-        },
-        "North Macedonia": {
-          "currency": "USD",
-          "price": "49.99"
-        },
-        "Norway": {
-          "currency": "NOK",
-          "price": "599.0"
-        },
-        "Oman": {
-          "currency": "USD",
-          "price": "49.99"
-        },
-        "Pakistan": {
-          "currency": "PKR",
-          "price": "12900.0"
-        },
-        "Palau": {
-          "currency": "USD",
-          "price": "49.99"
-        },
-        "Panama": {
-          "currency": "USD",
-          "price": "49.99"
-        },
-        "Papua New Guinea": {
-          "currency": "USD",
-          "price": "49.99"
-        },
-        "Paraguay": {
-          "currency": "USD",
-          "price": "49.99"
-        },
-        "Peru": {
-          "currency": "PEN",
-          "price": "229.9"
-        },
-        "Philippines": {
-          "currency": "PHP",
-          "price": "2990.0"
-        },
-        "Poland": {
-          "currency": "PLN",
-          "price": "229.99"
-        },
-        "Portugal": {
-          "currency": "EUR",
-          "price": "59.99"
-        },
-        "Qatar": {
-          "currency": "QAR",
-          "price": "199.99"
-        },
-        "Romania": {
-          "currency": "RON",
-          "price": "299.99"
-        },
-        "Russia": {
-          "currency": "RUB",
-          "price": "4490.0"
-        },
-        "Rwanda": {
-          "currency": "USD",
-          "price": "49.99"
-        },
-        "Saudi Arabia": {
-          "currency": "SAR",
-          "price": "199.99"
-        },
-        "Senegal": {
-          "currency": "USD",
-          "price": "59.99"
-        },
-        "Serbia": {
-          "currency": "EUR",
-          "price": "59.99"
-        },
-        "Seychelles": {
-          "currency": "USD",
-          "price": "49.99"
-        },
-        "Sierra Leone": {
-          "currency": "USD",
-          "price": "49.99"
-        },
-        "Singapore": {
-          "currency": "SGD",
-          "price": "69.98"
-        },
-        "Slovakia": {
-          "currency": "EUR",
-          "price": "59.99"
-        },
-        "Slovenia": {
-          "currency": "EUR",
-          "price": "59.99"
-        },
-        "Solomon Islands": {
-          "currency": "USD",
-          "price": "49.99"
-        },
-        "South Africa": {
-          "currency": "ZAR",
-          "price": "999.99"
-        },
-        "Spain": {
-          "currency": "EUR",
-          "price": "59.99"
-        },
-        "Sri Lanka": {
-          "currency": "USD",
-          "price": "49.99"
-        },
-        "St. Kitts and Nevis": {
-          "currency": "USD",
-          "price": "49.99"
-        },
-        "St. Lucia": {
-          "currency": "USD",
-          "price": "49.99"
-        },
-        "St. Vincent and the Grenadines": {
-          "currency": "USD",
-          "price": "49.99"
-        },
-        "Suriname": {
-          "currency": "USD",
-          "price": "49.99"
-        },
-        "Sweden": {
-          "currency": "SEK",
-          "price": "599.0"
-        },
-        "Switzerland": {
-          "currency": "CHF",
-          "price": "40.0"
-        },
-        "São Tomé and Príncipe": {
-          "currency": "USD",
-          "price": "49.99"
-        },
-        "Taiwan": {
-          "currency": "TWD",
-          "price": "1490"
-        },
-        "Tajikistan": {
-          "currency": "USD",
-          "price": "49.99"
-        },
-        "Tanzania": {
-          "currency": "TZS",
-          "price": "149900.0"
-        },
-        "Thailand": {
-          "currency": "THB",
-          "price": "1990.0"
-        },
-        "Tonga": {
-          "currency": "USD",
-          "price": "49.99"
-        },
-        "Trinidad and Tobago": {
-          "currency": "USD",
-          "price": "49.99"
-        },
-        "Tunisia": {
-          "currency": "USD",
-          "price": "49.99"
-        },
-        "Turkmenistan": {
-          "currency": "USD",
-          "price": "49.99"
-        },
-        "Turks and Caicos Islands": {
-          "currency": "USD",
-          "price": "49.99"
-        },
-        "Türkiye": {
-          "currency": "TRY",
-          "price": "2499.99"
-        },
-        "Uganda": {
-          "currency": "USD",
-          "price": "59.99"
-        },
-        "Ukraine": {
-          "currency": "USD",
-          "price": "59.99"
-        },
-        "United Arab Emirates": {
-          "currency": "AED",
-          "price": "199.99"
-        },
-        "United Kingdom": {
-          "currency": "GBP",
-          "price": "49.99"
-        },
-        "United States": {
-          "currency": "USD",
-          "price": "49.99"
-        },
-        "Uruguay": {
-          "currency": "USD",
-          "price": "49.99"
-        },
-        "Uzbekistan": {
-          "currency": "USD",
-          "price": "49.99"
-        },
-        "Vanuatu": {
-          "currency": "USD",
-          "price": "49.99"
-        },
-        "Venezuela": {
-          "currency": "USD",
-          "price": "49.99"
-        },
-        "Vietnam": {
-          "currency": "VND",
-          "price": "1499000"
-        },
-        "Yemen": {
-          "currency": "USD",
-          "price": "49.99"
-        },
-        "Zambia": {
-          "currency": "USD",
-          "price": "59.99"
-        },
-        "Zimbabwe": {
-          "currency": "USD",
-          "price": "59.99"
-        }
-      },
-      "monthly": {
-        "Afghanistan": {
-          "currency": "USD",
-          "price": "9.99"
-        },
-        "Albania": {
-          "currency": "USD",
-          "price": "11.99"
-        },
-        "Algeria": {
-          "currency": "USD",
-          "price": "9.99"
-        },
-        "Angola": {
-          "currency": "USD",
-          "price": "9.99"
-        },
-        "Anguilla": {
-          "currency": "USD",
-          "price": "9.99"
-        },
-        "Antigua and Barbuda": {
-          "currency": "USD",
-          "price": "9.99"
-        },
-        "Argentina": {
-          "currency": "USD",
-          "price": "9.99"
-        },
-        "Armenia": {
-          "currency": "USD",
-          "price": "11.99"
-        },
-        "Australia": {
-          "currency": "AUD",
-          "price": "14.99"
-        },
-        "Austria": {
-          "currency": "EUR",
-          "price": "9.99"
-        },
-        "Azerbaijan": {
-          "currency": "USD",
-          "price": "11.99"
-        },
-        "Bahamas": {
-          "currency": "USD",
-          "price": "9.99"
-        },
-        "Bahrain": {
-          "currency": "USD",
-          "price": "9.99"
-        },
-        "Barbados": {
-          "currency": "USD",
-          "price": "11.99"
-        },
-        "Belarus": {
-          "currency": "USD",
-          "price": "11.99"
-        },
-        "Belgium": {
-          "currency": "EUR",
-          "price": "9.99"
-        },
-        "Belize": {
-          "currency": "USD",
-          "price": "9.99"
-        },
-        "Benin": {
-          "currency": "USD",
-          "price": "11.99"
-        },
-        "Bermuda": {
-          "currency": "USD",
-          "price": "9.99"
-        },
-        "Bhutan": {
-          "currency": "USD",
-          "price": "9.99"
-        },
-        "Bolivia": {
-          "currency": "USD",
-          "price": "9.99"
-        },
-        "Bosnia and Herzegovina": {
-          "currency": "EUR",
-          "price": "9.99"
-        },
-        "Botswana": {
-          "currency": "USD",
-          "price": "9.99"
-        },
-        "Brazil": {
-          "currency": "BRL",
-          "price": "59.9"
-        },
-        "British Virgin Islands": {
-          "currency": "USD",
-          "price": "9.99"
-        },
-        "Brunei": {
-          "currency": "USD",
-          "price": "9.99"
-        },
-        "Bulgaria": {
-          "currency": "EUR",
-          "price": "9.99"
-        },
-        "Burkina Faso": {
-          "currency": "USD",
-          "price": "9.99"
-        },
-        "Cambodia": {
-          "currency": "USD",
-          "price": "9.99"
-        },
-        "Cameroon": {
-          "currency": "USD",
-          "price": "11.99"
-        },
-        "Canada": {
-          "currency": "CAD",
-          "price": "12.99"
-        },
-        "Cape Verde": {
-          "currency": "USD",
-          "price": "9.99"
-        },
-        "Cayman Islands": {
-          "currency": "USD",
-          "price": "9.99"
-        },
-        "Chad": {
-          "currency": "USD",
-          "price": "9.99"
-        },
-        "Chile": {
-          "currency": "CLP",
-          "price": "9990"
-        },
-        "China mainland": {
-          "currency": "CNY",
-          "price": "68.0"
-        },
-        "Colombia": {
-          "currency": "COP",
-          "price": "49900.0"
-        },
-        "Congo, Democratic Republic of the": {
-          "currency": "USD",
-          "price": "9.99"
-        },
-        "Congo, Republic of the": {
-          "currency": "USD",
-          "price": "9.99"
-        },
-        "Costa Rica": {
-          "currency": "USD",
-          "price": "9.99"
-        },
-        "Croatia": {
-          "currency": "EUR",
-          "price": "9.99"
-        },
-        "Cyprus": {
-          "currency": "EUR",
-          "price": "9.99"
-        },
-        "Czech Republic": {
-          "currency": "CZK",
-          "price": "249.0"
-        },
-        "Côte d’Ivoire": {
-          "currency": "USD",
-          "price": "11.99"
-        },
-        "Denmark": {
-          "currency": "DKK",
-          "price": "89.0"
-        },
-        "Dominica": {
-          "currency": "USD",
-          "price": "9.99"
-        },
-        "Dominican Republic": {
-          "currency": "USD",
-          "price": "9.99"
-        },
-        "Ecuador": {
-          "currency": "USD",
-          "price": "9.99"
-        },
-        "Egypt": {
-          "currency": "EGP",
-          "price": "499.99"
-        },
-        "El Salvador": {
-          "currency": "USD",
-          "price": "9.99"
-        },
-        "Estonia": {
-          "currency": "EUR",
-          "price": "9.99"
-        },
-        "Eswatini": {
-          "currency": "USD",
-          "price": "9.99"
-        },
-        "Fiji": {
-          "currency": "USD",
-          "price": "9.99"
-        },
-        "Finland": {
-          "currency": "EUR",
-          "price": "9.99"
-        },
-        "France": {
-          "currency": "EUR",
-          "price": "9.99"
-        },
-        "Gabon": {
-          "currency": "USD",
-          "price": "9.99"
-        },
-        "Gambia": {
-          "currency": "USD",
-          "price": "9.99"
-        },
-        "Georgia": {
-          "currency": "USD",
-          "price": "11.99"
-        },
-        "Germany": {
-          "currency": "EUR",
-          "price": "9.99"
-        },
-        "Ghana": {
-          "currency": "USD",
-          "price": "11.99"
-        },
-        "Greece": {
-          "currency": "EUR",
-          "price": "9.99"
-        },
-        "Grenada": {
-          "currency": "USD",
-          "price": "9.99"
-        },
-        "Guatemala": {
-          "currency": "USD",
-          "price": "9.99"
-        },
-        "Guinea-Bissau": {
-          "currency": "USD",
-          "price": "9.99"
-        },
-        "Guyana": {
-          "currency": "USD",
-          "price": "9.99"
-        },
-        "Honduras": {
-          "currency": "USD",
-          "price": "9.99"
-        },
-        "Hong Kong": {
-          "currency": "HKD",
-          "price": "88.0"
-        },
-        "Hungary": {
-          "currency": "HUF",
-          "price": "4490"
-        },
-        "Iceland": {
-          "currency": "USD",
-          "price": "11.99"
-        },
-        "India": {
-          "currency": "INR",
-          "price": "999.0"
-        },
-        "Indonesia": {
-          "currency": "IDR",
-          "price": "169000"
-        },
-        "Iraq": {
-          "currency": "USD",
-          "price": "9.99"
-        },
-        "Ireland": {
-          "currency": "EUR",
-          "price": "9.99"
-        },
-        "Israel": {
-          "currency": "ILS",
-          "price": "34.9"
-        },
-        "Italy": {
-          "currency": "EUR",
-          "price": "9.99"
-        },
-        "Jamaica": {
-          "currency": "USD",
-          "price": "9.99"
-        },
-        "Japan": {
-          "currency": "JPY",
-          "price": "1500"
-        },
-        "Jordan": {
-          "currency": "USD",
-          "price": "9.99"
-        },
-        "Kazakhstan": {
-          "currency": "KZT",
-          "price": "5990.0"
-        },
-        "Kenya": {
-          "currency": "USD",
-          "price": "11.99"
-        },
-        "Korea, Republic of": {
-          "currency": "KRW",
-          "price": "17000"
-        },
-        "Kosovo": {
-          "currency": "EUR",
-          "price": "9.99"
-        },
-        "Kuwait": {
-          "currency": "USD",
-          "price": "9.99"
-        },
-        "Kyrgyzstan": {
-          "currency": "USD",
-          "price": "9.99"
-        },
-        "Laos": {
-          "currency": "USD",
-          "price": "9.99"
-        },
-        "Latvia": {
-          "currency": "EUR",
-          "price": "9.99"
-        },
-        "Lebanon": {
-          "currency": "USD",
-          "price": "9.99"
-        },
-        "Liberia": {
-          "currency": "USD",
-          "price": "9.99"
-        },
-        "Libya": {
-          "currency": "USD",
-          "price": "9.99"
-        },
-        "Lithuania": {
-          "currency": "EUR",
-          "price": "9.99"
-        },
-        "Luxembourg": {
-          "currency": "EUR",
-          "price": "9.99"
-        },
-        "Macau": {
-          "currency": "USD",
-          "price": "9.99"
-        },
-        "Madagascar": {
-          "currency": "USD",
-          "price": "9.99"
-        },
-        "Malawi": {
-          "currency": "USD",
-          "price": "9.99"
-        },
-        "Malaysia": {
-          "currency": "MYR",
-          "price": "49.9"
-        },
-        "Maldives": {
-          "currency": "USD",
-          "price": "9.99"
-        },
-        "Mali": {
-          "currency": "USD",
-          "price": "9.99"
-        },
-        "Malta": {
-          "currency": "EUR",
-          "price": "9.99"
-        },
-        "Mauritania": {
-          "currency": "USD",
-          "price": "9.99"
-        },
-        "Mauritius": {
-          "currency": "USD",
-          "price": "11.99"
-        },
-        "Mexico": {
-          "currency": "MXN",
-          "price": "199.0"
-        },
-        "Micronesia": {
-          "currency": "USD",
-          "price": "9.99"
-        },
-        "Moldova": {
-          "currency": "USD",
-          "price": "11.99"
-        },
-        "Mongolia": {
-          "currency": "USD",
-          "price": "9.99"
-        },
-        "Montenegro": {
-          "currency": "EUR",
-          "price": "9.99"
-        },
-        "Montserrat": {
-          "currency": "USD",
-          "price": "9.99"
-        },
-        "Morocco": {
-          "currency": "USD",
-          "price": "9.99"
-        },
-        "Mozambique": {
-          "currency": "USD",
-          "price": "9.99"
-        },
-        "Myanmar": {
-          "currency": "USD",
-          "price": "9.99"
-        },
-        "Namibia": {
-          "currency": "USD",
-          "price": "9.99"
-        },
-        "Nauru": {
-          "currency": "USD",
-          "price": "9.99"
-        },
-        "Nepal": {
-          "currency": "USD",
-          "price": "11.99"
-        },
-        "Netherlands": {
-          "currency": "EUR",
-          "price": "9.99"
-        },
-        "New Zealand": {
-          "currency": "NZD",
-          "price": "19.99"
-        },
-        "Nicaragua": {
-          "currency": "USD",
-          "price": "9.99"
-        },
-        "Niger": {
-          "currency": "USD",
-          "price": "9.99"
-        },
-        "Nigeria": {
-          "currency": "NGN",
-          "price": "14900.0"
-        },
-        "North Macedonia": {
-          "currency": "USD",
-          "price": "9.99"
-        },
-        "Norway": {
-          "currency": "NOK",
-          "price": "129.0"
-        },
-        "Oman": {
-          "currency": "USD",
-          "price": "9.99"
-        },
-        "Pakistan": {
-          "currency": "PKR",
-          "price": "2900.0"
-        },
-        "Palau": {
-          "currency": "USD",
-          "price": "9.99"
-        },
-        "Panama": {
-          "currency": "USD",
-          "price": "9.99"
-        },
-        "Papua New Guinea": {
-          "currency": "USD",
-          "price": "9.99"
-        },
-        "Paraguay": {
-          "currency": "USD",
-          "price": "9.99"
-        },
-        "Peru": {
-          "currency": "PEN",
-          "price": "44.9"
-        },
-        "Philippines": {
-          "currency": "PHP",
-          "price": "599.0"
-        },
-        "Poland": {
-          "currency": "PLN",
-          "price": "49.99"
-        },
-        "Portugal": {
-          "currency": "EUR",
-          "price": "9.99"
-        },
-        "Qatar": {
-          "currency": "QAR",
-          "price": "39.99"
-        },
-        "Romania": {
-          "currency": "RON",
-          "price": "49.99"
-        },
-        "Russia": {
-          "currency": "RUB",
-          "price": "899.0"
-        },
-        "Rwanda": {
-          "currency": "USD",
-          "price": "9.99"
-        },
-        "Saudi Arabia": {
-          "currency": "SAR",
-          "price": "39.99"
-        },
-        "Senegal": {
-          "currency": "USD",
-          "price": "11.99"
-        },
-        "Serbia": {
-          "currency": "EUR",
-          "price": "9.99"
-        },
-        "Seychelles": {
-          "currency": "USD",
-          "price": "9.99"
-        },
-        "Sierra Leone": {
-          "currency": "USD",
-          "price": "9.99"
-        },
-        "Singapore": {
-          "currency": "SGD",
-          "price": "14.98"
-        },
-        "Slovakia": {
-          "currency": "EUR",
-          "price": "9.99"
-        },
-        "Slovenia": {
-          "currency": "EUR",
-          "price": "9.99"
-        },
-        "Solomon Islands": {
-          "currency": "USD",
-          "price": "9.99"
-        },
-        "South Africa": {
-          "currency": "ZAR",
-          "price": "199.99"
-        },
-        "Spain": {
-          "currency": "EUR",
-          "price": "9.99"
-        },
-        "Sri Lanka": {
-          "currency": "USD",
-          "price": "9.99"
-        },
-        "St. Kitts and Nevis": {
-          "currency": "USD",
-          "price": "9.99"
-        },
-        "St. Lucia": {
-          "currency": "USD",
-          "price": "9.99"
-        },
-        "St. Vincent and the Grenadines": {
-          "currency": "USD",
-          "price": "9.99"
-        },
-        "Suriname": {
-          "currency": "USD",
-          "price": "9.99"
-        },
-        "Sweden": {
-          "currency": "SEK",
-          "price": "129.0"
-        },
-        "Switzerland": {
-          "currency": "CHF",
-          "price": "9.0"
-        },
-        "São Tomé and Príncipe": {
-          "currency": "USD",
-          "price": "9.99"
-        },
-        "Taiwan": {
-          "currency": "TWD",
-          "price": "320"
-        },
-        "Tajikistan": {
-          "currency": "USD",
-          "price": "9.99"
-        },
-        "Tanzania": {
-          "currency": "TZS",
-          "price": "29900.0"
-        },
-        "Thailand": {
-          "currency": "THB",
-          "price": "399.0"
-        },
-        "Tonga": {
-          "currency": "USD",
-          "price": "9.99"
-        },
-        "Trinidad and Tobago": {
-          "currency": "USD",
-          "price": "9.99"
-        },
-        "Tunisia": {
-          "currency": "USD",
-          "price": "9.99"
-        },
-        "Turkmenistan": {
-          "currency": "USD",
-          "price": "9.99"
-        },
-        "Turks and Caicos Islands": {
-          "currency": "USD",
-          "price": "9.99"
-        },
-        "Türkiye": {
-          "currency": "TRY",
-          "price": "499.99"
-        },
-        "Uganda": {
-          "currency": "USD",
-          "price": "11.99"
-        },
-        "Ukraine": {
-          "currency": "USD",
-          "price": "11.99"
-        },
-        "United Arab Emirates": {
-          "currency": "AED",
-          "price": "39.99"
-        },
-        "United Kingdom": {
-          "currency": "GBP",
-          "price": "9.99"
-        },
-        "United States": {
-          "currency": "USD",
-          "price": "9.99"
-        },
-        "Uruguay": {
-          "currency": "USD",
-          "price": "9.99"
-        },
-        "Uzbekistan": {
-          "currency": "USD",
-          "price": "9.99"
-        },
-        "Vanuatu": {
-          "currency": "USD",
-          "price": "9.99"
-        },
-        "Venezuela": {
-          "currency": "USD",
-          "price": "9.99"
-        },
-        "Vietnam": {
-          "currency": "VND",
-          "price": "299000"
-        },
-        "Yemen": {
-          "currency": "USD",
-          "price": "9.99"
-        },
-        "Zambia": {
-          "currency": "USD",
-          "price": "11.99"
-        },
-        "Zimbabwe": {
-          "currency": "USD",
-          "price": "11.99"
-        }
-      },
-      "yearly": {
-        "Afghanistan": {
-          "currency": "USD",
           "price": "29.99"
-        },
-        "Albania": {
-          "currency": "USD",
-          "price": "34.99"
-        },
-        "Algeria": {
-          "currency": "USD",
-          "price": "29.99"
-        },
-        "Angola": {
-          "currency": "USD",
-          "price": "29.99"
-        },
-        "Anguilla": {
-          "currency": "USD",
-          "price": "29.99"
-        },
-        "Antigua and Barbuda": {
-          "currency": "USD",
-          "price": "29.99"
-        },
-        "Argentina": {
-          "currency": "USD",
-          "price": "29.99"
-        },
-        "Armenia": {
-          "currency": "USD",
-          "price": "34.99"
-        },
-        "Australia": {
-          "currency": "AUD",
-          "price": "49.99"
-        },
-        "Austria": {
-          "currency": "EUR",
-          "price": "34.99"
-        },
-        "Azerbaijan": {
-          "currency": "USD",
-          "price": "34.99"
         },
         "Bahamas": {
           "currency": "USD",
@@ -2342,63 +938,63 @@
         },
         "Barbados": {
           "currency": "USD",
-          "price": "34.99"
+          "price": "29.99"
         },
         "Belarus": {
           "currency": "USD",
-          "price": "34.99"
+          "price": "29.99"
         },
         "Belgium": {
           "currency": "EUR",
-          "price": "34.99"
+          "price": "29.99"
         },
         "Belize": {
           "currency": "USD",
-          "price": "29.99"
+          "price": "24.99"
         },
         "Benin": {
           "currency": "USD",
-          "price": "34.99"
+          "price": "29.99"
         },
         "Bermuda": {
           "currency": "USD",
-          "price": "29.99"
+          "price": "24.99"
         },
         "Bhutan": {
           "currency": "USD",
-          "price": "29.99"
+          "price": "24.99"
         },
         "Bolivia": {
           "currency": "USD",
-          "price": "29.99"
+          "price": "24.99"
         },
         "Bosnia and Herzegovina": {
           "currency": "EUR",
-          "price": "34.99"
+          "price": "29.99"
         },
         "Botswana": {
           "currency": "USD",
-          "price": "29.99"
+          "price": "24.99"
         },
         "Brazil": {
           "currency": "BRL",
-          "price": "199.9"
+          "price": "149.90"
         },
         "British Virgin Islands": {
           "currency": "USD",
-          "price": "29.99"
+          "price": "24.99"
         },
         "Brunei": {
           "currency": "USD",
-          "price": "29.99"
+          "price": "24.99"
         },
         "Bulgaria": {
           "currency": "EUR",
-          "price": "34.99"
+          "price": "29.99"
         },
         "Burkina Faso": {
           "currency": "USD",
-          "price": "29.99"
+          "price": "24.99"
         },
         "Cambodia": {
           "currency": "USD",
@@ -2406,39 +1002,39 @@
         },
         "Cameroon": {
           "currency": "USD",
-          "price": "34.99"
+          "price": "29.99"
         },
         "Canada": {
           "currency": "CAD",
-          "price": "39.99"
+          "price": "34.99"
         },
         "Cape Verde": {
           "currency": "USD",
-          "price": "29.99"
+          "price": "24.99"
         },
         "Cayman Islands": {
           "currency": "USD",
-          "price": "29.99"
+          "price": "24.99"
         },
         "Chad": {
           "currency": "USD",
-          "price": "29.99"
+          "price": "24.99"
         },
         "Chile": {
           "currency": "CLP",
-          "price": "34990"
+          "price": "29990"
         },
         "China mainland": {
           "currency": "CNY",
-          "price": "198.0"
+          "price": "168.00"
         },
         "Colombia": {
           "currency": "COP",
-          "price": "129900.0"
+          "price": "119900.00"
         },
         "Congo, Democratic Republic of the": {
           "currency": "USD",
-          "price": "29.99"
+          "price": "24.99"
         },
         "Congo, Republic of the": {
           "currency": "USD",
@@ -2446,127 +1042,127 @@
         },
         "Costa Rica": {
           "currency": "USD",
-          "price": "29.99"
+          "price": "24.99"
         },
         "Croatia": {
           "currency": "EUR",
-          "price": "34.99"
+          "price": "29.99"
         },
         "Cyprus": {
           "currency": "EUR",
-          "price": "34.99"
+          "price": "29.99"
         },
         "Czech Republic": {
           "currency": "CZK",
-          "price": "799.0"
+          "price": "699.00"
         },
         "Côte d’Ivoire": {
           "currency": "USD",
-          "price": "34.99"
+          "price": "29.99"
         },
         "Denmark": {
           "currency": "DKK",
-          "price": "249.0"
+          "price": "199.00"
         },
         "Dominica": {
           "currency": "USD",
-          "price": "29.99"
+          "price": "24.99"
         },
         "Dominican Republic": {
           "currency": "USD",
-          "price": "29.99"
+          "price": "24.99"
         },
         "Ecuador": {
           "currency": "USD",
-          "price": "29.99"
+          "price": "24.99"
         },
         "Egypt": {
           "currency": "EGP",
-          "price": "1499.99"
+          "price": "1299.99"
         },
         "El Salvador": {
           "currency": "USD",
-          "price": "29.99"
+          "price": "24.99"
         },
         "Estonia": {
           "currency": "EUR",
-          "price": "34.99"
+          "price": "29.99"
         },
         "Eswatini": {
           "currency": "USD",
-          "price": "29.99"
+          "price": "24.99"
         },
         "Fiji": {
           "currency": "USD",
-          "price": "29.99"
+          "price": "24.99"
         },
         "Finland": {
           "currency": "EUR",
-          "price": "34.99"
+          "price": "29.99"
         },
         "France": {
           "currency": "EUR",
-          "price": "34.99"
+          "price": "29.99"
         },
         "Gabon": {
           "currency": "USD",
-          "price": "29.99"
+          "price": "24.99"
         },
         "Gambia": {
           "currency": "USD",
-          "price": "29.99"
+          "price": "24.99"
         },
         "Georgia": {
           "currency": "USD",
-          "price": "34.99"
+          "price": "29.99"
         },
         "Germany": {
           "currency": "EUR",
-          "price": "34.99"
+          "price": "29.99"
         },
         "Ghana": {
           "currency": "USD",
-          "price": "34.99"
+          "price": "29.99"
         },
         "Greece": {
           "currency": "EUR",
-          "price": "34.99"
+          "price": "29.99"
         },
         "Grenada": {
           "currency": "USD",
-          "price": "29.99"
+          "price": "24.99"
         },
         "Guatemala": {
           "currency": "USD",
-          "price": "29.99"
+          "price": "24.99"
         },
         "Guinea-Bissau": {
           "currency": "USD",
-          "price": "29.99"
+          "price": "24.99"
         },
         "Guyana": {
           "currency": "USD",
-          "price": "29.99"
+          "price": "24.99"
         },
         "Honduras": {
           "currency": "USD",
-          "price": "29.99"
+          "price": "24.99"
         },
         "Hong Kong": {
           "currency": "HKD",
-          "price": "228.0"
+          "price": "188.00"
         },
         "Hungary": {
           "currency": "HUF",
-          "price": "12990"
+          "price": "9990.00"
         },
         "Iceland": {
           "currency": "USD",
-          "price": "34.99"
+          "price": "29.99"
         },
         "India": {
           "currency": "INR",
-          "price": "2999.0"
+          "price": "2499"
         },
         "Indonesia": {
           "currency": "IDR",
@@ -2574,51 +1170,51 @@
         },
         "Iraq": {
           "currency": "USD",
-          "price": "29.99"
+          "price": "24.99"
         },
         "Ireland": {
           "currency": "EUR",
-          "price": "34.99"
+          "price": "29.99"
         },
         "Israel": {
           "currency": "ILS",
-          "price": "99.9"
+          "price": "79.90"
         },
         "Italy": {
           "currency": "EUR",
-          "price": "34.99"
+          "price": "29.99"
         },
         "Jamaica": {
           "currency": "USD",
-          "price": "29.99"
+          "price": "24.99"
         },
         "Japan": {
           "currency": "JPY",
-          "price": "5000"
+          "price": "4000"
         },
         "Jordan": {
           "currency": "USD",
-          "price": "29.99"
+          "price": "24.99"
         },
         "Kazakhstan": {
           "currency": "KZT",
-          "price": "17990.0"
+          "price": "14990.00"
         },
         "Kenya": {
           "currency": "USD",
-          "price": "34.99"
+          "price": "29.99"
         },
         "Korea, Republic of": {
           "currency": "KRW",
-          "price": "49000"
+          "price": "44000"
         },
         "Kosovo": {
           "currency": "EUR",
-          "price": "34.99"
+          "price": "29.99"
         },
         "Kuwait": {
           "currency": "USD",
-          "price": "29.99"
+          "price": "24.99"
         },
         "Kyrgyzstan": {
           "currency": "USD",
@@ -2630,87 +1226,87 @@
         },
         "Latvia": {
           "currency": "EUR",
-          "price": "34.99"
+          "price": "29.99"
         },
         "Lebanon": {
           "currency": "USD",
-          "price": "29.99"
+          "price": "24.99"
         },
         "Liberia": {
           "currency": "USD",
-          "price": "29.99"
+          "price": "24.99"
         },
         "Libya": {
           "currency": "USD",
-          "price": "29.99"
+          "price": "24.99"
         },
         "Lithuania": {
           "currency": "EUR",
-          "price": "34.99"
+          "price": "29.99"
         },
         "Luxembourg": {
           "currency": "EUR",
-          "price": "34.99"
+          "price": "29.99"
         },
         "Macau": {
           "currency": "USD",
-          "price": "29.99"
+          "price": "24.99"
         },
         "Madagascar": {
           "currency": "USD",
-          "price": "29.99"
+          "price": "24.99"
         },
         "Malawi": {
           "currency": "USD",
-          "price": "29.99"
+          "price": "24.99"
         },
         "Malaysia": {
           "currency": "MYR",
-          "price": "129.9"
+          "price": "119.90"
         },
         "Maldives": {
           "currency": "USD",
-          "price": "29.99"
+          "price": "24.99"
         },
         "Mali": {
           "currency": "USD",
-          "price": "29.99"
+          "price": "24.99"
         },
         "Malta": {
           "currency": "EUR",
-          "price": "34.99"
+          "price": "29.99"
         },
         "Mauritania": {
           "currency": "USD",
-          "price": "29.99"
+          "price": "24.99"
         },
         "Mauritius": {
           "currency": "USD",
-          "price": "34.99"
+          "price": "29.99"
         },
         "Mexico": {
           "currency": "MXN",
-          "price": "599.0"
+          "price": "499.00"
         },
         "Micronesia": {
           "currency": "USD",
-          "price": "29.99"
+          "price": "24.99"
         },
         "Moldova": {
           "currency": "USD",
-          "price": "34.99"
+          "price": "29.99"
         },
         "Mongolia": {
           "currency": "USD",
-          "price": "29.99"
+          "price": "24.99"
         },
         "Montenegro": {
           "currency": "EUR",
-          "price": "29.99"
+          "price": "22.99"
         },
         "Montserrat": {
           "currency": "USD",
-          "price": "29.99"
+          "price": "24.99"
         },
         "Morocco": {
           "currency": "USD",
@@ -2718,27 +1314,27 @@
         },
         "Mozambique": {
           "currency": "USD",
-          "price": "29.99"
+          "price": "24.99"
         },
         "Myanmar": {
           "currency": "USD",
-          "price": "29.99"
+          "price": "24.99"
         },
         "Namibia": {
           "currency": "USD",
-          "price": "29.99"
+          "price": "24.99"
         },
         "Nauru": {
           "currency": "USD",
-          "price": "29.99"
+          "price": "24.99"
         },
         "Nepal": {
           "currency": "USD",
-          "price": "34.99"
+          "price": "29.99"
         },
         "Netherlands": {
           "currency": "EUR",
-          "price": "34.99"
+          "price": "29.99"
         },
         "New Zealand": {
           "currency": "NZD",
@@ -2746,63 +1342,63 @@
         },
         "Nicaragua": {
           "currency": "USD",
-          "price": "29.99"
+          "price": "24.99"
         },
         "Niger": {
           "currency": "USD",
-          "price": "29.99"
+          "price": "24.99"
         },
         "Nigeria": {
           "currency": "NGN",
-          "price": "49900.0"
+          "price": "39900.00"
         },
         "North Macedonia": {
           "currency": "USD",
-          "price": "29.99"
+          "price": "24.99"
         },
         "Norway": {
           "currency": "NOK",
-          "price": "399.0"
+          "price": "299.00"
         },
         "Oman": {
           "currency": "USD",
-          "price": "29.99"
+          "price": "24.99"
         },
         "Pakistan": {
           "currency": "PKR",
-          "price": "7900.0"
+          "price": "6900.00"
         },
         "Palau": {
           "currency": "USD",
-          "price": "29.99"
+          "price": "24.99"
         },
         "Panama": {
           "currency": "USD",
-          "price": "29.99"
+          "price": "24.99"
         },
         "Papua New Guinea": {
           "currency": "USD",
-          "price": "29.99"
+          "price": "24.99"
         },
         "Paraguay": {
           "currency": "USD",
-          "price": "29.99"
+          "price": "24.99"
         },
         "Peru": {
           "currency": "PEN",
-          "price": "129.9"
+          "price": "99.90"
         },
         "Philippines": {
           "currency": "PHP",
-          "price": "1990.0"
+          "price": "1490.00"
         },
         "Poland": {
           "currency": "PLN",
-          "price": "129.99"
+          "price": "99.99"
         },
         "Portugal": {
           "currency": "EUR",
-          "price": "34.99"
+          "price": "29.99"
         },
         "Qatar": {
           "currency": "QAR",
@@ -2810,75 +1406,75 @@
         },
         "Romania": {
           "currency": "RON",
-          "price": "149.99"
+          "price": "129.99"
         },
         "Russia": {
           "currency": "RUB",
-          "price": "2490.0"
+          "price": "2290.00"
         },
         "Rwanda": {
           "currency": "USD",
-          "price": "29.99"
+          "price": "24.99"
         },
         "Saudi Arabia": {
           "currency": "SAR",
-          "price": "129.99"
+          "price": "99.99"
         },
         "Senegal": {
           "currency": "USD",
-          "price": "34.99"
+          "price": "29.99"
         },
         "Serbia": {
           "currency": "EUR",
-          "price": "34.99"
+          "price": "29.99"
         },
         "Seychelles": {
           "currency": "USD",
-          "price": "29.99"
+          "price": "24.99"
         },
         "Sierra Leone": {
           "currency": "USD",
-          "price": "29.99"
+          "price": "24.99"
         },
         "Singapore": {
           "currency": "SGD",
-          "price": "39.98"
+          "price": "34.98"
         },
         "Slovakia": {
           "currency": "EUR",
-          "price": "34.99"
+          "price": "29.99"
         },
         "Slovenia": {
           "currency": "EUR",
-          "price": "34.99"
+          "price": "29.99"
         },
         "Solomon Islands": {
           "currency": "USD",
-          "price": "29.99"
+          "price": "24.99"
         },
         "South Africa": {
           "currency": "ZAR",
-          "price": "599.99"
+          "price": "499.99"
         },
         "Spain": {
           "currency": "EUR",
-          "price": "34.99"
+          "price": "29.99"
         },
         "Sri Lanka": {
           "currency": "USD",
-          "price": "29.99"
+          "price": "24.99"
         },
         "St. Kitts and Nevis": {
           "currency": "USD",
-          "price": "29.99"
+          "price": "24.99"
         },
         "St. Lucia": {
           "currency": "USD",
-          "price": "29.99"
+          "price": "24.99"
         },
         "St. Vincent and the Grenadines": {
           "currency": "USD",
-          "price": "29.99"
+          "price": "24.99"
         },
         "Suriname": {
           "currency": "USD",
@@ -2886,19 +1482,19 @@
         },
         "Sweden": {
           "currency": "SEK",
-          "price": "399.0"
+          "price": "299.00"
         },
         "Switzerland": {
           "currency": "CHF",
-          "price": "25.0"
+          "price": "20.00"
         },
         "São Tomé and Príncipe": {
           "currency": "USD",
-          "price": "29.99"
+          "price": "24.99"
         },
         "Taiwan": {
           "currency": "TWD",
-          "price": "990"
+          "price": "790.00"
         },
         "Tajikistan": {
           "currency": "USD",
@@ -2906,59 +1502,59 @@
         },
         "Tanzania": {
           "currency": "TZS",
-          "price": "89900.0"
+          "price": "69900.00"
         },
         "Thailand": {
           "currency": "THB",
-          "price": "999.0"
+          "price": "999.00"
         },
         "Tonga": {
           "currency": "USD",
-          "price": "29.99"
+          "price": "24.99"
         },
         "Trinidad and Tobago": {
           "currency": "USD",
-          "price": "29.99"
+          "price": "24.99"
         },
         "Tunisia": {
           "currency": "USD",
-          "price": "29.99"
+          "price": "24.99"
         },
         "Turkmenistan": {
           "currency": "USD",
-          "price": "29.99"
+          "price": "24.99"
         },
         "Turks and Caicos Islands": {
           "currency": "USD",
-          "price": "29.99"
+          "price": "24.99"
         },
         "Türkiye": {
           "currency": "TRY",
-          "price": "1499.99"
+          "price": "1299.99"
         },
         "Uganda": {
           "currency": "USD",
-          "price": "34.99"
+          "price": "29.99"
         },
         "Ukraine": {
           "currency": "USD",
-          "price": "34.99"
+          "price": "29.99"
         },
         "United Arab Emirates": {
           "currency": "AED",
-          "price": "119.99"
+          "price": "99.99"
         },
         "United Kingdom": {
           "currency": "GBP",
-          "price": "29.99"
+          "price": "24.99"
         },
         "United States": {
           "currency": "USD",
-          "price": "29.99"
+          "price": "24.99"
         },
         "Uruguay": {
           "currency": "USD",
-          "price": "29.99"
+          "price": "24.99"
         },
         "Uzbekistan": {
           "currency": "USD",
@@ -2966,27 +1562,1431 @@
         },
         "Vanuatu": {
           "currency": "USD",
-          "price": "29.99"
+          "price": "24.99"
         },
         "Venezuela": {
           "currency": "USD",
-          "price": "29.99"
+          "price": "24.99"
         },
         "Vietnam": {
           "currency": "VND",
-          "price": "999000"
+          "price": "799000"
         },
         "Yemen": {
           "currency": "USD",
-          "price": "29.99"
+          "price": "24.99"
         },
         "Zambia": {
           "currency": "USD",
-          "price": "34.99"
+          "price": "29.99"
         },
         "Zimbabwe": {
           "currency": "USD",
+          "price": "29.99"
+        }
+      },
+      "monthly": {
+        "Afghanistan": {
+          "currency": "USD",
+          "price": "1.99"
+        },
+        "Albania": {
+          "currency": "USD",
+          "price": "1.99"
+        },
+        "Algeria": {
+          "currency": "USD",
+          "price": "1.99"
+        },
+        "Angola": {
+          "currency": "USD",
+          "price": "1.99"
+        },
+        "Anguilla": {
+          "currency": "USD",
+          "price": "1.99"
+        },
+        "Antigua and Barbuda": {
+          "currency": "USD",
+          "price": "1.99"
+        },
+        "Argentina": {
+          "currency": "USD",
+          "price": "1.99"
+        },
+        "Armenia": {
+          "currency": "USD",
+          "price": "1.99"
+        },
+        "Australia": {
+          "currency": "AUD",
+          "price": "2.99"
+        },
+        "Austria": {
+          "currency": "EUR",
+          "price": "1.99"
+        },
+        "Azerbaijan": {
+          "currency": "USD",
+          "price": "1.99"
+        },
+        "Bahamas": {
+          "currency": "USD",
+          "price": "1.99"
+        },
+        "Bahrain": {
+          "currency": "USD",
+          "price": "1.99"
+        },
+        "Barbados": {
+          "currency": "USD",
+          "price": "1.99"
+        },
+        "Belarus": {
+          "currency": "USD",
+          "price": "1.99"
+        },
+        "Belgium": {
+          "currency": "EUR",
+          "price": "1.99"
+        },
+        "Belize": {
+          "currency": "USD",
+          "price": "1.99"
+        },
+        "Benin": {
+          "currency": "USD",
+          "price": "1.99"
+        },
+        "Bermuda": {
+          "currency": "USD",
+          "price": "1.99"
+        },
+        "Bhutan": {
+          "currency": "USD",
+          "price": "1.99"
+        },
+        "Bolivia": {
+          "currency": "USD",
+          "price": "1.99"
+        },
+        "Bosnia and Herzegovina": {
+          "currency": "EUR",
+          "price": "1.99"
+        },
+        "Botswana": {
+          "currency": "USD",
+          "price": "1.99"
+        },
+        "Brazil": {
+          "currency": "BRL",
+          "price": "12.90"
+        },
+        "British Virgin Islands": {
+          "currency": "USD",
+          "price": "1.99"
+        },
+        "Brunei": {
+          "currency": "USD",
+          "price": "1.99"
+        },
+        "Bulgaria": {
+          "currency": "EUR",
+          "price": "1.99"
+        },
+        "Burkina Faso": {
+          "currency": "USD",
+          "price": "1.99"
+        },
+        "Cambodia": {
+          "currency": "USD",
+          "price": "1.99"
+        },
+        "Cameroon": {
+          "currency": "USD",
+          "price": "1.99"
+        },
+        "Canada": {
+          "currency": "CAD",
+          "price": "2.99"
+        },
+        "Cape Verde": {
+          "currency": "USD",
+          "price": "1.99"
+        },
+        "Cayman Islands": {
+          "currency": "USD",
+          "price": "1.99"
+        },
+        "Chad": {
+          "currency": "USD",
+          "price": "1.99"
+        },
+        "Chile": {
+          "currency": "CLP",
+          "price": "1990"
+        },
+        "China mainland": {
+          "currency": "CNY",
+          "price": "15.00"
+        },
+        "Colombia": {
+          "currency": "COP",
+          "price": "9900.00"
+        },
+        "Congo, Democratic Republic of the": {
+          "currency": "USD",
+          "price": "1.99"
+        },
+        "Congo, Republic of the": {
+          "currency": "USD",
+          "price": "1.99"
+        },
+        "Costa Rica": {
+          "currency": "USD",
+          "price": "1.99"
+        },
+        "Croatia": {
+          "currency": "EUR",
+          "price": "1.99"
+        },
+        "Cyprus": {
+          "currency": "EUR",
+          "price": "1.99"
+        },
+        "Czech Republic": {
+          "currency": "CZK",
+          "price": "49.00"
+        },
+        "Côte d’Ivoire": {
+          "currency": "USD",
+          "price": "1.99"
+        },
+        "Denmark": {
+          "currency": "DKK",
+          "price": "19.00"
+        },
+        "Dominica": {
+          "currency": "USD",
+          "price": "1.99"
+        },
+        "Dominican Republic": {
+          "currency": "USD",
+          "price": "1.99"
+        },
+        "Ecuador": {
+          "currency": "USD",
+          "price": "1.99"
+        },
+        "Egypt": {
+          "currency": "EGP",
+          "price": "99.99"
+        },
+        "El Salvador": {
+          "currency": "USD",
+          "price": "1.99"
+        },
+        "Estonia": {
+          "currency": "EUR",
+          "price": "1.99"
+        },
+        "Eswatini": {
+          "currency": "USD",
+          "price": "1.99"
+        },
+        "Fiji": {
+          "currency": "USD",
+          "price": "1.99"
+        },
+        "Finland": {
+          "currency": "EUR",
+          "price": "1.99"
+        },
+        "France": {
+          "currency": "EUR",
+          "price": "1.99"
+        },
+        "Gabon": {
+          "currency": "USD",
+          "price": "1.99"
+        },
+        "Gambia": {
+          "currency": "USD",
+          "price": "1.99"
+        },
+        "Georgia": {
+          "currency": "USD",
+          "price": "1.99"
+        },
+        "Germany": {
+          "currency": "EUR",
+          "price": "1.99"
+        },
+        "Ghana": {
+          "currency": "USD",
+          "price": "1.99"
+        },
+        "Greece": {
+          "currency": "EUR",
+          "price": "1.99"
+        },
+        "Grenada": {
+          "currency": "USD",
+          "price": "1.99"
+        },
+        "Guatemala": {
+          "currency": "USD",
+          "price": "1.99"
+        },
+        "Guinea-Bissau": {
+          "currency": "USD",
+          "price": "1.99"
+        },
+        "Guyana": {
+          "currency": "USD",
+          "price": "1.99"
+        },
+        "Honduras": {
+          "currency": "USD",
+          "price": "1.99"
+        },
+        "Hong Kong": {
+          "currency": "HKD",
+          "price": "18.00"
+        },
+        "Hungary": {
+          "currency": "HUF",
+          "price": "999.00"
+        },
+        "Iceland": {
+          "currency": "USD",
+          "price": "1.99"
+        },
+        "India": {
+          "currency": "INR",
+          "price": "199"
+        },
+        "Indonesia": {
+          "currency": "IDR",
+          "price": "39000"
+        },
+        "Iraq": {
+          "currency": "USD",
+          "price": "1.99"
+        },
+        "Ireland": {
+          "currency": "EUR",
+          "price": "1.99"
+        },
+        "Israel": {
+          "currency": "ILS",
+          "price": "4.90"
+        },
+        "Italy": {
+          "currency": "EUR",
+          "price": "1.99"
+        },
+        "Jamaica": {
+          "currency": "USD",
+          "price": "1.99"
+        },
+        "Japan": {
+          "currency": "JPY",
+          "price": "300"
+        },
+        "Jordan": {
+          "currency": "USD",
+          "price": "1.99"
+        },
+        "Kazakhstan": {
+          "currency": "KZT",
+          "price": "999.00"
+        },
+        "Kenya": {
+          "currency": "USD",
+          "price": "1.99"
+        },
+        "Korea, Republic of": {
+          "currency": "KRW",
+          "price": "3300"
+        },
+        "Kosovo": {
+          "currency": "EUR",
+          "price": "1.99"
+        },
+        "Kuwait": {
+          "currency": "USD",
+          "price": "1.99"
+        },
+        "Kyrgyzstan": {
+          "currency": "USD",
+          "price": "1.99"
+        },
+        "Laos": {
+          "currency": "USD",
+          "price": "1.99"
+        },
+        "Latvia": {
+          "currency": "EUR",
+          "price": "1.99"
+        },
+        "Lebanon": {
+          "currency": "USD",
+          "price": "1.99"
+        },
+        "Liberia": {
+          "currency": "USD",
+          "price": "1.99"
+        },
+        "Libya": {
+          "currency": "USD",
+          "price": "1.99"
+        },
+        "Lithuania": {
+          "currency": "EUR",
+          "price": "1.99"
+        },
+        "Luxembourg": {
+          "currency": "EUR",
+          "price": "1.99"
+        },
+        "Macau": {
+          "currency": "USD",
+          "price": "1.99"
+        },
+        "Madagascar": {
+          "currency": "USD",
+          "price": "1.99"
+        },
+        "Malawi": {
+          "currency": "USD",
+          "price": "1.99"
+        },
+        "Malaysia": {
+          "currency": "MYR",
+          "price": "9.90"
+        },
+        "Maldives": {
+          "currency": "USD",
+          "price": "1.99"
+        },
+        "Mali": {
+          "currency": "USD",
+          "price": "1.99"
+        },
+        "Malta": {
+          "currency": "EUR",
+          "price": "1.99"
+        },
+        "Mauritania": {
+          "currency": "USD",
+          "price": "1.99"
+        },
+        "Mauritius": {
+          "currency": "USD",
+          "price": "1.99"
+        },
+        "Mexico": {
+          "currency": "MXN",
+          "price": "39.00"
+        },
+        "Micronesia": {
+          "currency": "USD",
+          "price": "1.99"
+        },
+        "Moldova": {
+          "currency": "USD",
+          "price": "1.99"
+        },
+        "Mongolia": {
+          "currency": "USD",
+          "price": "1.99"
+        },
+        "Montenegro": {
+          "currency": "EUR",
+          "price": "1.99"
+        },
+        "Montserrat": {
+          "currency": "USD",
+          "price": "1.99"
+        },
+        "Morocco": {
+          "currency": "USD",
+          "price": "1.99"
+        },
+        "Mozambique": {
+          "currency": "USD",
+          "price": "1.99"
+        },
+        "Myanmar": {
+          "currency": "USD",
+          "price": "1.99"
+        },
+        "Namibia": {
+          "currency": "USD",
+          "price": "1.99"
+        },
+        "Nauru": {
+          "currency": "USD",
+          "price": "1.99"
+        },
+        "Nepal": {
+          "currency": "USD",
+          "price": "1.99"
+        },
+        "Netherlands": {
+          "currency": "EUR",
+          "price": "1.99"
+        },
+        "New Zealand": {
+          "currency": "NZD",
+          "price": "3.99"
+        },
+        "Nicaragua": {
+          "currency": "USD",
+          "price": "1.99"
+        },
+        "Niger": {
+          "currency": "USD",
+          "price": "1.99"
+        },
+        "Nigeria": {
+          "currency": "NGN",
+          "price": "3200.00"
+        },
+        "North Macedonia": {
+          "currency": "USD",
+          "price": "1.99"
+        },
+        "Norway": {
+          "currency": "NOK",
+          "price": "29.00"
+        },
+        "Oman": {
+          "currency": "USD",
+          "price": "1.99"
+        },
+        "Pakistan": {
+          "currency": "PKR",
+          "price": "500.00"
+        },
+        "Palau": {
+          "currency": "USD",
+          "price": "1.99"
+        },
+        "Panama": {
+          "currency": "USD",
+          "price": "1.99"
+        },
+        "Papua New Guinea": {
+          "currency": "USD",
+          "price": "1.99"
+        },
+        "Paraguay": {
+          "currency": "USD",
+          "price": "1.99"
+        },
+        "Peru": {
+          "currency": "PEN",
+          "price": "9.90"
+        },
+        "Philippines": {
+          "currency": "PHP",
+          "price": "129.00"
+        },
+        "Poland": {
+          "currency": "PLN",
+          "price": "9.99"
+        },
+        "Portugal": {
+          "currency": "EUR",
+          "price": "1.99"
+        },
+        "Qatar": {
+          "currency": "QAR",
+          "price": "7.99"
+        },
+        "Romania": {
+          "currency": "RON",
+          "price": "9.99"
+        },
+        "Russia": {
+          "currency": "RUB",
+          "price": "199.00"
+        },
+        "Rwanda": {
+          "currency": "USD",
+          "price": "1.99"
+        },
+        "Saudi Arabia": {
+          "currency": "SAR",
+          "price": "9.99"
+        },
+        "Senegal": {
+          "currency": "USD",
+          "price": "1.99"
+        },
+        "Serbia": {
+          "currency": "EUR",
+          "price": "1.99"
+        },
+        "Seychelles": {
+          "currency": "USD",
+          "price": "1.99"
+        },
+        "Sierra Leone": {
+          "currency": "USD",
+          "price": "1.99"
+        },
+        "Singapore": {
+          "currency": "SGD",
+          "price": "2.98"
+        },
+        "Slovakia": {
+          "currency": "EUR",
+          "price": "1.99"
+        },
+        "Slovenia": {
+          "currency": "EUR",
+          "price": "1.99"
+        },
+        "Solomon Islands": {
+          "currency": "USD",
+          "price": "1.99"
+        },
+        "South Africa": {
+          "currency": "ZAR",
+          "price": "39.99"
+        },
+        "Spain": {
+          "currency": "EUR",
+          "price": "1.99"
+        },
+        "Sri Lanka": {
+          "currency": "USD",
+          "price": "1.99"
+        },
+        "St. Kitts and Nevis": {
+          "currency": "USD",
+          "price": "1.99"
+        },
+        "St. Lucia": {
+          "currency": "USD",
+          "price": "1.99"
+        },
+        "St. Vincent and the Grenadines": {
+          "currency": "USD",
+          "price": "1.99"
+        },
+        "Suriname": {
+          "currency": "USD",
+          "price": "1.99"
+        },
+        "Sweden": {
+          "currency": "SEK",
+          "price": "29.00"
+        },
+        "Switzerland": {
+          "currency": "CHF",
+          "price": "2.00"
+        },
+        "São Tomé and Príncipe": {
+          "currency": "USD",
+          "price": "1.99"
+        },
+        "Taiwan": {
+          "currency": "TWD",
+          "price": "60.00"
+        },
+        "Tajikistan": {
+          "currency": "USD",
+          "price": "1.99"
+        },
+        "Tanzania": {
+          "currency": "TZS",
+          "price": "5900.00"
+        },
+        "Thailand": {
+          "currency": "THB",
+          "price": "79.00"
+        },
+        "Tonga": {
+          "currency": "USD",
+          "price": "1.99"
+        },
+        "Trinidad and Tobago": {
+          "currency": "USD",
+          "price": "1.99"
+        },
+        "Tunisia": {
+          "currency": "USD",
+          "price": "1.99"
+        },
+        "Turkmenistan": {
+          "currency": "USD",
+          "price": "1.99"
+        },
+        "Turks and Caicos Islands": {
+          "currency": "USD",
+          "price": "1.99"
+        },
+        "Türkiye": {
+          "currency": "TRY",
+          "price": "99.99"
+        },
+        "Uganda": {
+          "currency": "USD",
+          "price": "1.99"
+        },
+        "Ukraine": {
+          "currency": "USD",
+          "price": "1.99"
+        },
+        "United Arab Emirates": {
+          "currency": "AED",
+          "price": "7.99"
+        },
+        "United Kingdom": {
+          "currency": "GBP",
+          "price": "1.99"
+        },
+        "United States": {
+          "currency": "USD",
+          "price": "1.99"
+        },
+        "Uruguay": {
+          "currency": "USD",
+          "price": "1.99"
+        },
+        "Uzbekistan": {
+          "currency": "USD",
+          "price": "1.99"
+        },
+        "Vanuatu": {
+          "currency": "USD",
+          "price": "1.99"
+        },
+        "Venezuela": {
+          "currency": "USD",
+          "price": "1.99"
+        },
+        "Vietnam": {
+          "currency": "VND",
+          "price": "59000"
+        },
+        "Yemen": {
+          "currency": "USD",
+          "price": "1.99"
+        },
+        "Zambia": {
+          "currency": "USD",
+          "price": "1.99"
+        },
+        "Zimbabwe": {
+          "currency": "USD",
+          "price": "1.99"
+        }
+      },
+      "yearly": {
+        "Afghanistan": {
+          "currency": "USD",
+          "price": "7.99"
+        },
+        "Albania": {
+          "currency": "USD",
+          "price": "9.99"
+        },
+        "Algeria": {
+          "currency": "USD",
+          "price": "7.99"
+        },
+        "Angola": {
+          "currency": "USD",
+          "price": "7.99"
+        },
+        "Anguilla": {
+          "currency": "USD",
+          "price": "7.99"
+        },
+        "Antigua and Barbuda": {
+          "currency": "USD",
+          "price": "7.99"
+        },
+        "Argentina": {
+          "currency": "USD",
+          "price": "7.99"
+        },
+        "Armenia": {
+          "currency": "USD",
+          "price": "9.99"
+        },
+        "Australia": {
+          "currency": "AUD",
+          "price": "12.99"
+        },
+        "Austria": {
+          "currency": "EUR",
+          "price": "8.99"
+        },
+        "Azerbaijan": {
+          "currency": "USD",
+          "price": "9.99"
+        },
+        "Bahamas": {
+          "currency": "USD",
+          "price": "8.99"
+        },
+        "Bahrain": {
+          "currency": "USD",
+          "price": "8.99"
+        },
+        "Barbados": {
+          "currency": "USD",
+          "price": "9.99"
+        },
+        "Belarus": {
+          "currency": "USD",
+          "price": "9.99"
+        },
+        "Belgium": {
+          "currency": "EUR",
+          "price": "8.99"
+        },
+        "Belize": {
+          "currency": "USD",
+          "price": "7.99"
+        },
+        "Benin": {
+          "currency": "USD",
+          "price": "9.99"
+        },
+        "Bermuda": {
+          "currency": "USD",
+          "price": "7.99"
+        },
+        "Bhutan": {
+          "currency": "USD",
+          "price": "7.99"
+        },
+        "Bolivia": {
+          "currency": "USD",
+          "price": "7.99"
+        },
+        "Bosnia and Herzegovina": {
+          "currency": "EUR",
+          "price": "8.99"
+        },
+        "Botswana": {
+          "currency": "USD",
+          "price": "7.99"
+        },
+        "Brazil": {
+          "currency": "BRL",
+          "price": "49.90"
+        },
+        "British Virgin Islands": {
+          "currency": "USD",
+          "price": "7.99"
+        },
+        "Brunei": {
+          "currency": "USD",
+          "price": "7.99"
+        },
+        "Bulgaria": {
+          "currency": "EUR",
+          "price": "8.99"
+        },
+        "Burkina Faso": {
+          "currency": "USD",
+          "price": "7.99"
+        },
+        "Cambodia": {
+          "currency": "USD",
+          "price": "8.99"
+        },
+        "Cameroon": {
+          "currency": "USD",
+          "price": "9.99"
+        },
+        "Canada": {
+          "currency": "CAD",
+          "price": "9.99"
+        },
+        "Cape Verde": {
+          "currency": "USD",
+          "price": "7.99"
+        },
+        "Cayman Islands": {
+          "currency": "USD",
+          "price": "7.99"
+        },
+        "Chad": {
+          "currency": "USD",
+          "price": "7.99"
+        },
+        "Chile": {
+          "currency": "CLP",
+          "price": "9990"
+        },
+        "China mainland": {
+          "currency": "CNY",
+          "price": "58.00"
+        },
+        "Colombia": {
+          "currency": "COP",
+          "price": "39900.00"
+        },
+        "Congo, Democratic Republic of the": {
+          "currency": "USD",
+          "price": "7.99"
+        },
+        "Congo, Republic of the": {
+          "currency": "USD",
+          "price": "9.99"
+        },
+        "Costa Rica": {
+          "currency": "USD",
+          "price": "7.99"
+        },
+        "Croatia": {
+          "currency": "EUR",
+          "price": "8.99"
+        },
+        "Cyprus": {
+          "currency": "EUR",
+          "price": "8.99"
+        },
+        "Czech Republic": {
+          "currency": "CZK",
+          "price": "199.00"
+        },
+        "Côte d’Ivoire": {
+          "currency": "USD",
+          "price": "9.99"
+        },
+        "Denmark": {
+          "currency": "DKK",
+          "price": "69.00"
+        },
+        "Dominica": {
+          "currency": "USD",
+          "price": "7.99"
+        },
+        "Dominican Republic": {
+          "currency": "USD",
+          "price": "7.99"
+        },
+        "Ecuador": {
+          "currency": "USD",
+          "price": "7.99"
+        },
+        "Egypt": {
+          "currency": "EGP",
+          "price": "399.99"
+        },
+        "El Salvador": {
+          "currency": "USD",
+          "price": "7.99"
+        },
+        "Estonia": {
+          "currency": "EUR",
+          "price": "8.99"
+        },
+        "Eswatini": {
+          "currency": "USD",
+          "price": "7.99"
+        },
+        "Fiji": {
+          "currency": "USD",
+          "price": "7.99"
+        },
+        "Finland": {
+          "currency": "EUR",
+          "price": "8.99"
+        },
+        "France": {
+          "currency": "EUR",
+          "price": "8.99"
+        },
+        "Gabon": {
+          "currency": "USD",
+          "price": "7.99"
+        },
+        "Gambia": {
+          "currency": "USD",
+          "price": "7.99"
+        },
+        "Georgia": {
+          "currency": "USD",
+          "price": "9.99"
+        },
+        "Germany": {
+          "currency": "EUR",
+          "price": "8.99"
+        },
+        "Ghana": {
+          "currency": "USD",
+          "price": "9.99"
+        },
+        "Greece": {
+          "currency": "EUR",
+          "price": "8.99"
+        },
+        "Grenada": {
+          "currency": "USD",
+          "price": "7.99"
+        },
+        "Guatemala": {
+          "currency": "USD",
+          "price": "7.99"
+        },
+        "Guinea-Bissau": {
+          "currency": "USD",
+          "price": "7.99"
+        },
+        "Guyana": {
+          "currency": "USD",
+          "price": "7.99"
+        },
+        "Honduras": {
+          "currency": "USD",
+          "price": "7.99"
+        },
+        "Hong Kong": {
+          "currency": "HKD",
+          "price": "58.00"
+        },
+        "Hungary": {
+          "currency": "HUF",
+          "price": "3490.00"
+        },
+        "Iceland": {
+          "currency": "USD",
+          "price": "9.99"
+        },
+        "India": {
+          "currency": "INR",
+          "price": "799"
+        },
+        "Indonesia": {
+          "currency": "IDR",
+          "price": "149000"
+        },
+        "Iraq": {
+          "currency": "USD",
+          "price": "7.99"
+        },
+        "Ireland": {
+          "currency": "EUR",
+          "price": "8.99"
+        },
+        "Israel": {
+          "currency": "ILS",
+          "price": "24.90"
+        },
+        "Italy": {
+          "currency": "EUR",
+          "price": "8.99"
+        },
+        "Jamaica": {
+          "currency": "USD",
+          "price": "7.99"
+        },
+        "Japan": {
+          "currency": "JPY",
+          "price": "1300"
+        },
+        "Jordan": {
+          "currency": "USD",
+          "price": "7.99"
+        },
+        "Kazakhstan": {
+          "currency": "KZT",
+          "price": "4990.00"
+        },
+        "Kenya": {
+          "currency": "USD",
+          "price": "9.99"
+        },
+        "Korea, Republic of": {
+          "currency": "KRW",
+          "price": "12000"
+        },
+        "Kosovo": {
+          "currency": "EUR",
+          "price": "8.99"
+        },
+        "Kuwait": {
+          "currency": "USD",
+          "price": "7.99"
+        },
+        "Kyrgyzstan": {
+          "currency": "USD",
+          "price": "8.99"
+        },
+        "Laos": {
+          "currency": "USD",
+          "price": "8.99"
+        },
+        "Latvia": {
+          "currency": "EUR",
+          "price": "8.99"
+        },
+        "Lebanon": {
+          "currency": "USD",
+          "price": "7.99"
+        },
+        "Liberia": {
+          "currency": "USD",
+          "price": "7.99"
+        },
+        "Libya": {
+          "currency": "USD",
+          "price": "7.99"
+        },
+        "Lithuania": {
+          "currency": "EUR",
+          "price": "8.99"
+        },
+        "Luxembourg": {
+          "currency": "EUR",
+          "price": "8.99"
+        },
+        "Macau": {
+          "currency": "USD",
+          "price": "7.99"
+        },
+        "Madagascar": {
+          "currency": "USD",
+          "price": "7.99"
+        },
+        "Malawi": {
+          "currency": "USD",
+          "price": "7.99"
+        },
+        "Malaysia": {
+          "currency": "MYR",
+          "price": "39.90"
+        },
+        "Maldives": {
+          "currency": "USD",
+          "price": "7.99"
+        },
+        "Mali": {
+          "currency": "USD",
+          "price": "7.99"
+        },
+        "Malta": {
+          "currency": "EUR",
+          "price": "8.99"
+        },
+        "Mauritania": {
+          "currency": "USD",
+          "price": "7.99"
+        },
+        "Mauritius": {
+          "currency": "USD",
+          "price": "9.99"
+        },
+        "Mexico": {
+          "currency": "MXN",
+          "price": "179.00"
+        },
+        "Micronesia": {
+          "currency": "USD",
+          "price": "7.99"
+        },
+        "Moldova": {
+          "currency": "USD",
+          "price": "9.99"
+        },
+        "Mongolia": {
+          "currency": "USD",
+          "price": "7.99"
+        },
+        "Montenegro": {
+          "currency": "EUR",
+          "price": "6.99"
+        },
+        "Montserrat": {
+          "currency": "USD",
+          "price": "7.99"
+        },
+        "Morocco": {
+          "currency": "USD",
+          "price": "9.99"
+        },
+        "Mozambique": {
+          "currency": "USD",
+          "price": "7.99"
+        },
+        "Myanmar": {
+          "currency": "USD",
+          "price": "7.99"
+        },
+        "Namibia": {
+          "currency": "USD",
+          "price": "7.99"
+        },
+        "Nauru": {
+          "currency": "USD",
+          "price": "7.99"
+        },
+        "Nepal": {
+          "currency": "USD",
+          "price": "9.99"
+        },
+        "Netherlands": {
+          "currency": "EUR",
+          "price": "8.99"
+        },
+        "New Zealand": {
+          "currency": "NZD",
+          "price": "14.99"
+        },
+        "Nicaragua": {
+          "currency": "USD",
+          "price": "7.99"
+        },
+        "Niger": {
+          "currency": "USD",
+          "price": "7.99"
+        },
+        "Nigeria": {
+          "currency": "NGN",
+          "price": "12900.00"
+        },
+        "North Macedonia": {
+          "currency": "USD",
+          "price": "7.99"
+        },
+        "Norway": {
+          "currency": "NOK",
+          "price": "99.00"
+        },
+        "Oman": {
+          "currency": "USD",
+          "price": "7.99"
+        },
+        "Pakistan": {
+          "currency": "PKR",
+          "price": "2200.00"
+        },
+        "Palau": {
+          "currency": "USD",
+          "price": "7.99"
+        },
+        "Panama": {
+          "currency": "USD",
+          "price": "7.99"
+        },
+        "Papua New Guinea": {
+          "currency": "USD",
+          "price": "7.99"
+        },
+        "Paraguay": {
+          "currency": "USD",
+          "price": "7.99"
+        },
+        "Peru": {
+          "currency": "PEN",
+          "price": "34.90"
+        },
+        "Philippines": {
+          "currency": "PHP",
+          "price": "499.00"
+        },
+        "Poland": {
+          "currency": "PLN",
+          "price": "39.99"
+        },
+        "Portugal": {
+          "currency": "EUR",
+          "price": "8.99"
+        },
+        "Qatar": {
+          "currency": "QAR",
+          "price": "29.99"
+        },
+        "Romania": {
+          "currency": "RON",
+          "price": "39.99"
+        },
+        "Russia": {
+          "currency": "RUB",
+          "price": "699.00"
+        },
+        "Rwanda": {
+          "currency": "USD",
+          "price": "7.99"
+        },
+        "Saudi Arabia": {
+          "currency": "SAR",
           "price": "34.99"
+        },
+        "Senegal": {
+          "currency": "USD",
+          "price": "9.99"
+        },
+        "Serbia": {
+          "currency": "EUR",
+          "price": "8.99"
+        },
+        "Seychelles": {
+          "currency": "USD",
+          "price": "7.99"
+        },
+        "Sierra Leone": {
+          "currency": "USD",
+          "price": "7.99"
+        },
+        "Singapore": {
+          "currency": "SGD",
+          "price": "9.98"
+        },
+        "Slovakia": {
+          "currency": "EUR",
+          "price": "8.99"
+        },
+        "Slovenia": {
+          "currency": "EUR",
+          "price": "8.99"
+        },
+        "Solomon Islands": {
+          "currency": "USD",
+          "price": "7.99"
+        },
+        "South Africa": {
+          "currency": "ZAR",
+          "price": "149.99"
+        },
+        "Spain": {
+          "currency": "EUR",
+          "price": "8.99"
+        },
+        "Sri Lanka": {
+          "currency": "USD",
+          "price": "7.99"
+        },
+        "St. Kitts and Nevis": {
+          "currency": "USD",
+          "price": "7.99"
+        },
+        "St. Lucia": {
+          "currency": "USD",
+          "price": "7.99"
+        },
+        "St. Vincent and the Grenadines": {
+          "currency": "USD",
+          "price": "7.99"
+        },
+        "Suriname": {
+          "currency": "USD",
+          "price": "8.99"
+        },
+        "Sweden": {
+          "currency": "SEK",
+          "price": "99.00"
+        },
+        "Switzerland": {
+          "currency": "CHF",
+          "price": "7.00"
+        },
+        "São Tomé and Príncipe": {
+          "currency": "USD",
+          "price": "7.99"
+        },
+        "Taiwan": {
+          "currency": "TWD",
+          "price": "290.00"
+        },
+        "Tajikistan": {
+          "currency": "USD",
+          "price": "8.99"
+        },
+        "Tanzania": {
+          "currency": "TZS",
+          "price": "22900.00"
+        },
+        "Thailand": {
+          "currency": "THB",
+          "price": "299.00"
+        },
+        "Tonga": {
+          "currency": "USD",
+          "price": "7.99"
+        },
+        "Trinidad and Tobago": {
+          "currency": "USD",
+          "price": "7.99"
+        },
+        "Tunisia": {
+          "currency": "USD",
+          "price": "7.99"
+        },
+        "Turkmenistan": {
+          "currency": "USD",
+          "price": "7.99"
+        },
+        "Turks and Caicos Islands": {
+          "currency": "USD",
+          "price": "7.99"
+        },
+        "Türkiye": {
+          "currency": "TRY",
+          "price": "399.99"
+        },
+        "Uganda": {
+          "currency": "USD",
+          "price": "9.99"
+        },
+        "Ukraine": {
+          "currency": "USD",
+          "price": "9.99"
+        },
+        "United Arab Emirates": {
+          "currency": "AED",
+          "price": "29.99"
+        },
+        "United Kingdom": {
+          "currency": "GBP",
+          "price": "7.99"
+        },
+        "United States": {
+          "currency": "USD",
+          "price": "7.99"
+        },
+        "Uruguay": {
+          "currency": "USD",
+          "price": "7.99"
+        },
+        "Uzbekistan": {
+          "currency": "USD",
+          "price": "8.99"
+        },
+        "Vanuatu": {
+          "currency": "USD",
+          "price": "7.99"
+        },
+        "Venezuela": {
+          "currency": "USD",
+          "price": "7.99"
+        },
+        "Vietnam": {
+          "currency": "VND",
+          "price": "249000"
+        },
+        "Yemen": {
+          "currency": "USD",
+          "price": "7.99"
+        },
+        "Zambia": {
+          "currency": "USD",
+          "price": "9.99"
+        },
+        "Zimbabwe": {
+          "currency": "USD",
+          "price": "9.99"
         }
       }
     },
@@ -3696,1405 +3696,1405 @@
       "monthly": {
         "Afghanistan": {
           "currency": "USD",
-          "price": "7.99"
+          "price": "5.99"
         },
         "Albania": {
           "currency": "USD",
-          "price": "9.99"
+          "price": "6.99"
         },
         "Algeria": {
           "currency": "USD",
-          "price": "7.99"
+          "price": "5.99"
         },
         "Angola": {
           "currency": "USD",
-          "price": "7.99"
+          "price": "5.99"
         },
         "Anguilla": {
           "currency": "USD",
-          "price": "7.99"
+          "price": "5.99"
         },
         "Antigua and Barbuda": {
           "currency": "USD",
-          "price": "7.99"
+          "price": "5.99"
         },
         "Argentina": {
           "currency": "USD",
-          "price": "7.99"
+          "price": "5.99"
         },
         "Armenia": {
           "currency": "USD",
-          "price": "9.99"
+          "price": "6.99"
         },
         "Australia": {
           "currency": "AUD",
-          "price": "12.99"
+          "price": "9.99"
         },
         "Austria": {
           "currency": "EUR",
-          "price": "8.99"
+          "price": "6.99"
         },
         "Azerbaijan": {
           "currency": "USD",
-          "price": "9.99"
+          "price": "6.99"
         },
         "Bahamas": {
           "currency": "USD",
-          "price": "8.99"
+          "price": "6.99"
         },
         "Bahrain": {
           "currency": "USD",
-          "price": "8.99"
+          "price": "6.99"
         },
         "Barbados": {
           "currency": "USD",
-          "price": "9.99"
+          "price": "6.99"
         },
         "Belarus": {
           "currency": "USD",
-          "price": "9.99"
+          "price": "6.99"
         },
         "Belgium": {
           "currency": "EUR",
-          "price": "8.99"
+          "price": "6.99"
         },
         "Belize": {
           "currency": "USD",
-          "price": "7.99"
+          "price": "5.99"
         },
         "Benin": {
           "currency": "USD",
-          "price": "9.99"
+          "price": "6.99"
         },
         "Bermuda": {
           "currency": "USD",
-          "price": "7.99"
+          "price": "5.99"
         },
         "Bhutan": {
           "currency": "USD",
-          "price": "7.99"
+          "price": "5.99"
         },
         "Bolivia": {
           "currency": "USD",
-          "price": "7.99"
+          "price": "5.99"
         },
         "Bosnia and Herzegovina": {
           "currency": "EUR",
-          "price": "8.99"
+          "price": "6.99"
         },
         "Botswana": {
           "currency": "USD",
-          "price": "7.99"
+          "price": "5.99"
         },
         "Brazil": {
           "currency": "BRL",
-          "price": "49.9"
+          "price": "39.90"
         },
         "British Virgin Islands": {
           "currency": "USD",
-          "price": "7.99"
+          "price": "5.99"
         },
         "Brunei": {
           "currency": "USD",
-          "price": "7.99"
+          "price": "5.99"
         },
         "Bulgaria": {
           "currency": "EUR",
-          "price": "8.99"
+          "price": "6.99"
         },
         "Burkina Faso": {
           "currency": "USD",
-          "price": "7.99"
+          "price": "5.99"
         },
         "Cambodia": {
           "currency": "USD",
-          "price": "8.99"
+          "price": "6.99"
         },
         "Cameroon": {
           "currency": "USD",
-          "price": "9.99"
+          "price": "6.99"
         },
         "Canada": {
           "currency": "CAD",
-          "price": "9.99"
+          "price": "7.99"
         },
         "Cape Verde": {
           "currency": "USD",
-          "price": "7.99"
+          "price": "5.99"
         },
         "Cayman Islands": {
           "currency": "USD",
-          "price": "7.99"
+          "price": "5.99"
         },
         "Chad": {
           "currency": "USD",
-          "price": "7.99"
+          "price": "5.99"
         },
         "Chile": {
           "currency": "CLP",
-          "price": "9990"
+          "price": "6990.00"
         },
         "China mainland": {
           "currency": "CNY",
-          "price": "58.0"
+          "price": "38.00"
         },
         "Colombia": {
           "currency": "COP",
-          "price": "39900.0"
+          "price": "29900.00"
         },
         "Congo, Democratic Republic of the": {
           "currency": "USD",
-          "price": "7.99"
+          "price": "5.99"
         },
         "Congo, Republic of the": {
           "currency": "USD",
-          "price": "7.99"
+          "price": "6.99"
         },
         "Costa Rica": {
           "currency": "USD",
-          "price": "7.99"
+          "price": "5.99"
         },
         "Croatia": {
           "currency": "EUR",
-          "price": "8.99"
+          "price": "6.99"
         },
         "Cyprus": {
           "currency": "EUR",
-          "price": "8.99"
+          "price": "6.99"
         },
         "Czech Republic": {
           "currency": "CZK",
-          "price": "199.0"
+          "price": "149.00"
         },
         "Côte d’Ivoire": {
           "currency": "USD",
-          "price": "9.99"
+          "price": "6.99"
         },
         "Denmark": {
           "currency": "DKK",
-          "price": "69.0"
+          "price": "49.00"
         },
         "Dominica": {
           "currency": "USD",
-          "price": "7.99"
+          "price": "5.99"
         },
         "Dominican Republic": {
           "currency": "USD",
-          "price": "7.99"
+          "price": "5.99"
         },
         "Ecuador": {
           "currency": "USD",
-          "price": "7.99"
+          "price": "5.99"
         },
         "Egypt": {
           "currency": "EGP",
-          "price": "399.99"
+          "price": "299.99"
         },
         "El Salvador": {
           "currency": "USD",
-          "price": "7.99"
+          "price": "5.99"
         },
         "Estonia": {
           "currency": "EUR",
-          "price": "8.99"
+          "price": "6.99"
         },
         "Eswatini": {
           "currency": "USD",
-          "price": "7.99"
+          "price": "5.99"
         },
         "Fiji": {
           "currency": "USD",
-          "price": "7.99"
+          "price": "5.99"
         },
         "Finland": {
           "currency": "EUR",
-          "price": "8.99"
+          "price": "6.99"
         },
         "France": {
           "currency": "EUR",
-          "price": "8.99"
+          "price": "6.99"
         },
         "Gabon": {
           "currency": "USD",
-          "price": "7.99"
+          "price": "5.99"
         },
         "Gambia": {
           "currency": "USD",
-          "price": "7.99"
+          "price": "5.99"
         },
         "Georgia": {
           "currency": "USD",
-          "price": "9.99"
+          "price": "6.99"
         },
         "Germany": {
           "currency": "EUR",
-          "price": "8.99"
+          "price": "6.99"
         },
         "Ghana": {
           "currency": "USD",
-          "price": "9.99"
+          "price": "6.99"
         },
         "Greece": {
           "currency": "EUR",
-          "price": "8.99"
+          "price": "6.99"
         },
         "Grenada": {
           "currency": "USD",
-          "price": "7.99"
+          "price": "5.99"
         },
         "Guatemala": {
           "currency": "USD",
-          "price": "7.99"
+          "price": "5.99"
         },
         "Guinea-Bissau": {
           "currency": "USD",
-          "price": "7.99"
+          "price": "5.99"
         },
         "Guyana": {
           "currency": "USD",
-          "price": "7.99"
+          "price": "5.99"
         },
         "Honduras": {
           "currency": "USD",
-          "price": "7.99"
+          "price": "5.99"
         },
         "Hong Kong": {
           "currency": "HKD",
-          "price": "58.0"
+          "price": "48.00"
         },
         "Hungary": {
           "currency": "HUF",
-          "price": "3490"
+          "price": "2490.00"
         },
         "Iceland": {
           "currency": "USD",
-          "price": "9.99"
+          "price": "6.99"
         },
         "India": {
           "currency": "INR",
-          "price": "799.0"
+          "price": "599.00"
         },
         "Indonesia": {
           "currency": "IDR",
-          "price": "129000"
+          "price": "119000.00"
         },
         "Iraq": {
           "currency": "USD",
-          "price": "7.99"
+          "price": "5.99"
         },
         "Ireland": {
           "currency": "EUR",
-          "price": "8.99"
+          "price": "6.99"
         },
         "Israel": {
           "currency": "ILS",
-          "price": "29.9"
+          "price": "19.90"
         },
         "Italy": {
           "currency": "EUR",
-          "price": "8.99"
+          "price": "6.99"
         },
         "Jamaica": {
           "currency": "USD",
-          "price": "7.99"
+          "price": "5.99"
         },
         "Japan": {
           "currency": "JPY",
-          "price": "1300"
+          "price": "1000.00"
         },
         "Jordan": {
           "currency": "USD",
-          "price": "7.99"
+          "price": "5.99"
         },
         "Kazakhstan": {
           "currency": "KZT",
-          "price": "4990.0"
+          "price": "3490.00"
         },
         "Kenya": {
           "currency": "USD",
-          "price": "9.99"
+          "price": "6.99"
         },
         "Korea, Republic of": {
           "currency": "KRW",
-          "price": "11000"
+          "price": "9900.00"
         },
         "Kosovo": {
           "currency": "EUR",
-          "price": "8.99"
+          "price": "6.99"
         },
         "Kuwait": {
           "currency": "USD",
-          "price": "7.99"
+          "price": "5.99"
         },
         "Kyrgyzstan": {
           "currency": "USD",
-          "price": "8.99"
+          "price": "6.99"
         },
         "Laos": {
           "currency": "USD",
-          "price": "8.99"
+          "price": "6.99"
         },
         "Latvia": {
           "currency": "EUR",
-          "price": "8.99"
+          "price": "6.99"
         },
         "Lebanon": {
           "currency": "USD",
-          "price": "7.99"
+          "price": "5.99"
         },
         "Liberia": {
           "currency": "USD",
-          "price": "7.99"
+          "price": "5.99"
         },
         "Libya": {
           "currency": "USD",
-          "price": "7.99"
+          "price": "5.99"
         },
         "Lithuania": {
           "currency": "EUR",
-          "price": "8.99"
+          "price": "6.99"
         },
         "Luxembourg": {
           "currency": "EUR",
-          "price": "8.99"
+          "price": "6.99"
         },
         "Macau": {
           "currency": "USD",
-          "price": "7.99"
+          "price": "5.99"
         },
         "Madagascar": {
           "currency": "USD",
-          "price": "7.99"
+          "price": "5.99"
         },
         "Malawi": {
           "currency": "USD",
-          "price": "7.99"
+          "price": "5.99"
         },
         "Malaysia": {
           "currency": "MYR",
-          "price": "39.9"
+          "price": "29.90"
         },
         "Maldives": {
           "currency": "USD",
-          "price": "7.99"
+          "price": "5.99"
         },
         "Mali": {
           "currency": "USD",
-          "price": "7.99"
+          "price": "5.99"
         },
         "Malta": {
           "currency": "EUR",
-          "price": "8.99"
+          "price": "6.99"
         },
         "Mauritania": {
           "currency": "USD",
-          "price": "7.99"
+          "price": "5.99"
         },
         "Mauritius": {
           "currency": "USD",
-          "price": "9.99"
+          "price": "6.99"
         },
         "Mexico": {
           "currency": "MXN",
-          "price": "179.0"
+          "price": "129.00"
         },
         "Micronesia": {
           "currency": "USD",
-          "price": "7.99"
+          "price": "5.99"
         },
         "Moldova": {
           "currency": "USD",
-          "price": "9.99"
+          "price": "6.99"
         },
         "Mongolia": {
           "currency": "USD",
-          "price": "7.99"
+          "price": "5.99"
         },
         "Montenegro": {
           "currency": "EUR",
-          "price": "6.99"
+          "price": "5.99"
         },
         "Montserrat": {
           "currency": "USD",
-          "price": "7.99"
+          "price": "5.99"
         },
         "Morocco": {
           "currency": "USD",
-          "price": "7.99"
+          "price": "6.99"
         },
         "Mozambique": {
           "currency": "USD",
-          "price": "7.99"
+          "price": "5.99"
         },
         "Myanmar": {
           "currency": "USD",
-          "price": "7.99"
+          "price": "5.99"
         },
         "Namibia": {
           "currency": "USD",
-          "price": "7.99"
+          "price": "5.99"
         },
         "Nauru": {
           "currency": "USD",
-          "price": "7.99"
+          "price": "5.99"
         },
         "Nepal": {
           "currency": "USD",
-          "price": "9.99"
+          "price": "6.99"
         },
         "Netherlands": {
           "currency": "EUR",
-          "price": "8.99"
+          "price": "6.99"
         },
         "New Zealand": {
           "currency": "NZD",
-          "price": "14.99"
+          "price": "9.99"
         },
         "Nicaragua": {
           "currency": "USD",
-          "price": "7.99"
+          "price": "5.99"
         },
         "Niger": {
           "currency": "USD",
-          "price": "7.99"
+          "price": "5.99"
         },
         "Nigeria": {
           "currency": "NGN",
-          "price": "12900.0"
+          "price": "9900.00"
         },
         "North Macedonia": {
           "currency": "USD",
-          "price": "7.99"
+          "price": "5.99"
         },
         "Norway": {
           "currency": "NOK",
-          "price": "99.0"
+          "price": "79.00"
         },
         "Oman": {
           "currency": "USD",
-          "price": "7.99"
+          "price": "5.99"
         },
         "Pakistan": {
           "currency": "PKR",
-          "price": "2200.0"
+          "price": "1700.00"
         },
         "Palau": {
           "currency": "USD",
-          "price": "7.99"
+          "price": "5.99"
         },
         "Panama": {
           "currency": "USD",
-          "price": "7.99"
+          "price": "5.99"
         },
         "Papua New Guinea": {
           "currency": "USD",
-          "price": "7.99"
+          "price": "5.99"
         },
         "Paraguay": {
           "currency": "USD",
-          "price": "7.99"
+          "price": "5.99"
         },
         "Peru": {
           "currency": "PEN",
-          "price": "34.9"
+          "price": "24.90"
         },
         "Philippines": {
           "currency": "PHP",
-          "price": "499.0"
+          "price": "399.00"
         },
         "Poland": {
           "currency": "PLN",
-          "price": "39.99"
+          "price": "29.99"
         },
         "Portugal": {
           "currency": "EUR",
-          "price": "8.99"
+          "price": "6.99"
         },
         "Qatar": {
           "currency": "QAR",
-          "price": "29.99"
+          "price": "19.99"
         },
         "Romania": {
           "currency": "RON",
-          "price": "39.99"
+          "price": "29.99"
         },
         "Russia": {
           "currency": "RUB",
-          "price": "699.0"
+          "price": "499.00"
         },
         "Rwanda": {
           "currency": "USD",
-          "price": "7.99"
+          "price": "5.99"
         },
         "Saudi Arabia": {
           "currency": "SAR",
-          "price": "34.99"
+          "price": "24.99"
         },
         "Senegal": {
           "currency": "USD",
-          "price": "9.99"
+          "price": "6.99"
         },
         "Serbia": {
           "currency": "EUR",
-          "price": "8.99"
+          "price": "6.99"
         },
         "Seychelles": {
           "currency": "USD",
-          "price": "7.99"
+          "price": "5.99"
         },
         "Sierra Leone": {
           "currency": "USD",
-          "price": "7.99"
+          "price": "5.99"
         },
         "Singapore": {
           "currency": "SGD",
-          "price": "9.98"
+          "price": "8.98"
         },
         "Slovakia": {
           "currency": "EUR",
-          "price": "8.99"
+          "price": "6.99"
         },
         "Slovenia": {
           "currency": "EUR",
-          "price": "8.99"
+          "price": "6.99"
         },
         "Solomon Islands": {
           "currency": "USD",
-          "price": "7.99"
+          "price": "5.99"
         },
         "South Africa": {
           "currency": "ZAR",
-          "price": "149.99"
+          "price": "119.99"
         },
         "Spain": {
           "currency": "EUR",
-          "price": "8.99"
+          "price": "6.99"
         },
         "Sri Lanka": {
           "currency": "USD",
-          "price": "7.99"
+          "price": "5.99"
         },
         "St. Kitts and Nevis": {
           "currency": "USD",
-          "price": "7.99"
+          "price": "5.99"
         },
         "St. Lucia": {
           "currency": "USD",
-          "price": "7.99"
+          "price": "5.99"
         },
         "St. Vincent and the Grenadines": {
           "currency": "USD",
-          "price": "7.99"
+          "price": "5.99"
         },
         "Suriname": {
           "currency": "USD",
-          "price": "8.99"
+          "price": "6.99"
         },
         "Sweden": {
           "currency": "SEK",
-          "price": "99.0"
+          "price": "79.00"
         },
         "Switzerland": {
           "currency": "CHF",
-          "price": "7.0"
+          "price": "5.00"
         },
         "São Tomé and Príncipe": {
           "currency": "USD",
-          "price": "7.99"
+          "price": "5.99"
         },
         "Taiwan": {
           "currency": "TWD",
-          "price": "290"
+          "price": "190.00"
         },
         "Tajikistan": {
           "currency": "USD",
-          "price": "8.99"
+          "price": "6.99"
         },
         "Tanzania": {
           "currency": "TZS",
-          "price": "22900.0"
+          "price": "17900.00"
         },
         "Thailand": {
           "currency": "THB",
-          "price": "299.0"
+          "price": "199.00"
         },
         "Tonga": {
           "currency": "USD",
-          "price": "7.99"
+          "price": "5.99"
         },
         "Trinidad and Tobago": {
           "currency": "USD",
-          "price": "7.99"
+          "price": "5.99"
         },
         "Tunisia": {
           "currency": "USD",
-          "price": "7.99"
+          "price": "5.99"
         },
         "Turkmenistan": {
           "currency": "USD",
-          "price": "7.99"
+          "price": "5.99"
         },
         "Turks and Caicos Islands": {
           "currency": "USD",
-          "price": "7.99"
+          "price": "5.99"
         },
         "Türkiye": {
           "currency": "TRY",
-          "price": "399.99"
+          "price": "299.99"
         },
         "Uganda": {
           "currency": "USD",
-          "price": "9.99"
+          "price": "6.99"
         },
         "Ukraine": {
           "currency": "USD",
-          "price": "9.99"
+          "price": "6.99"
         },
         "United Arab Emirates": {
           "currency": "AED",
-          "price": "29.99"
+          "price": "22.99"
         },
         "United Kingdom": {
           "currency": "GBP",
-          "price": "7.99"
+          "price": "5.99"
         },
         "United States": {
           "currency": "USD",
-          "price": "7.99"
+          "price": "5.99"
         },
         "Uruguay": {
           "currency": "USD",
-          "price": "7.99"
+          "price": "5.99"
         },
         "Uzbekistan": {
           "currency": "USD",
-          "price": "8.99"
+          "price": "6.99"
         },
         "Vanuatu": {
           "currency": "USD",
-          "price": "7.99"
+          "price": "5.99"
         },
         "Venezuela": {
           "currency": "USD",
-          "price": "7.99"
+          "price": "5.99"
         },
         "Vietnam": {
           "currency": "VND",
-          "price": "249000"
+          "price": "199000.00"
         },
         "Yemen": {
           "currency": "USD",
-          "price": "7.99"
+          "price": "5.99"
         },
         "Zambia": {
           "currency": "USD",
-          "price": "9.99"
+          "price": "6.99"
         },
         "Zimbabwe": {
           "currency": "USD",
-          "price": "9.99"
+          "price": "6.99"
         }
       },
       "yearly": {
         "Afghanistan": {
           "currency": "USD",
-          "price": "59.99"
+          "price": "44.99"
         },
         "Albania": {
           "currency": "USD",
-          "price": "69.99"
+          "price": "49.99"
         },
         "Algeria": {
           "currency": "USD",
-          "price": "59.99"
+          "price": "44.99"
         },
         "Angola": {
           "currency": "USD",
-          "price": "59.99"
+          "price": "44.99"
         },
         "Anguilla": {
           "currency": "USD",
-          "price": "59.99"
+          "price": "44.99"
         },
         "Antigua and Barbuda": {
           "currency": "USD",
-          "price": "59.99"
+          "price": "44.99"
         },
         "Argentina": {
           "currency": "USD",
-          "price": "59.99"
+          "price": "44.99"
         },
         "Armenia": {
           "currency": "USD",
-          "price": "69.99"
+          "price": "49.99"
         },
         "Australia": {
           "currency": "AUD",
-          "price": "99.99"
+          "price": "69.99"
         },
         "Austria": {
           "currency": "EUR",
-          "price": "69.99"
+          "price": "49.99"
         },
         "Azerbaijan": {
           "currency": "USD",
-          "price": "69.99"
+          "price": "49.99"
         },
         "Bahamas": {
           "currency": "USD",
-          "price": "69.99"
+          "price": "49.99"
         },
         "Bahrain": {
           "currency": "USD",
-          "price": "69.99"
+          "price": "49.99"
         },
         "Barbados": {
           "currency": "USD",
-          "price": "69.99"
+          "price": "49.99"
         },
         "Belarus": {
           "currency": "USD",
-          "price": "69.99"
+          "price": "49.99"
         },
         "Belgium": {
           "currency": "EUR",
-          "price": "69.99"
+          "price": "49.99"
         },
         "Belize": {
           "currency": "USD",
-          "price": "59.99"
+          "price": "44.99"
         },
         "Benin": {
           "currency": "USD",
-          "price": "69.99"
+          "price": "49.99"
         },
         "Bermuda": {
           "currency": "USD",
-          "price": "59.99"
+          "price": "44.99"
         },
         "Bhutan": {
           "currency": "USD",
-          "price": "59.99"
+          "price": "44.99"
         },
         "Bolivia": {
           "currency": "USD",
-          "price": "59.99"
+          "price": "44.99"
         },
         "Bosnia and Herzegovina": {
           "currency": "EUR",
-          "price": "69.99"
+          "price": "49.99"
         },
         "Botswana": {
           "currency": "USD",
-          "price": "59.99"
+          "price": "44.99"
         },
         "Brazil": {
           "currency": "BRL",
-          "price": "399.9"
+          "price": "299.90"
         },
         "British Virgin Islands": {
           "currency": "USD",
-          "price": "59.99"
+          "price": "44.99"
         },
         "Brunei": {
           "currency": "USD",
-          "price": "59.99"
+          "price": "44.99"
         },
         "Bulgaria": {
           "currency": "EUR",
-          "price": "69.99"
+          "price": "49.99"
         },
         "Burkina Faso": {
           "currency": "USD",
-          "price": "59.99"
+          "price": "44.99"
         },
         "Cambodia": {
           "currency": "USD",
-          "price": "69.99"
+          "price": "49.99"
         },
         "Cameroon": {
           "currency": "USD",
-          "price": "69.99"
+          "price": "49.99"
         },
         "Canada": {
           "currency": "CAD",
-          "price": "79.99"
+          "price": "59.99"
         },
         "Cape Verde": {
           "currency": "USD",
-          "price": "59.99"
+          "price": "44.99"
         },
         "Cayman Islands": {
           "currency": "USD",
-          "price": "59.99"
+          "price": "44.99"
         },
         "Chad": {
           "currency": "USD",
-          "price": "59.99"
+          "price": "44.99"
         },
         "Chile": {
           "currency": "CLP",
-          "price": "69990"
+          "price": "49990.00"
         },
         "China mainland": {
           "currency": "CNY",
-          "price": "398.0"
+          "price": "298.00"
         },
         "Colombia": {
           "currency": "COP",
-          "price": "299900.0"
+          "price": "199900.00"
         },
         "Congo, Democratic Republic of the": {
           "currency": "USD",
-          "price": "59.99"
+          "price": "44.99"
         },
         "Congo, Republic of the": {
           "currency": "USD",
-          "price": "59.99"
+          "price": "49.99"
         },
         "Costa Rica": {
           "currency": "USD",
-          "price": "59.99"
+          "price": "44.99"
         },
         "Croatia": {
           "currency": "EUR",
-          "price": "69.99"
+          "price": "49.99"
         },
         "Cyprus": {
           "currency": "EUR",
-          "price": "69.99"
+          "price": "49.99"
         },
         "Czech Republic": {
           "currency": "CZK",
-          "price": "1490.0"
+          "price": "1190.00"
         },
         "Côte d’Ivoire": {
           "currency": "USD",
-          "price": "69.99"
+          "price": "49.99"
         },
         "Denmark": {
           "currency": "DKK",
-          "price": "499.0"
+          "price": "399.00"
         },
         "Dominica": {
           "currency": "USD",
-          "price": "59.99"
+          "price": "44.99"
         },
         "Dominican Republic": {
           "currency": "USD",
-          "price": "59.99"
+          "price": "44.99"
         },
         "Ecuador": {
           "currency": "USD",
-          "price": "59.99"
+          "price": "44.99"
         },
         "Egypt": {
           "currency": "EGP",
-          "price": "2999.99"
+          "price": "2499.99"
         },
         "El Salvador": {
           "currency": "USD",
-          "price": "59.99"
+          "price": "44.99"
         },
         "Estonia": {
           "currency": "EUR",
-          "price": "69.99"
+          "price": "49.99"
         },
         "Eswatini": {
           "currency": "USD",
-          "price": "59.99"
+          "price": "44.99"
         },
         "Fiji": {
           "currency": "USD",
-          "price": "59.99"
+          "price": "44.99"
         },
         "Finland": {
           "currency": "EUR",
-          "price": "69.99"
+          "price": "49.99"
         },
         "France": {
           "currency": "EUR",
-          "price": "69.99"
+          "price": "49.99"
         },
         "Gabon": {
           "currency": "USD",
-          "price": "59.99"
+          "price": "44.99"
         },
         "Gambia": {
           "currency": "USD",
-          "price": "59.99"
+          "price": "44.99"
         },
         "Georgia": {
           "currency": "USD",
-          "price": "69.99"
+          "price": "49.99"
         },
         "Germany": {
           "currency": "EUR",
-          "price": "69.99"
+          "price": "49.99"
         },
         "Ghana": {
           "currency": "USD",
-          "price": "69.99"
+          "price": "49.99"
         },
         "Greece": {
           "currency": "EUR",
-          "price": "69.99"
+          "price": "49.99"
         },
         "Grenada": {
           "currency": "USD",
-          "price": "59.99"
+          "price": "44.99"
         },
         "Guatemala": {
           "currency": "USD",
-          "price": "59.99"
+          "price": "44.99"
         },
         "Guinea-Bissau": {
           "currency": "USD",
-          "price": "59.99"
+          "price": "44.99"
         },
         "Guyana": {
           "currency": "USD",
-          "price": "59.99"
+          "price": "44.99"
         },
         "Honduras": {
           "currency": "USD",
-          "price": "59.99"
+          "price": "44.99"
         },
         "Hong Kong": {
           "currency": "HKD",
-          "price": "488.0"
+          "price": "368.00"
         },
         "Hungary": {
           "currency": "HUF",
-          "price": "24990"
+          "price": "19990.00"
         },
         "Iceland": {
           "currency": "USD",
-          "price": "69.99"
+          "price": "49.99"
         },
         "India": {
           "currency": "INR",
-          "price": "5900.0"
+          "price": "4999.00"
         },
         "Indonesia": {
           "currency": "IDR",
-          "price": "999000"
+          "price": "899000.00"
         },
         "Iraq": {
           "currency": "USD",
-          "price": "59.99"
+          "price": "44.99"
         },
         "Ireland": {
           "currency": "EUR",
-          "price": "69.99"
+          "price": "49.99"
         },
         "Israel": {
           "currency": "ILS",
-          "price": "199.9"
+          "price": "129.90"
         },
         "Italy": {
           "currency": "EUR",
-          "price": "69.99"
+          "price": "49.99"
         },
         "Jamaica": {
           "currency": "USD",
-          "price": "59.99"
+          "price": "44.99"
         },
         "Japan": {
           "currency": "JPY",
-          "price": "10000"
+          "price": "7000.00"
         },
         "Jordan": {
           "currency": "USD",
-          "price": "59.99"
+          "price": "44.99"
         },
         "Kazakhstan": {
           "currency": "KZT",
-          "price": "34990.0"
+          "price": "24990.00"
         },
         "Kenya": {
           "currency": "USD",
-          "price": "69.99"
+          "price": "49.99"
         },
         "Korea, Republic of": {
           "currency": "KRW",
-          "price": "88000"
+          "price": "77000.00"
         },
         "Kosovo": {
           "currency": "EUR",
-          "price": "69.99"
+          "price": "49.99"
         },
         "Kuwait": {
           "currency": "USD",
-          "price": "59.99"
+          "price": "44.99"
         },
         "Kyrgyzstan": {
           "currency": "USD",
-          "price": "69.99"
+          "price": "49.99"
         },
         "Laos": {
           "currency": "USD",
-          "price": "69.99"
+          "price": "49.99"
         },
         "Latvia": {
           "currency": "EUR",
-          "price": "69.99"
+          "price": "49.99"
         },
         "Lebanon": {
           "currency": "USD",
-          "price": "59.99"
+          "price": "44.99"
         },
         "Liberia": {
           "currency": "USD",
-          "price": "59.99"
+          "price": "44.99"
         },
         "Libya": {
           "currency": "USD",
-          "price": "59.99"
+          "price": "44.99"
         },
         "Lithuania": {
           "currency": "EUR",
-          "price": "69.99"
+          "price": "49.99"
         },
         "Luxembourg": {
           "currency": "EUR",
-          "price": "69.99"
+          "price": "49.99"
         },
         "Macau": {
           "currency": "USD",
-          "price": "59.99"
+          "price": "44.99"
         },
         "Madagascar": {
           "currency": "USD",
-          "price": "59.99"
+          "price": "44.99"
         },
         "Malawi": {
           "currency": "USD",
-          "price": "59.99"
+          "price": "44.99"
         },
         "Malaysia": {
           "currency": "MYR",
-          "price": "299.9"
+          "price": "199.90"
         },
         "Maldives": {
           "currency": "USD",
-          "price": "59.99"
+          "price": "44.99"
         },
         "Mali": {
           "currency": "USD",
-          "price": "59.99"
+          "price": "44.99"
         },
         "Malta": {
           "currency": "EUR",
-          "price": "69.99"
+          "price": "49.99"
         },
         "Mauritania": {
           "currency": "USD",
-          "price": "59.99"
+          "price": "44.99"
         },
         "Mauritius": {
           "currency": "USD",
-          "price": "69.99"
+          "price": "49.99"
         },
         "Mexico": {
           "currency": "MXN",
-          "price": "1299.0"
+          "price": "999.00"
         },
         "Micronesia": {
           "currency": "USD",
-          "price": "59.99"
+          "price": "44.99"
         },
         "Moldova": {
           "currency": "USD",
-          "price": "69.99"
+          "price": "49.99"
         },
         "Mongolia": {
           "currency": "USD",
-          "price": "59.99"
+          "price": "44.99"
         },
         "Montenegro": {
           "currency": "EUR",
-          "price": "59.99"
+          "price": "39.99"
         },
         "Montserrat": {
           "currency": "USD",
-          "price": "59.99"
+          "price": "44.99"
         },
         "Morocco": {
           "currency": "USD",
-          "price": "59.99"
+          "price": "49.99"
         },
         "Mozambique": {
           "currency": "USD",
-          "price": "59.99"
+          "price": "44.99"
         },
         "Myanmar": {
           "currency": "USD",
-          "price": "59.99"
+          "price": "44.99"
         },
         "Namibia": {
           "currency": "USD",
-          "price": "59.99"
+          "price": "44.99"
         },
         "Nauru": {
           "currency": "USD",
-          "price": "59.99"
+          "price": "44.99"
         },
         "Nepal": {
           "currency": "USD",
-          "price": "69.99"
+          "price": "49.99"
         },
         "Netherlands": {
           "currency": "EUR",
-          "price": "69.99"
+          "price": "49.99"
         },
         "New Zealand": {
           "currency": "NZD",
-          "price": "99.99"
+          "price": "79.99"
         },
         "Nicaragua": {
           "currency": "USD",
-          "price": "59.99"
+          "price": "44.99"
         },
         "Niger": {
           "currency": "USD",
-          "price": "59.99"
+          "price": "44.99"
         },
         "Nigeria": {
           "currency": "NGN",
-          "price": "99900.0"
+          "price": "69900.00"
         },
         "North Macedonia": {
           "currency": "USD",
-          "price": "59.99"
+          "price": "44.99"
         },
         "Norway": {
           "currency": "NOK",
-          "price": "799.0"
+          "price": "599.00"
         },
         "Oman": {
           "currency": "USD",
-          "price": "59.99"
+          "price": "44.99"
         },
         "Pakistan": {
           "currency": "PKR",
-          "price": "14900.0"
+          "price": "11900.00"
         },
         "Palau": {
           "currency": "USD",
-          "price": "59.99"
+          "price": "44.99"
         },
         "Panama": {
           "currency": "USD",
-          "price": "59.99"
+          "price": "44.99"
         },
         "Papua New Guinea": {
           "currency": "USD",
-          "price": "59.99"
+          "price": "44.99"
         },
         "Paraguay": {
           "currency": "USD",
-          "price": "59.99"
+          "price": "44.99"
         },
         "Peru": {
           "currency": "PEN",
-          "price": "249.9"
+          "price": "199.90"
         },
         "Philippines": {
           "currency": "PHP",
-          "price": "3990.0"
+          "price": "2990.00"
         },
         "Poland": {
           "currency": "PLN",
-          "price": "299.99"
+          "price": "199.99"
         },
         "Portugal": {
           "currency": "EUR",
-          "price": "69.99"
+          "price": "49.99"
         },
         "Qatar": {
           "currency": "QAR",
-          "price": "199.99"
+          "price": "149.99"
         },
         "Romania": {
           "currency": "RON",
-          "price": "299.99"
+          "price": "249.99"
         },
         "Russia": {
           "currency": "RUB",
-          "price": "4990.0"
+          "price": "3990.00"
         },
         "Rwanda": {
           "currency": "USD",
-          "price": "59.99"
+          "price": "44.99"
         },
         "Saudi Arabia": {
           "currency": "SAR",
-          "price": "249.99"
+          "price": "199.99"
         },
         "Senegal": {
           "currency": "USD",
-          "price": "69.99"
+          "price": "49.99"
         },
         "Serbia": {
           "currency": "EUR",
-          "price": "69.99"
+          "price": "49.99"
         },
         "Seychelles": {
           "currency": "USD",
-          "price": "59.99"
+          "price": "44.99"
         },
         "Sierra Leone": {
           "currency": "USD",
-          "price": "59.99"
+          "price": "44.99"
         },
         "Singapore": {
           "currency": "SGD",
-          "price": "89.98"
+          "price": "59.98"
         },
         "Slovakia": {
           "currency": "EUR",
-          "price": "69.99"
+          "price": "49.99"
         },
         "Slovenia": {
           "currency": "EUR",
-          "price": "69.99"
+          "price": "49.99"
         },
         "Solomon Islands": {
           "currency": "USD",
-          "price": "59.99"
+          "price": "44.99"
         },
         "South Africa": {
           "currency": "ZAR",
-          "price": "1199.99"
+          "price": "999.99"
         },
         "Spain": {
           "currency": "EUR",
-          "price": "69.99"
+          "price": "49.99"
         },
         "Sri Lanka": {
           "currency": "USD",
-          "price": "59.99"
+          "price": "44.99"
         },
         "St. Kitts and Nevis": {
           "currency": "USD",
-          "price": "59.99"
+          "price": "44.99"
         },
         "St. Lucia": {
           "currency": "USD",
-          "price": "59.99"
+          "price": "44.99"
         },
         "St. Vincent and the Grenadines": {
           "currency": "USD",
-          "price": "59.99"
+          "price": "44.99"
         },
         "Suriname": {
           "currency": "USD",
-          "price": "69.99"
+          "price": "49.99"
         },
         "Sweden": {
           "currency": "SEK",
-          "price": "799.0"
+          "price": "599.00"
         },
         "Switzerland": {
           "currency": "CHF",
-          "price": "50.0"
+          "price": "40.00"
         },
         "São Tomé and Príncipe": {
           "currency": "USD",
-          "price": "59.99"
+          "price": "44.99"
         },
         "Taiwan": {
           "currency": "TWD",
-          "price": "1990"
+          "price": "1490.00"
         },
         "Tajikistan": {
           "currency": "USD",
-          "price": "69.99"
+          "price": "49.99"
         },
         "Tanzania": {
           "currency": "TZS",
-          "price": "179900.0"
+          "price": "129900.00"
         },
         "Thailand": {
           "currency": "THB",
-          "price": "1990.0"
+          "price": "1490.00"
         },
         "Tonga": {
           "currency": "USD",
-          "price": "59.99"
+          "price": "44.99"
         },
         "Trinidad and Tobago": {
           "currency": "USD",
-          "price": "59.99"
+          "price": "44.99"
         },
         "Tunisia": {
           "currency": "USD",
-          "price": "59.99"
+          "price": "44.99"
         },
         "Turkmenistan": {
           "currency": "USD",
-          "price": "59.99"
+          "price": "44.99"
         },
         "Turks and Caicos Islands": {
           "currency": "USD",
-          "price": "59.99"
+          "price": "44.99"
         },
         "Türkiye": {
           "currency": "TRY",
-          "price": "2999.99"
+          "price": "2499.99"
         },
         "Uganda": {
           "currency": "USD",
-          "price": "69.99"
+          "price": "49.99"
         },
         "Ukraine": {
           "currency": "USD",
-          "price": "69.99"
+          "price": "49.99"
         },
         "United Arab Emirates": {
           "currency": "AED",
-          "price": "229.99"
+          "price": "179.99"
         },
         "United Kingdom": {
           "currency": "GBP",
-          "price": "59.99"
+          "price": "44.99"
         },
         "United States": {
           "currency": "USD",
-          "price": "59.99"
+          "price": "44.99"
         },
         "Uruguay": {
           "currency": "USD",
-          "price": "59.99"
+          "price": "44.99"
         },
         "Uzbekistan": {
           "currency": "USD",
-          "price": "69.99"
+          "price": "49.99"
         },
         "Vanuatu": {
           "currency": "USD",
-          "price": "59.99"
+          "price": "44.99"
         },
         "Venezuela": {
           "currency": "USD",
-          "price": "59.99"
+          "price": "44.99"
         },
         "Vietnam": {
           "currency": "VND",
-          "price": "1999000"
+          "price": "1299000.00"
         },
         "Yemen": {
           "currency": "USD",
-          "price": "59.99"
+          "price": "44.99"
         },
         "Zambia": {
           "currency": "USD",
-          "price": "69.99"
+          "price": "49.99"
         },
         "Zimbabwe": {
           "currency": "USD",
-          "price": "69.99"
+          "price": "49.99"
         }
       }
     },
