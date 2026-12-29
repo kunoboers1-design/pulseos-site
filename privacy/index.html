@@ -5,11 +5,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Privacy — PulseOS</title>
 <link rel="canonical" href="https://pulseos.eu/privacy/" />
-  <meta name="description" content="PulseOS apps are designed to keep data usage minimal, clear, and local to your device." />
+  <meta name="description" content="How PulseOS handles website visits, optional analytics, email updates and app data. Review your privacy settings at any time." />
   <meta name="theme-color" content="#08090e" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,700;12..96,800&family=DM+Mono:wght@400;500&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/fonts/pulseos.css">
   <link rel="stylesheet" href="/styles.css" />
   <link rel="icon" type="image/png" href="/pulseos-logo.png" />
   <link rel="apple-touch-icon" href="/pulseos-logo.png" />
@@ -17,11 +15,13 @@
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://pulseos.eu/privacy/" />
   <meta property="og:title" content="Privacy — PulseOS" />
-  <meta property="og:description" content="PulseOS apps are designed to keep data usage minimal, clear, and local to your device." />
+  <meta property="og:description" content="How PulseOS handles website visits, optional analytics, email updates and app data. Review your privacy settings at any time." />
   <meta property="og:image" content="https://pulseos.eu/pulseos-logo.png" />
   <meta name="twitter:card" content="summary" />
   <link rel="stylesheet" href="/site-pages.css">
   <link rel="stylesheet" href="/company-pages.css">
+  <link rel="stylesheet" href="/privacy-settings.css">
+  <script defer src="/privacy-settings.js"></script>
 </head>
 <body class="site-refresh company-refresh page-privacy">
 
@@ -43,8 +43,12 @@
 
   <main class="company-main policy-main">
 
-    <section class="container policy-intro" aria-labelledby="policy-title"><div><p class="company-kicker">The details, clearly laid out</p><h1 id="policy-title">Privacy Policy.</h1><p class="company-lead">PulseOS apps are designed to keep data usage minimal, clear, and local to your device.</p></div><div class="policy-meta"><span class="company-kicker">Last updated</span><time datetime="2026-12-29">December 29, 2026</time><a class="company-text-link" href="mailto:support@pulseos.eu?subject=Privacy%20question">Ask a privacy question <span aria-hidden="true">↗</span></a></div></section>
-    <div class="container policy-layout"><aside class="policy-sidebar"><details class="policy-contents" open><summary>On this page</summary><nav aria-label="Privacy contents"><p class="policy-nav-group">General</p><a href="#privacy-topic-1">Overview</a><a href="#privacy-topic-2">What we collect</a><a href="#privacy-topic-3">How data is used</a><a href="#email-preferences">Email updates</a><a href="#privacy-topic-4">Analytics and tracking</a><a href="#privacy-topic-5">Third parties</a><a href="#privacy-topic-6">Data security</a><a href="#privacy-topic-7">Contact</a><a href="#privacy-topic-8">Changes</a><p class="policy-nav-group">App-specific · PulseFX</p><a href="#pulsefx-web-privacy">PulseFX web dashboard</a><p class="policy-nav-group">App-specific · PulseVinyl</p><a href="#privacy-topic-9">PulseVinyl</a><a href="#privacy-topic-10">Apple Music</a><a href="#privacy-topic-11">iCloud / CloudKit</a><a href="#privacy-topic-12">Discogs</a><a href="#privacy-topic-13">MusicBrainz &amp; Cover Art Archive</a><a href="#privacy-topic-14">ShazamKit</a><a href="#privacy-topic-15">Frankfurter</a></nav></details></aside><div class="policy-content">
+    <section class="container policy-intro" aria-labelledby="policy-title"><div><p class="company-kicker">The details, clearly laid out</p><h1 id="policy-title">Privacy Policy.</h1><p class="company-lead">Learn what stays on your device, what we share with service providers and how to change your choices.</p><div class="privacy-controls">
+      <span data-privacy-status role="status">Optional analytics need your permission.</span>
+      <button type="button" class="privacy-open" data-privacy-open hidden>Privacy settings</button>
+      <noscript>Analytics are off while JavaScript is disabled.</noscript>
+    </div></div><div class="policy-meta"><span class="company-kicker">Last updated</span><time datetime="2026-12-29">December 29, 2026</time><a class="company-text-link" href="mailto:support@pulseos.eu?subject=Privacy%20question">Ask a privacy question <span aria-hidden="true">↗</span></a></div></section>
+    <div class="container policy-layout"><aside class="policy-sidebar"><details class="policy-contents" open><summary>On this page</summary><nav aria-label="Privacy contents"><p class="policy-nav-group">General</p><a href="#privacy-topic-1">Overview</a><a href="#privacy-topic-4">Optional analytics</a><a href="#website-storage">Cookies &amp; storage</a><a href="#privacy-topic-2">What we collect</a><a href="#privacy-topic-3">How data is used</a><a href="#email-preferences">Email updates</a><a href="#email-retention">Email retention</a><a href="#privacy-topic-5">Providers &amp; transfers</a><a href="#privacy-topic-6">Data security</a><a href="#privacy-topic-7">Your rights &amp; contact</a><a href="#privacy-topic-8">Changes</a><p class="policy-nav-group">App-specific · PulseFX</p><a href="#pulsefx-web-privacy">PulseFX web dashboard</a><p class="policy-nav-group">App-specific · PulseVinyl</p><a href="#privacy-topic-9">PulseVinyl</a><a href="#privacy-topic-10">Apple Music</a><a href="#privacy-topic-11">iCloud / CloudKit</a><a href="#privacy-topic-12">Discogs</a><a href="#privacy-topic-13">MusicBrainz &amp; Cover Art Archive</a><a href="#privacy-topic-14">ShazamKit</a><a href="#privacy-topic-15">Frankfurter</a></nav></details></aside><div class="policy-content">
 
     <section class="section" style="padding-top: 2rem;">
       <div class="container" style="max-width: 680px;">
@@ -53,13 +57,30 @@
 
           <article class="fx-info-card">
             <h2 id="privacy-topic-1">Overview</h2>
-            <p>PulseOS respects your privacy. Our apps are built to provide useful functionality without unnecessary data collection, intrusive tracking, or advertising profiles.</p>
+            <p>Kuno Boers, the independent developer behind PulseOS in the Netherlands, is responsible for how this website handles your personal data. Contact <a href="mailto:support@pulseos.eu">support@pulseos.eu</a> with privacy questions.</p>
+            <p>You can browse the site, read every article and use the App Store links without agreeing to analytics or email updates.</p>
+          </article>
+
+          <article class="fx-info-card">
+            <h2 id="privacy-topic-4">Optional website analytics</h2>
+            <p>With your consent, Cloudflare Web Analytics helps us understand which app pages and guides people use and how quickly they load. Reports include page views, referring websites when available, approximate country, browser, device type and loading times. Cloudflare processes network information such as your IP address to receive requests and determine the country.</p>
+            <p>Cloudflare Web Analytics works without tracking cookies or browser fingerprinting. We see aggregate reports for the previous six months. We do not link those reports to your email address or app records. We leave analytics off on this privacy page, on subscription confirmations and in private workspaces.</p>
+            <p>Analytics are off until you select <strong>Allow analytics</strong>. Closing the notice leaves your choice unchanged. Choose <strong>Decline analytics</strong> in Privacy settings to stop future measurement in this browser. You can reopen settings in the footer. With Global Privacy Control enabled, we keep optional analytics off.</p>
+            <button type="button" class="privacy-open policy-change" data-privacy-open hidden>Review privacy settings</button>
+          </article>
+
+          <article class="fx-info-card">
+            <h2 id="website-storage">Cookies and browser storage</h2>
+            <p>We save your analytics choice and the time you made it in local storage on this browser. Both choices last 180 days. After that we ask again. Clearing site data removes the choice. If storage is unavailable, analytics stay off.</p>
+            <p>When you choose a theme or an App Store region, we store that preference locally until you change it or clear site data. Fonts load directly from PulseOS. The <a href="#pulsefx-web-privacy">private PulseFX workspace</a> uses a separate session cookie for access.</p>
+            <p>We rely on our legitimate interest in keeping the site reliable and secure. Cloudflare processes requests to deliver the site and prevent abuse even if you decline optional analytics. This can include your IP address, request time, URL and browser information. Cloudflare may use security cookies when checking requests.</p>
+            <p>Our Cloudflare plan gives us access to up to 31 days of <a href="https://developers.cloudflare.com/waf/analytics/security-events/" rel="noreferrer">sampled security events</a> and <a href="https://developers.cloudflare.com/waf/analytics/security-analytics/" rel="noreferrer">security reports</a>. The six months mentioned above apply only to the <a href="https://developers.cloudflare.com/web-analytics/faq/" rel="noreferrer">Web Analytics reports</a> we can view. These reporting periods do not set a deletion date for all information Cloudflare processes.</p>
           </article>
 
           <article class="fx-info-card">
             <h2 id="privacy-topic-2">What we collect</h2>
             <p>PulseOS apps are designed to work primarily on your device. Information you enter — such as settings, account values, notes, or preferences — stays local unless clearly stated otherwise.</p>
-            <p>We do not intentionally collect unnecessary personal information through our apps.</p>
+            <p>Our dedicated PulseFX and PulseVinyl download redirects count link openings per day. We use these totals to understand demand for each app. The counter stores the date and count, without a visitor ID. These totals may be kept for historical comparisons. They measure link openings, not installations.</p>
           </article>
 
           <article class="fx-info-card">
@@ -70,20 +91,25 @@
 
           <article class="fx-info-card">
             <h2 id="email-preferences">Email updates and preferences</h2>
-            <p>Signing up is optional. When you select topics and enter your email address, our website uses Cloudflare to forward your address and choices to Brevo. Brevo sends a confirmation link. Confirm it to receive the selected app updates, new app announcements or blog posts and tips. Adding a topic does not cancel your existing subscriptions.</p>
-            <p>Brevo processes your address, list memberships, confirmation and delivery records for these emails. Depending on the email settings, Brevo may also record opens and link clicks. We do not send your in-app content with this form.</p>
-            <p>Use <strong>Manage preferences</strong> in a topic email to add or remove topics. <strong>Unsubscribe</strong> stops marketing emails from that Brevo account. Earlier general subscriptions are managed in a separate account. To stop those emails too, use the unsubscribe link in a general newsletter or <a href="mailto:support@pulseos.eu?subject=Email%20preferences">contact support</a> from the subscribed address and ask to be removed from both accounts.</p>
-            <p>We keep your address and preferences while you are subscribed. Brevo may retain limited delivery, consent and suppression records after you opt out to respect your choice. You can <a href="mailto:support@pulseos.eu?subject=Email%20data%20request">request access, correction or deletion</a>.</p>
+            <p>Email updates are based on your separate consent. When you select topics and enter your email address, our website uses Cloudflare to forward your address and choices to Brevo. Brevo sends a confirmation link. Confirm it to receive the selected app updates, new app announcements or blog posts and tips. Adding a topic does not cancel your existing subscriptions.</p>
+            <p>Brevo processes your address, topic choices, confirmation and delivery records. We do not send your in-app content with this form. We set Brevo to require separate consent before linking email opens and clicks to your profile. Neither signing up nor allowing website analytics gives that consent. Brevo may still use aggregate signals to check email delivery.</p>
+            <p>Use <strong>Manage preferences</strong> in an update to change topics or <strong>Unsubscribe</strong> to stop all PulseOS marketing emails. You can also <a href="mailto:support@pulseos.eu?subject=Email%20preferences">contact support</a> from the subscribed address.</p>
           </article>
 
           <article class="fx-info-card">
-            <h2 id="privacy-topic-4">Analytics and tracking</h2>
-            <p>PulseOS keeps analytics and tracking to a minimum. We do not use intrusive ad networks or external tracking tools to monitor your personal behavior across apps or websites.</p>
+            <h2 id="email-retention">How long we keep email data</h2>
+            <p><strong>Confirmation emails.</strong> We set Brevo to delete <a href="https://help.brevo.com/hc/en-us/articles/4415743225746" rel="noreferrer">transactional email logs</a> after one month. Deletion can take up to 24 more hours. We turned off storage of new message previews.</p>
+            <p><strong>Subscriptions.</strong> We use your address and topic choices while you are subscribed. After you unsubscribe, we keep the minimum information needed to prevent unwanted mail, including the blocked address, for as long as we send updates.</p>
+            <p><strong>Proof of consent.</strong> We keep the record of your consent during your subscription and for up to two years afterwards to answer questions about past mail. If a dispute is still open, we keep the relevant evidence until it is resolved.</p>
+            <p><strong>Delivery history.</strong> We use individual campaign delivery records for up to 12 months to investigate delivery problems. Each quarter we review older records and unneeded profile details for deletion or anonymisation. Where we cannot remove records directly, we ask Brevo to do so. Brevo does not automatically delete <a href="https://help.brevo.com/hc/en-us/articles/19317424653586" rel="noreferrer">campaign events</a> at 12 months. Records may remain in Brevo while removal is pending.</p>
+            <p>You can <a href="mailto:support@pulseos.eu?subject=Email%20data%20request">request access, correction or deletion</a> at any time.</p>
           </article>
 
           <article class="fx-info-card">
-            <h2 id="privacy-topic-5">Third parties</h2>
-            <p>We do not sell your personal data to third parties.</p>
+            <h2 id="privacy-topic-5">Providers and international transfers</h2>
+            <p>We use Cloudflare for hosting, security and optional analytics, and Brevo for email updates. We do not sell your personal data or share it for targeted advertising across websites.</p>
+            <p>Brevo <a href="https://help.brevo.com/hc/en-us/articles/360001005510-Data-storage-location" rel="noreferrer">hosts its databases in the European Union</a>. Cloudflare, Brevo and their service providers may also process information outside the European Economic Area, including in the United States, for network delivery, security or support.</p>
+            <p>For transfers to countries without an applicable EU adequacy decision, the providers’ data processing terms set out safeguards including the European Commission’s standard contractual clauses and additional protections. For eligible US transfers, Brevo may use the EU–US Data Privacy Framework. See <a href="https://www.cloudflare.com/cloudflare-customer-dpa/" rel="noreferrer">Cloudflare’s data processing terms</a>, its <a href="https://www.cloudflare.com/gdpr/subprocessors/" rel="noreferrer">service providers</a> and <a href="https://www.brevo.com/legal/termsofuse/" rel="noreferrer">Brevo’s data processing agreement and provider list</a>. <a href="mailto:support@pulseos.eu?subject=Transfer%20safeguards">Contact us</a> for details or a copy of the applicable safeguards.</p>
             <p>If a PulseOS app uses third-party platform services such as Apple systems or app distribution tools, those services are governed by the privacy terms of the relevant platform provider.</p>
           </article>
 
@@ -93,8 +119,10 @@
           </article>
 
           <article class="fx-info-card">
-            <h2 id="privacy-topic-7">Contact</h2>
-            <p>Privacy-related questions? Reach out at <a href="mailto:support@pulseos.eu" style="color:var(--accent);">support@pulseos.eu</a></p>
+            <h2 id="privacy-topic-7">Your rights and contact</h2>
+            <p>Email <a href="mailto:support@pulseos.eu?subject=Privacy%20request">support@pulseos.eu</a> to request access, correction, deletion, restriction or a portable copy of your personal data. Depending on the law that applies, you may also object to processing based on legitimate interests. We may need to verify your identity to handle a request.</p>
+            <p>You can withdraw consent at any time. This does not affect processing that was lawful before withdrawal. Website analytics and <a href="#email-preferences">email preferences</a> are separate choices.</p>
+            <p>You may lodge a complaint with your local data protection authority or the Dutch <a href="https://autoriteitpersoonsgegevens.nl/nl/contact-met-de-autoriteit-Persoonsgegevens/tip-ons" rel="noreferrer">Autoriteit Persoonsgegevens</a>.</p>
           </article>
 
           <article class="fx-info-card">
@@ -105,7 +133,7 @@
           <article class="fx-info-card">
             <h2 id="pulsefx-web-privacy">PulseFX web dashboard</h2>
             <p>When friends access is enabled, a shared website password opens a browser session for up to twelve hours. This does not identify individual friends or replace Apple authentication. Cloudflare processes the password over HTTPS; it is not stored in browser code or in the access database. The access database stores hashed session identifiers and keyed hashes of IP addresses for fifteen-minute attempt limits. Expired entries are removed on subsequent login attempts. Lock website revokes the current access session; it does not sign you out of Apple or erase your trading data.</p>
-            <p>The iCloud reader connects directly to Apple after you choose to sign in. Selected account and trade records remain in page memory. Disconnecting clears that view. Fictional demo data is separate; your display theme may be saved in your browser.</p>
+            <p>The iCloud reader connects directly to Apple after you choose to sign in. Selected trade records stay in page memory. Disconnecting clears that view. If you mark an account as a favourite, the browser can save the account reference and your choice locally. Colour preferences and edits to fictional demo notes can also stay in browser storage. Reset demo data to restore the sample notes, or clear site data to remove local preferences and notes.</p>
             <p>When web Premium verification is enabled, you can authorize a temporary browser session from the PulseFX iOS or Mac app. The app sends a signed purchase proof to our verification service, which checks it with Apple. We do not request your Apple password. A successful iCloud sign-in does not verify a purchase.</p>
             <p>Pairing codes expire after five minutes and can be used once. The service stores hashed session identifiers and an encrypted purchase reference for a session lasting at most twelve hours. Access uses a secure, HTTP-only session cookie. Expired records are removed by periodic cleanup while the service runs. Disconnect Premium revokes the current session. Signed purchase proofs are not stored by the application.</p>
             <p>When the separate Premium server service is enabled, choosing Calculate statistics sends pseudonymous account references and selected trade metrics, including instruments, dates, currency, outcomes, position sizes and risk/price fields, to our server for calculation. Account names, CloudKit credentials, notes, screenshots and stored balances are excluded. Trade metrics and calculated results are processed in memory and are not saved by the statistics service. Hosting providers still handle network traffic under their own service terms.</p>
@@ -200,6 +228,7 @@
       <div class="footer-right">
         <div class="footer-links">
           <a href="/privacy/" aria-current="page">Privacy</a>
+          <button type="button" class="privacy-open" data-privacy-open hidden>Privacy settings</button>
           <a href="/support/">Support</a>
           <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener noreferrer">Terms of Use</a>
         </div>

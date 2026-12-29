@@ -35,6 +35,7 @@ def main():
     output = ROOT / (".preview" if preview else "dist")
     assert output.is_dir(), "Run scripts/build_site.py first"
     files = [path for path in output.rglob("*") if path.is_file()]
+    assert not [path for path in files if re.search(r' [0-9]+$', path.stem)], 'Numbered duplicates in output'
     assert not any(path.suffix.lower() == ".csv" for path in files)
     assert not any((output / name).exists() for name in ("scripts", "tests", "PRICING.md", "CLAIMS_REVIEW.md", ".git"))
     assert [path.relative_to(output).as_posix() for path in files if path.suffix == ".json"] == ["data/prices.json"]
@@ -59,7 +60,19 @@ def main():
             assert preview or 'Draft preview' not in path.read_text(), path
             assert not re.search(r"proceeds|lauch offer|lifetime offer|best value|save ~35%|save 71%", path.read_text(), re.I), path
         if path.suffix == ".html":
-            for url in links(path.read_text()):
+            html = path.read_text()
+            assert 'fonts.googleapis.com' not in html and 'fonts.gstatic.com' not in html, path
+            assert 'static.cloudflareinsights.com' not in html, path
+            if path != output / 'pulsefx/icloud/index.html':
+                assert html.count('data-pulseos-guard') == 1 and '<script>' not in html, path
+                assert html.count('data-pulseos-inline') == html.count("'sha256-"), path
+            public = '<footer class="site-footer">' in html
+            assert html.count('src="/privacy-settings.js"') == int(public), path
+            if public:
+                assert 'data-privacy-open' in html and 'href="/privacy-settings.css"' in html, path
+            if preview or not public or path == output / 'privacy/index.html':
+                assert 'data-site-id=' not in html, path
+            for url in links(html):
                 if url.startswith("/") and not url.startswith("//"):
                     # Comment NL: Deze route wordt uitsluitend door de servermiddleware gerenderd.
                     if url == "/pulsefx/access/logout":

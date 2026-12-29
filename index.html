@@ -37,8 +37,7 @@
   ]
 }
   </script>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,700;12..96,800&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/fonts/pulseos.css">
 <style>
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
@@ -1160,6 +1159,8 @@ footer a:hover { color: var(--white); }
 .theme-toggle:hover { border-color: rgba(var(--accent-rgb),.4); color: var(--white); }
 </style>
 <link rel="stylesheet" href="/homepage-flow.css">
+  <link rel="stylesheet" href="/privacy-settings.css">
+  <script defer src="/privacy-settings.js"></script>
 </head>
 <body class="home-flow">
 
@@ -1352,6 +1353,7 @@ footer a:hover { color: var(--white); }
       <div class="footer-col">
         <h5>Legal</h5>
         <a href="/privacy/">Privacy Policy</a>
+        <button type="button" class="privacy-open" data-privacy-open hidden>Privacy settings</button>
         <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener">Terms of Use</a>
       </div>
     </div>
