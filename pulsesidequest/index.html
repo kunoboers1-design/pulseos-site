@@ -3,13 +3,46 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>PulseSideQuest — Pick a sidequest</title>
-  <meta
-    name="description"
-    content="PulseSideQuest helps you break the routine with small, meaningful sidequests for real-world moments."
-  />
-  <meta name="theme-color" content="#08090e" />
+  <title>PulseSideQuest – Real-World Mini Quests &amp; Activity Ideas for iPhone</title>
+  <meta name="description" content="Pick a short real-world activity on iPhone or iPad. Use Rex Radar for ideas, save quests for later and revisit completed adventures in PulseSideQuest." />
   <link rel="canonical" href="https://pulseos.eu/pulsesidequest/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="PulseOS" />
+  <meta property="og:url" content="https://pulseos.eu/pulsesidequest/" />
+  <meta property="og:title" content="PulseSideQuest – Real-World Mini Quests &amp; Activity Ideas for iPhone" />
+  <meta property="og:description" content="Pick a short real-world activity on iPhone or iPad. Use Rex Radar for ideas, save quests for later and revisit completed adventures in PulseSideQuest." />
+  <meta property="og:image" content="https://pulseos.eu/images/PulseSQ.png" />
+  <meta property="og:image:alt" content="PulseSideQuest app icon" />
+  <meta name="twitter:card" content="summary" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "@id": "https://pulseos.eu/pulsesidequest/#app",
+  "name": "PulseSideQuest",
+  "url": "https://pulseos.eu/pulsesidequest/",
+  "description": "Pick a short real-world activity on iPhone or iPad. Use Rex Radar for ideas, save quests for later and revisit completed adventures in PulseSideQuest.",
+  "image": "https://pulseos.eu/images/PulseSQ.png",
+  "applicationCategory": "LifestyleApplication",
+  "operatingSystem": [
+    "iOS",
+    "iPadOS"
+  ],
+  "downloadUrl": "https://apps.apple.com/us/app/pulsesidequest-mini-quests/id6804146767",
+  "author": {
+    "@type": "Person",
+    "name": "Kuno Boers",
+    "url": "https://pulseos.eu/about/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "@id": "https://pulseos.eu/#organization",
+    "name": "PulseOS",
+    "url": "https://pulseos.eu/"
+  }
+}
+  </script>
+  <meta name="theme-color" content="#08090e" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,700;12..96,800&family=DM+Mono:wght@400;500&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet" />
@@ -17,13 +50,13 @@
   <link rel="icon" type="image/png" href="/pulseos-logo.png" />
   <link rel="apple-touch-icon" href="/pulseos-logo.png" />
   <meta name="apple-mobile-web-app-title" content="PulseOS" />
-  <meta property="og:type" content="website" />
-  <meta property="og:url" content="https://pulseos.eu/pulsesidequest/" />
-  <meta property="og:title" content="PulseSideQuest — Pick a sidequest" />
-  <meta property="og:description" content="PulseSideQuest helps you break the routine with small, meaningful sidequests for real-world moments." />
-  <meta property="og:image" content="https://pulseos.eu/images/PulseSQ.png" />
-  <meta name="twitter:card" content="summary" />
-  <style>:root { --page-accent: #FF7F2E; }</style>
+  <style>
+    :root { --page-accent: #FF7F2E; }
+    /* MARK: - Changelog */
+    /* Comment NL: Houd de uitklapkop bij een directe link onder de vaste navigatie. */
+    .sq-page section#changelog { scroll-margin-top: 150px; }
+    .sq-page .fx-changelog-version { color: color-mix(in srgb, var(--page-accent) 68%, var(--text)); }
+  </style>
   <link rel="stylesheet" href="/site-pages.css">
 </head>
 <body class="site-refresh">
@@ -33,6 +66,7 @@
         <a class="wordmark" href="/" aria-label="PulseOS home">PULSE<em>OS</em></a>
         <div class="nav-links">
           <a href="/#apps">Apps</a>
+          <a href="/blog/">Blog</a>
           <a class="pill-btn" href="/support/">Support</a>
 
           <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme"></button>
@@ -44,8 +78,7 @@
 
 
   <main class="sq-page"><section class="fx-hero product-hero" id="appHero"><div class="container product-hero-grid"><div class="fx-hero-copy">
-          <p class="eyebrow">PulseSideQuest</p>
-          <h1>Take a little detour.</h1>
+          <h1><span class="eyebrow">PulseSideQuest</span> Find a real-world mini quest.</h1>
           <p class="fx-lead">
             Break the routine with a small, real-world sidequest. Save ideas for later, follow Rex recommendations and keep a record of completed adventures.
           </p>
@@ -56,7 +89,7 @@
           </div>
 
 
-        </div><div class="product-preview" id="screenshots"><div class="product-device"><span class="product-island" aria-hidden="true"></span><img id="product-screen" src="/images/product-pulsesidequest-1.jpg" alt="Rex Radar" width="640" height="1387" fetchpriority="high"></div><p class="preview-caption" id="preview-caption" aria-live="polite">Rex Radar</p><div class="screen-picker" role="group" aria-label="Choose an app screenshot"><button type="button" class="screen-choice" data-screen-src="/images/product-pulsesidequest-1.jpg" data-screen-label="Rex Radar" aria-controls="product-screen" aria-pressed="true">Rex Radar</button><button type="button" class="screen-choice" data-screen-src="/images/product-pulsesidequest-2.jpg" data-screen-label="Active Quest" aria-controls="product-screen" aria-pressed="false">Active Quest</button><button type="button" class="screen-choice" data-screen-src="/images/product-pulsesidequest-3.jpg" data-screen-label="Quest Complete" aria-controls="product-screen" aria-pressed="false">Quest Complete</button><button type="button" class="screen-choice" data-screen-src="/images/product-pulsesidequest-4.jpg" data-screen-label="Journey" aria-controls="product-screen" aria-pressed="false">Journey</button></div></div></div></section><div class="container product-layout"><aside class="product-sidebar"><p>PulseSideQuest</p><nav aria-label="On this page"><a href="#appHero">Overview</a><a href="#features">Features</a><a href="#privacy">Privacy</a><a href="#product-details">More details</a></nav><a class="back-to-apps" href="/#apps">← All apps</a></aside><div class="product-content"><section class="fx-section" id="features">
+        </div><div class="product-preview" id="screenshots"><div class="product-device"><span class="product-island" aria-hidden="true"></span><img id="product-screen" src="/images/product-pulsesidequest-1.jpg" alt="Rex Radar" width="640" height="1387" fetchpriority="high"></div><p class="preview-caption" id="preview-caption" aria-live="polite">Rex Radar</p><div class="screen-picker" role="group" aria-label="Choose an app screenshot"><button type="button" class="screen-choice" data-screen-src="/images/product-pulsesidequest-1.jpg" data-screen-label="Rex Radar" aria-controls="product-screen" aria-pressed="true">Rex Radar</button><button type="button" class="screen-choice" data-screen-src="/images/product-pulsesidequest-2.jpg" data-screen-label="Active Quest" aria-controls="product-screen" aria-pressed="false">Active Quest</button><button type="button" class="screen-choice" data-screen-src="/images/product-pulsesidequest-3.jpg" data-screen-label="Quest Complete" aria-controls="product-screen" aria-pressed="false">Quest Complete</button><button type="button" class="screen-choice" data-screen-src="/images/product-pulsesidequest-4.jpg" data-screen-label="Journey" aria-controls="product-screen" aria-pressed="false">Journey</button></div></div></div></section><div class="container product-layout"><aside class="product-sidebar"><p>PulseSideQuest</p><nav aria-label="On this page"><a href="#appHero">Overview</a><a href="#features">Features</a><a href="#privacy">Privacy</a><a href="#changelog">Changelog</a><a href="#faq">FAQ</a><a href="#product-details">More details</a></nav><a class="back-to-apps" href="/#apps">← All apps</a></aside><div class="product-content"><section class="fx-section" id="features">
       <div class="container">
         <div class="fx-section-heading">
           <p class="section-label">Features</p>
@@ -115,7 +148,29 @@
           </div></details>
         </div>
       </div>
-    </section><div class="product-details" id="product-details"><details class="product-disclosure"><summary>Privacy</summary><section class="fx-section fx-section-tight" id="privacy">
+    </section>
+    <!-- app-guides -->
+    <section class="fx-section" id="faq" aria-labelledby="faq-title">
+      <div class="fx-section-heading">
+        <p class="section-label">FAQ</p>
+        <h2 id="faq-title">Questions about PulseSideQuest.</h2>
+      </div>
+      <div>
+        <details class="feature-row" open>
+          <summary>What can I do when I have a few minutes to spare?</summary>
+          <div class="feature-row-body"><p>Use Rex Radar to find a sidequest that fits your time and energy. For a simple change of pace, try taking a different street on your usual walk.</p></div>
+        </details>
+        <details class="feature-row">
+          <summary>Can I save an activity for later?</summary>
+          <div class="feature-row-body"><p>Yes. Add a built-in quest to the Quest Queue and come back when you have time. Journey keeps a record of quests you finish.</p></div>
+        </details>
+        <details class="feature-row">
+          <summary>Do I need to create an account?</summary>
+          <div class="feature-row-body"><p>No account is required. Read about <a href="#privacy">on-device storage and Privacy Lock</a>.</p></div>
+        </details>
+      </div>
+    </section>
+    <div class="product-details" id="product-details"><details class="product-disclosure"><summary>Privacy</summary><section class="fx-section fx-section-tight" id="privacy">
       <div class="container">
         <div class="fx-section-heading">
           <p class="section-label">Privacy</p>
@@ -159,6 +214,34 @@
         <p style="margin-top: 24px; color: var(--muted);">
           Read the full <a href="/privacy/" style="color: var(--text); text-decoration: underline;">privacy policy</a> for details on how PulseOS handles data across all of its apps.
         </p>
+      </div>
+    </section></details><details class="product-disclosure"><summary>Changelog</summary><section class="fx-section fx-section-tight" id="changelog">
+      <div class="container">
+        <div class="fx-section-heading">
+          <p class="section-label">Changelog</p>
+          <h2>Recent updates.</h2>
+        </div>
+        <div class="fx-changelog">
+          <article class="fx-changelog-card">
+            <span class="fx-changelog-version">Version 1.1</span>
+            <h3>8 September 2026</h3>
+            <ul>
+              <li>Crazy joins the available energy levels, adding 20 quests spanning Solo, Social, Creative and Outdoors.</li>
+              <li>This release brought the total to 92 built-in quests.</li>
+              <li>Create custom Crazy quests in Quest Studio.</li>
+              <li>Rex has a playful new design and animations.</li>
+              <li>Improved photo-proof handling, Privacy Lock and daily widget refresh.</li>
+            </ul>
+          </article>
+
+          <article class="fx-changelog-card">
+            <span class="fx-changelog-version">Version 1.0</span>
+            <h3>31 August 2026</h3>
+            <ul>
+              <li>Initial App Store release of PulseSideQuest.</li>
+            </ul>
+          </article>
+        </div>
       </div>
     </section></details></div></div></div></main>
 

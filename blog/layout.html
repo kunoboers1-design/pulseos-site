@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>$title</title>
+  $robots
+  <meta name="description" content="$description">
+  <link rel="canonical" href="$url">
+  <link rel="alternate" type="application/rss+xml" title="PulseOS Blog" href="/blog/feed.xml">
+  <meta property="og:type" content="$kind">
+  <meta property="og:site_name" content="PulseOS">
+  <meta property="og:url" content="$url">
+  <meta property="og:title" content="$title">
+  <meta property="og:description" content="$description">
+  <meta property="og:image" content="$image">
+  <meta name="twitter:card" content="summary_large_image">
+  $article_meta
+  <link rel="icon" type="image/png" href="/pulseos-logo.png">
+  <link rel="apple-touch-icon" href="/pulseos-logo.png">
+  <script src="/theme.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,700;12..96,800&amp;family=DM+Mono:wght@400;500&amp;family=Inter:opsz,wght@14..32,100..900&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+  <link rel="stylesheet" href="/site-pages.css">
+  <link rel="stylesheet" href="/blog.css">
+</head>
+<body class="site-refresh page-blog">
+  <header class="site-header">
+    <div class="container">
+      <nav class="nav-inner">
+        <a class="wordmark" href="/" aria-label="PulseOS home">PULSE<em>OS</em></a>
+        <div class="nav-links">
+          <a href="/#apps">Apps</a>
+          <a href="/blog/" aria-current="$current">Blog</a>
+          <a href="/about/">About</a>
+          <a class="pill-btn" href="/support/">Contact</a>
+          <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme"></button>
+        </div>
+      </nav>
+    </div>
+  </header>
+  <main class="container blog-main">
+    $body
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-left">
+        <a class="wordmark" href="/" aria-label="PulseOS home">PULSE<em>OS</em></a>
+        <p class="footer-tagline">Clean apps for focused people.</p>
+      </div>
+      <div class="footer-right">
+        <div class="footer-links">
+          <a href="/blog/feed.xml">RSS feed</a>
+          <a href="/privacy/">Privacy</a>
+          <a href="/support/">Support</a>
+          <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener noreferrer">Terms of Use</a>
+        </div>
+        <p class="footer-copy">© $year PulseOS. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+  <script src="/newsletter-popup.js"></script>
+</body>
+</html>

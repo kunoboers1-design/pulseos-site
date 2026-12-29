@@ -9,6 +9,12 @@ import { tmpdir } from 'node:os';
 const { chromium } = createRequire(import.meta.url)(process.env.PLAYWRIGHT_PATH || 'playwright');
 const base = process.env.PRICE_TEST_URL || 'http://127.0.0.1:8765';
 const apps = ['pulsefx', 'pulsevinyl', 'pulserecipes', 'pulsereflect', 'pulsewiish', 'pulsesidequest', 'pulselift', 'pulsehabits'];
+const releaseDates = {
+  pulsefx: { '1.0.1': 'October 12, 2025', '1.0': 'October 2, 2025' },
+  pulsereflect: { '1.1.0': '1 October 2026', '1.0.0': '30 April 2026' },
+  pulsewiish: { '1.1.0': '19 May 2026', '1.0.0': '30 April 2026' },
+  pulsesidequest: { '1.1': '8 September 2026', '1.0': '31 August 2026' },
+};
 const screenshots = join(tmpdir(), 'pulseos-claims-checks');
 mkdirSync(screenshots, { recursive: true });
 const browser = await chromium.launch({ headless: true });
@@ -48,15 +54,37 @@ try {
         await page.goto(`${base}/${app}/#how-it-works`);
         assert.ok(await page.locator('#how-it-works').isVisible(), `${app}: hidden deep link`);
       }
+      // MARK: - Versiegeschiedenis
+      // Comment NL: Controleer de gedateerde kaarten en beide manieren om de sectie te openen.
+      if (releaseDates[app]) {
+        const history = page.locator('.product-disclosure:has(.fx-changelog)');
+        const summary = history.locator('summary');
+        if (app === 'pulsesidequest') {
+          await page.locator('.product-sidebar a[href="#changelog"]').click();
+          await page.waitForURL('**/pulsesidequest/#changelog');
+          await history.locator('.fx-changelog').waitFor();
+          await page.reload();
+        } else {
+          await summary.press('Enter');
+        }
+        await history.locator('.fx-changelog').waitFor();
+        const cards = history.locator('.fx-changelog-card');
+        const versions = await cards.locator('.fx-changelog-version').allTextContents();
+        assert.equal(new Set(versions).size, versions.length, app);
+        for (const [version, date] of Object.entries(releaseDates[app])) {
+          const index = versions.indexOf('Version ' + version);
+          assert.ok(index >= 0, `${app}: missing ${version}`);
+          assert.equal(await cards.nth(index).locator('h3').innerText(), date);
+        }
+        assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), app);
+        await summary.press('Enter');
+        assert.ok(await history.locator('.fx-changelog').isHidden());
+      }
     }
     for (const path of ['/#apps', '/about/#work-title']) {
       await page.goto(base + path);
       const pageWidth = await page.evaluate(() => document.documentElement.scrollWidth);
-      if (path === '/#apps' && width === 390) {
-        // Comment NL: Voor en na de wijziging meet de bestaande homepage 400px op een 390px-scherm.
-        assert.ok(pageWidth <= 400, `${path}: overflow exceeds the verified pre-existing 10px`);
-        if (pageWidth > width) console.log('EXISTING ISSUE: homepage has 10px mobile overflow, also reproduced with the pre-edit HTML.');
-      } else assert.ok(pageWidth <= width, `${path}: overflow at ${width}`);
+      assert.ok(pageWidth <= width, `${path}: overflow at ${width}`);
     }
   }
   const known = errors.filter(error => error.message.includes("Failed to execute 'insertBefore'") && error.stack?.includes('/also-by.js:'));

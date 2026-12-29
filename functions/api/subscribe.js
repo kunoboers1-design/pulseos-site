@@ -1,61 +1,72 @@
 // MARK: - Nieuwsbriefaanmelding
-// Comment NL: Elke gekozen app heeft een eigen Brevo-lijst; bestaande inschrijvingen blijven behouden.
-// BREVO_API_KEY: bestaande geheime API-sleutel in Cloudflare.
-// BREVO_TOPIC_LIST_IDS: JSON-object met numerieke lijst-ID's per app en de optionele sleutel releases.
-// BREVO_LIST_ID: bestaande algemene lijst, alleen voor oudere formulieren zonder apps-veld.
-const BREVO_API = 'https://api.brevo.com/v3/contacts';
-const APPS = new Set(['pulsefx', 'pulsevinyl', 'pulserecipes', 'pulsesidequest', 'pulsereflect', 'pulsewiish', 'pulselift', 'pulsehabits']);
-const PREFERENCES = new Set(['updates', 'releases']);
-const validListId = value => Number.isSafeInteger(Number(value)) && Number(value) > 0;
+// Comment NL: Alleen Brevo kan een inschrijving bevestigen. We verwijderen geen lijsten en heffen geen blokkades op.
+import { apps, isId, listIdsFor } from '../../server/email-updates/topics.mjs';
+
+const origin = 'https://pulseos.eu';
+const preferences = new Set(['updates', 'releases', 'blog']);
+const reply = (status, body) => Response.json(body, { status, headers: {
+  'Access-Control-Allow-Origin': origin, 'Cache-Control': 'no-store'
+} });
+const unavailable = () => reply(503, { error: 'Subscriptions are temporarily unavailable' });
 
 export async function onRequestPost({ request, env }) {
-  const headers = { 'Content-Type': 'application/json', 'Access-Control-Allow-Origin': 'https://pulseos.eu' };
-  const reply = (status, body) => new Response(JSON.stringify(body), { status, headers });
+  if (request.headers.has('Origin') && ![origin, new URL(request.url).origin].includes(request.headers.get('Origin'))) {
+    return reply(403, { error: 'Invalid origin' });
+  }
+  if (!/^application\/json(?:;|$)/i.test(request.headers.get('Content-Type') || '')) {
+    return reply(415, { error: 'Expected JSON' });
+  }
   let body;
   try { body = await request.json(); } catch { return reply(400, { error: 'Invalid request' }); }
   if (!body || typeof body !== 'object' || Array.isArray(body)) return reply(400, { error: 'Invalid request' });
   const email = typeof body.email === 'string' ? body.email.trim().toLowerCase() : '';
   if (email.length > 254 || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) return reply(400, { error: 'Invalid email' });
-  const preferences = body.preferences ?? [];
-  if (!Array.isArray(preferences) || preferences.some(value => !PREFERENCES.has(value))) return reply(400, { error: 'Invalid preferences' });
-  if (!env.BREVO_API_KEY) return reply(503, { error: 'Subscriptions are temporarily unavailable' });
-
-  let listIds;
-  let attributes;
-  if (Object.hasOwn(body, 'apps')) {
-    if (!Array.isArray(body.apps) || body.apps.length > APPS.size || body.apps.some(app => !APPS.has(app))) return reply(400, { error: 'Invalid apps' });
-    const topics = [...new Set([...body.apps, ...(preferences.includes('releases') ? ['releases'] : [])])];
-    if (!topics.length) return reply(400, { error: 'Choose at least one topic' });
-    let mapping;
-    try { mapping = JSON.parse(env.BREVO_TOPIC_LIST_IDS || '{}'); } catch { return reply(503, { error: 'Subscriptions are temporarily unavailable' }); }
-    if (!mapping || typeof mapping !== 'object' || Array.isArray(mapping) || topics.some(topic => !validListId(mapping[topic]))) return reply(503, { error: 'Subscriptions are temporarily unavailable' });
-    const configured = Object.values(mapping).map(Number);
-    if (new Set(configured).size !== configured.length) return reply(503, { error: 'Subscriptions are temporarily unavailable' });
-    listIds = topics.map(topic => Number(mapping[topic]));
-  } else {
-    // Comment NL: Oude, gecachte formulieren blijven werken via de oorspronkelijke algemene lijst.
-    if (!validListId(env.BREVO_LIST_ID)) return reply(503, { error: 'Subscriptions are temporarily unavailable' });
-    listIds = [Number(env.BREVO_LIST_ID)];
-    if (preferences.length) attributes = { PREFERENCES: [...new Set(preferences)].join(',') };
+  const choices = body.preferences === undefined ? [] : body.preferences;
+  if (!Array.isArray(choices) || choices.length > preferences.size || choices.some(value => !preferences.has(value))) {
+    return reply(400, { error: 'Invalid preferences' });
   }
 
+  const topics = choices.filter(value => value !== 'updates');
+  if (Object.hasOwn(body, 'apps')) {
+    if (!Array.isArray(body.apps) || body.apps.length > Object.keys(apps).length ||
+        body.apps.some(app => typeof app !== 'string' || !Object.hasOwn(apps, app))) {
+      return reply(400, { error: 'Invalid apps' });
+    }
+    topics.unshift(...body.apps);
+  } else if (choices.includes('updates')) {
+    // Comment NL: Uitsluitend het oude formulier zonder apps-veld kon algemene updates kiezen.
+    topics.push('legacy');
+  }
+  if (!topics.length) return reply(400, { error: 'Choose at least one topic' });
+  // Comment NL: Een bevestigingslink hoort bij precies één Brevo-account. Meng nooit een oud
+  // lijstnummer of sjabloon met de nieuwe onderwerpen, ook niet als de nummers gelijk zijn.
+  const legacy = topics.includes('legacy');
+  if (legacy && topics.length !== 1) return reply(400, { error: 'Please reload the signup form' });
+  const apiKey = legacy ? env.BREVO_API_KEY : env.BREVO_TOPICS_API_KEY;
+  const templateId = legacy ? env.BREVO_LEGACY_DOI_TEMPLATE_ID : env.BREVO_DOI_TEMPLATE_ID;
+  if (!apiKey || !isId(templateId) || (legacy && !isId(env.BREVO_LIST_ID))) return unavailable();
+  let includeListIds;
+  try { includeListIds = legacy ? [Number(env.BREVO_LIST_ID)] : listIdsFor(env, topics); } catch { return unavailable(); }
   try {
-    const response = await fetch(BREVO_API, {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json', 'api-key': env.BREVO_API_KEY },
-      body: JSON.stringify({ email, listIds, updateEnabled: true, ...(attributes ? { attributes } : {}) }),
+    const response = await fetch('https://api.brevo.com/v3/contacts/doubleOptinConfirmation', {
+      method: 'POST', redirect: 'error',
+      headers: { 'Content-Type': 'application/json', 'api-key': apiKey },
+      body: JSON.stringify({
+        email, includeListIds, templateId: Number(templateId),
+        redirectionUrl: origin + '/updates/confirmed/', contactPixelTrackingConsent: false
+      }),
       signal: AbortSignal.timeout(10000)
     });
-    if (response.status === 201 || response.status === 204) return reply(200, { ok: true });
-    return reply(502, { error: 'Could not save your subscription. Please try again later.' });
+    if (response.status === 201) return reply(202, { ok: true, pending: true });
   } catch {
-    return reply(502, { error: 'Could not save your subscription. Please try again later.' });
+    // Comment NL: Geen providerantwoord, adres of foutdetails terugsturen of loggen.
   }
+  return reply(502, { error: 'Could not request confirmation. Please try again later.' });
 }
 
 export async function onRequestOptions() {
   return new Response(null, { headers: {
-    'Access-Control-Allow-Origin': 'https://pulseos.eu',
+    'Access-Control-Allow-Origin': origin,
     'Access-Control-Allow-Methods': 'POST, OPTIONS',
     'Access-Control-Allow-Headers': 'Content-Type'
   } });

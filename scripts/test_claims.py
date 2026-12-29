@@ -41,19 +41,31 @@ def public_text(html):
     return ' '.join(' '.join(parser.parts).split())
 
 
+# MARK: - Historische releasenotities
+# Comment NL: Apple noemt deze details bij één specifieke versie. Ze mogen niet
+# terugkomen in de actuele producttekst, metadata of een andere versiekaart.
+def check_release_claim(html, version, pattern):
+    cards = re.findall(r'<article class="fx-changelog-card">(.*?)</article>', html, re.S)
+    matches = [card for card in cards if re.search(pattern, public_text(card), re.I)]
+    assert len(re.findall(pattern, public_text(html), re.I)) == 1, (version, pattern)
+    assert len(matches) == 1 and f'class="fx-changelog-version">Version {version}</span>' in matches[0], version
+
+
 def main():
     args = argparse.ArgumentParser(description=__doc__)
     args.add_argument('--before', type=Path, help='Optional pre-edit website snapshot for preservation checks')
     before = args.parse_args().before
     pages = {app: (ROOT / app / 'index.html').read_text() for app in APPS}
     texts = {app: public_text(html) for app, html in pages.items()}
+    check_release_claim(pages['pulsefx'], '1.0.2', r'custom contract sizes')
+    check_release_claim(pages['pulsesidequest'], '1.1', r'\b92\b')
     forbidden = {
-        'pulsefx': r'notes per account|structured notes per account|custom contract sizes|\b[35] (free alerts|accounts)\b|weeks free',
+        'pulsefx': r'notes per account|structured notes per account|\b[35] (free alerts|accounts)\b|weeks free',
         'pulsevinyl': r'pre-orders?|pre-order alerts|never miss|always first|unlimited scans|always free|\b10 (owned|wanted)|days free',
         'pulserecipes': r'any recipe site|any website|20 recipes|extra photos|import recipe text from photos',
         'pulsereflect': r'free.writ|unlimited entries|mood tracking|mood logs|morning and evening modes|monthly look-back|Monday|quarterly|unlimited custom questions',
         'pulsewiish': r'any shop|any URL|all features included|every feature included|\b20 items|real.time|lock screen|Aurora|Rose and Forest',
-        'pulsesidequest': r'\b(72|92)\b|unlimited custom sidequests|up to five|5-, 15- or 30-minute',
+        'pulsesidequest': r'\b72\b|unlimited custom sidequests|up to five|5-, 15- or 30-minute',
         'pulselift': r'1RM|filter by equipment|coming soon',
         'pulsehabits': r'coming soon',
     }
@@ -67,7 +79,7 @@ def main():
     recipes_features = re.search(r'<section\b(?=[^>]*id="features")[^>]*>.*?</section>', pages['pulserecipes'], re.S)[0]
     assert 'Recipe-generated shopping lists require Premium' in recipes_features
     assert 'Review and edit before saving' in recipes_features
-    assert 'Website prices may not be up to date.' in texts['pulsefx']
+    assert 'Prices may change. Always confirm the current price in the app before purchasing.' in texts['pulsefx']
     assert 'paused' in texts['pulselift'].lower()
     assert 'if development resumes' in texts['pulselift']
     assert 'in development' in texts['pulsehabits']
@@ -88,10 +100,16 @@ def main():
             assert (ROOT / name).read_bytes() == (before / name).read_bytes(), f'Changed preserved file: {name}'
         for app, current in pages.items():
             previous = (before / app / 'index.html').read_text()
+            # Comment NL: Ontbrekende versies mogen ertussen komen. Behoud alle bestaande labels en hun volgorde.
+            labels = r'<span class="fx-changelog-version">(.*?)</span>'
+            old = re.findall(labels, previous)
+            new = re.findall(labels, current)
+            assert [label for label in new if label in old] == old, app
+            versions = [tuple(map(int, label.split()[1].split('.'))) for label in new]
+            assert versions == sorted(set(versions), reverse=True), app
             for pattern in (
                 r'<[^>]*data-price-plan="[^"]+"[^>]*>.*?</(?:div|span)>',
                 r'<p class="price-disclaimer">.*?</p>',
-                r'<span class="fx-changelog-version">.*?</span>',
                 r'href="https://apps.apple.com/[^"]+"',
             ):
                 assert re.findall(pattern, previous, re.S) == re.findall(pattern, current, re.S), (app, pattern)

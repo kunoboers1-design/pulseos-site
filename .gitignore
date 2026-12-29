@@ -9,3 +9,8 @@ node_modules/
 *.sqlite-wal
 *.sqlite-shm
 *.p8
+.dev.vars
+.dev.vars.*
+.wrangler/
+.preview/
+.email-previews/

@@ -3,17 +3,47 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>PulseVinyl • PulseOS</title>
-  <meta
-    name="description"
-    content="Scan your Apple Music library for vinyl and CD releases. Track individual copies, build a wantlist and collect with Discogs or barcodes in PulseVinyl."
-  />
+  <title>PulseVinyl – Vinyl Record Collection App &amp; Apple Music Scanner</title>
+  <meta name="description" content="Import a Discogs collection on iPhone or iPad, scan record barcodes and match Apple Music albums to vinyl and CD editions. Track each copy in PulseVinyl." />
+  <link rel="canonical" href="https://pulseos.eu/pulsevinyl/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="PulseOS" />
+  <meta property="og:url" content="https://pulseos.eu/pulsevinyl/" />
+  <meta property="og:title" content="PulseVinyl – Vinyl Record Collection App &amp; Apple Music Scanner" />
+  <meta property="og:description" content="Import a Discogs collection on iPhone or iPad, scan record barcodes and match Apple Music albums to vinyl and CD editions. Track each copy in PulseVinyl." />
+  <meta property="og:image" content="https://pulseos.eu/images/PulseVN.png" />
+  <meta property="og:image:alt" content="PulseVinyl app icon" />
+  <meta name="twitter:card" content="summary" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "@id": "https://pulseos.eu/pulsevinyl/#app",
+  "name": "PulseVinyl",
+  "url": "https://pulseos.eu/pulsevinyl/",
+  "description": "Import a Discogs collection on iPhone or iPad, scan record barcodes and match Apple Music albums to vinyl and CD editions. Track each copy in PulseVinyl.",
+  "image": "https://pulseos.eu/images/PulseVN.png",
+  "applicationCategory": "MusicApplication",
+  "operatingSystem": [
+    "iOS",
+    "iPadOS"
+  ],
+  "downloadUrl": "https://apps.apple.com/nl/app/pulse-vinyl/id6772808092",
+  "author": {
+    "@type": "Person",
+    "name": "Kuno Boers",
+    "url": "https://pulseos.eu/about/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "@id": "https://pulseos.eu/#organization",
+    "name": "PulseOS",
+    "url": "https://pulseos.eu/"
+  }
+}
+  </script>
   <meta name="theme-color" content="#0a080e" />
   <meta name="apple-itunes-app" content="app-id=6772808092" />
-  <meta property="og:title" content="PulseVinyl • PulseOS" />
-  <meta property="og:description" content="Scan your Apple Music library for vinyl and CD releases. Track individual copies, build a wantlist and collect with Discogs or barcodes in PulseVinyl." />
-  <meta property="og:type" content="website" />
-  <meta property="og:url" content="https://pulseos.eu/pulsevinyl/" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,700;12..96,800&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet" />
@@ -21,14 +51,17 @@
   <link rel="icon" type="image/png" href="/pulseos-logo.png" />
   <link rel="apple-touch-icon" href="/pulseos-logo.png" />
   <meta name="apple-mobile-web-app-title" content="PulseOS" />
-  <meta property="og:image" content="https://pulseos.eu/images/PulseVN.png" />
-  <meta name="twitter:card" content="summary" />
   <style>
     /* ── PulseVinyl accent ── */
     :root { --vinyl: #C46EFF; --page-accent: #C46EFF; }
 
-    /* Comment NL: De directe changeloglink houdt ruimte vrij voor de vaste navigatie. */
-    .vinyl-page #changelog { scroll-margin-top: 95px; }
+    /* MARK: - Versie en directe links */
+    /* Comment NL: Houd de uitklapkop van het wijzigingsoverzicht onder de vaste navigatie. */
+    .vinyl-page #changelog { scroll-margin-top: 150px; }
+    .vinyl-page #discogs-import { scroll-margin-top: 95px; }
+    .vinyl-page .fx-changelog-version,
+    .vinyl-page .fx-hero-copy .vinyl-kicker { color: color-mix(in srgb, var(--vinyl) 68%, var(--text)); }
+    .vinyl-kicker a { text-decoration: underline; text-underline-offset: 4px; }
 
     /* ── Step number circles ── */
     .vinyl-step-num {
@@ -313,6 +346,7 @@
         <a class="wordmark" href="/" aria-label="PulseOS home">PULSE<em>OS</em></a>
         <div class="nav-links">
           <a href="/#apps">Apps</a>
+          <a href="/blog/">Blog</a>
           <a class="pill-btn" href="/support/">Support</a>
 
           <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme"></button>
@@ -324,13 +358,12 @@
 
 
   <main class="fx-page vinyl-page"><section class="fx-hero product-hero" id="appHero"><div class="container product-hero-grid"><div class="fx-hero-copy">
-          <p class="eyebrow">PulseVinyl</p>
-          <h1>Your music, on record.</h1>
+          <h1><span class="eyebrow">PulseVinyl</span> Track your vinyl and CDs.</h1>
           <p class="fx-lead">
-            Connect Apple Music and scan your albums for vinyl and CD releases. Track each copy you own, build your wantlist, or start a collection with Discogs and barcodes — even without Apple Music.
+            Import the vinyl and CDs you choose from Discogs, scan barcodes or find physical releases from your Apple Music library. Track each copy you own and build your wantlist, even without Apple Music.
           </p>
 
-          <p class="vinyl-kicker">Version 1.3.0 · iPhone &amp; iPad</p>
+          <p class="vinyl-kicker"><a href="#changelog" aria-label="What’s new in Version 1.4.0">Version 1.4.0</a> · iPhone &amp; iPad</p>
 
           <div class="fx-hero-actions">
             <a class="hero-button" href="https://apps.apple.com/nl/app/pulse-vinyl/id6772808092" target="_blank" rel="noopener noreferrer">Download on the App Store</a>
@@ -338,7 +371,7 @@
           </div>
 
 
-        </div><div class="product-preview" id="screenshots"><div class="product-device"><span class="product-island" aria-hidden="true"></span><img id="product-screen" src="/images/pulsevinyl-home-20260907.jpg" alt="Home" width="640" height="1384" fetchpriority="high"></div><p class="preview-caption" id="preview-caption" aria-live="polite">Home</p><div class="screen-picker" role="group" aria-label="Choose an app screenshot"><button type="button" class="screen-choice" data-screen-src="/images/pulsevinyl-home-20260907.jpg" data-screen-label="Home" aria-controls="product-screen" aria-pressed="true">Home</button><button type="button" class="screen-choice" data-screen-src="/images/pulsevinyl-library-20260907.jpg" data-screen-label="Library" aria-controls="product-screen" aria-pressed="false">Library</button><button type="button" class="screen-choice" data-screen-src="/images/pulsevinyl-album-20260907.jpg" data-screen-label="Album Detail" aria-controls="product-screen" aria-pressed="false">Album Detail</button><button type="button" class="screen-choice" data-screen-src="/images/pulsevinyl-radar-20260907.jpg" data-screen-label="Release Radar" aria-controls="product-screen" aria-pressed="false">Release Radar</button><button type="button" class="screen-choice" data-screen-src="/images/pulsevinyl-collection-20260907.jpg" data-screen-label="Collection" aria-controls="product-screen" aria-pressed="false">Collection</button><button type="button" class="screen-choice" data-screen-src="/images/pulsevinyl-recognition-20260907.jpg" data-screen-label="Music Recognition" aria-controls="product-screen" aria-pressed="false">Music Recognition</button></div></div></div></section><div class="container product-layout"><aside class="product-sidebar"><p>PulseVinyl</p><nav aria-label="On this page"><a href="#appHero">Overview</a><a href="#features">Features</a><a href="#how-it-works">How it works</a><a href="#privacy">Privacy</a><a href="#pricing">Pricing</a><a href="#changelog">Changelog</a><a href="#product-details">More details</a></nav><a class="back-to-apps" href="/#apps">← All apps</a></aside><div class="product-content"><section class="fx-section" id="features">
+        </div><div class="product-preview" id="screenshots"><div class="product-device"><span class="product-island" aria-hidden="true"></span><img id="product-screen" src="/images/pulsevinyl-home-20260907.jpg" alt="Home" width="640" height="1384" fetchpriority="high"></div><p class="preview-caption" id="preview-caption" aria-live="polite">Home</p><div class="screen-picker" role="group" aria-label="Choose an app screenshot"><button type="button" class="screen-choice" data-screen-src="/images/pulsevinyl-home-20260907.jpg" data-screen-label="Home" aria-controls="product-screen" aria-pressed="true">Home</button><button type="button" class="screen-choice" data-screen-src="/images/pulsevinyl-library-20260907.jpg" data-screen-label="Library" aria-controls="product-screen" aria-pressed="false">Library</button><button type="button" class="screen-choice" data-screen-src="/images/pulsevinyl-album-20260907.jpg" data-screen-label="Album Detail" aria-controls="product-screen" aria-pressed="false">Album Detail</button><button type="button" class="screen-choice" data-screen-src="/images/pulsevinyl-radar-20260907.jpg" data-screen-label="Release Radar" aria-controls="product-screen" aria-pressed="false">Release Radar</button><button type="button" class="screen-choice" data-screen-src="/images/pulsevinyl-collection-20260907.jpg" data-screen-label="Collection" aria-controls="product-screen" aria-pressed="false">Collection</button><button type="button" class="screen-choice" data-screen-src="/images/pulsevinyl-recognition-20260907.jpg" data-screen-label="Music Recognition" aria-controls="product-screen" aria-pressed="false">Music Recognition</button></div></div></div></section><div class="container product-layout"><aside class="product-sidebar"><p>PulseVinyl</p><nav aria-label="On this page"><a href="#appHero">Overview</a><a href="#features">Features</a><a href="#how-it-works">How it works</a><a href="#privacy">Privacy</a><a href="#pricing">Pricing</a><a href="#changelog">Changelog</a><a href="#faq">FAQ</a><a href="#product-details">More details</a></nav><a class="back-to-apps" href="/#apps">← All apps</a></aside><div class="product-content"><section class="fx-section" id="features">
       <div class="container">
         <div class="fx-section-heading">
           <p class="section-label">Features</p>
@@ -362,8 +395,16 @@
             </ul>
           </div></details>
 
+          <details class="feature-row"><summary id="discogs-import">Import from Discogs</summary><div class="feature-row-body">
+            <p>Connect Discogs during setup or in Settings. Preview your vinyl and CDs, review the selection and tap Import to Owned.</p>
+            <ul>
+              <li>PulseVinyl recognises editions already in Owned</li>
+              <li>Choose which releases to add within your plan’s collection limits</li>
+            </ul>
+          </div></details>
+
           <details class="feature-row"><summary>Collect Without Apple Music</summary><div class="feature-row-body">
-            <p>Start with the records and CDs on your shelf. Search Discogs or scan a barcode to build your collection without connecting a music library.</p>
+            <p>Search Discogs, scan a barcode or import selected releases from your Discogs collection without connecting a music library.</p>
           </div></details>
 
           <details class="feature-row"><summary>Barcode Scanner</summary><div class="feature-row-body">
@@ -374,7 +415,7 @@
           </div></details>
 
           <details class="feature-row"><summary>Music Recognition</summary><div class="feature-row-body">
-            <p>Identify nearby music with Shazam and check vinyl and CD release matches for the single and its album.</p>
+            <p>Identify nearby music with Shazam and check vinyl and CD matches for the single and its album. After recognition or a manual search, choose the exact single, EP or maxi-single for Owned or Wanted.</p>
             <ul>
               <li>Powered by Apple’s ShazamKit</li>
               <li>Save recognition attempts offline; checks resume when you are online with the app open</li>
@@ -397,7 +438,11 @@
           </div></details>
 
           <details class="feature-row"><summary>Make Your Collection Yours</summary><div class="feature-row-body">
-            <p>Switch between cover art and spinning discs, customize artwork, and share a collection photo or video with a choice of record walls.</p>
+            <p>Switch between cover art and spinning discs, customise artwork, and share a collection photo or video. PulseVinyl remembers the disc you chose and its position beside the sleeve for each album.</p>
+            <ul>
+              <li>See 7-, 10- and 12-inch records at different sizes when format details are available</li>
+              <li>Explore liquid, sand, glitter and interactive Afterglow effects on supported pressings</li>
+            </ul>
           </div></details>
 
           <details class="feature-row"><summary>Export &amp; CSV — Pro</summary><div class="feature-row-body">
@@ -412,7 +457,6 @@
             <ul>
               <li>Vinyl of the Day and playback information at a glance</li>
               <li>Check the last successful iCloud transfer and refresh sync status in Settings</li>
-              <li>Optional Discogs account connection for lookups</li>
             </ul>
           </div></details>
         </div>
@@ -480,7 +524,29 @@
         <p class="price-status" data-price-status role="status" aria-live="polite" aria-atomic="true"></p>
         <p class="price-disclaimer">Prices are based on your selected App Store region and may change at any time. Website prices may not be up to date. Always check the current price shown in the app before purchasing.</p>
       </div>
-    </section><div class="product-details" id="product-details"><details class="product-disclosure"><summary>Highlights</summary><section id="product-section-1" class="fx-section">
+    </section>
+    <!-- app-guides -->
+    <section class="fx-section" id="faq" aria-labelledby="faq-title">
+      <div class="fx-section-heading">
+        <p class="section-label">FAQ</p>
+        <h2 id="faq-title">Questions about PulseVinyl.</h2>
+      </div>
+      <div>
+        <details class="feature-row" open>
+          <summary>How do I import my Discogs collection on iPhone?</summary>
+          <div class="feature-row-body"><p>Connect Discogs in Settings or during setup. In the import preview, review the editions and deselect any you want to skip. Tap Import to Owned. Check your <a href="#pricing">collection limits</a> before importing a large batch.</p></div>
+        </details>
+        <details class="feature-row">
+          <summary>Can I catalogue records without Apple Music?</summary>
+          <div class="feature-row-body"><p>Yes. Scan a sleeve barcode, search Discogs by artist and title or <a href="#discogs-import">import from Discogs</a>. Apple Music is only needed to look for physical matches from your music library.</p></div>
+        </details>
+        <details class="feature-row">
+          <summary>How do I tell two pressings of the same album apart?</summary>
+          <div class="feature-row-body"><p>Compare the catalogue number and format on the sleeve with the release details. PulseVinyl recognises editions already in Owned and lets you keep track of separate copies.</p></div>
+        </details>
+      </div>
+    </section>
+    <div class="product-details" id="product-details"><details class="product-disclosure"><summary>Highlights</summary><section id="product-section-1" class="fx-section">
       <div class="container">
         <div class="fx-section-heading">
           <p class="section-label">Highlights</p>
@@ -491,7 +557,7 @@
           <article class="fx-highlight-card">
             <span class="vinyl-kicker">Discogs</span>
             <h3>Find physical release matches.</h3>
-            <p>Scan albums against Discogs data to find matching vinyl and CD releases where available.</p>
+            <p>Check the original format and barcode, then fill in missing details from the matching Discogs edition while keeping your own edits.</p>
           </article>
 
           <article class="fx-highlight-card">
@@ -519,20 +585,20 @@
 
           <article class="fx-step-card">
             <span class="vinyl-step-num">1</span>
-            <h3>Connect Apple Music</h3>
-            <p>Grant read access to your Apple Music library — no separate PulseOS account or login required.</p>
+            <h3>Choose where to start</h3>
+            <p>Connect Discogs to see your existing collection, grant read access to Apple Music, or start with a barcode.</p>
           </article>
 
           <article class="fx-step-card">
             <span class="vinyl-step-num">2</span>
-            <h3>Scan for vinyl &amp; CD</h3>
-            <p>PulseVinyl checks each album in your library against the Discogs database to find vinyl and CD releases.</p>
+            <h3>Review the editions</h3>
+            <p>Preview your Discogs collection or check the physical releases that match your albums and barcodes.</p>
           </article>
 
           <article class="fx-step-card">
             <span class="vinyl-step-num">3</span>
             <h3>Build your collection</h3>
-            <p>Save individual vinyl and CD copies to Owned, or add your next finds to Wanted. You can also build your collection directly with Discogs and barcodes, without Apple Music.</p>
+            <p>Import selected editions into Owned. Keep track of each copy and save your next finds to Wanted.</p>
           </article>
 
         </div>
@@ -548,8 +614,7 @@
           <span class="vinyl-kicker">Discogs API</span>
           <h3>Physical release information</h3>
           <p>
-            PulseVinyl uses the Discogs API to find vinyl and CD release matches, look up barcodes, and estimate collection value where data is available. You can optionally connect your own Discogs account — this is
-            used only for those lookups, not to sync or upload your PulseVinyl collection to Discogs.
+            PulseVinyl uses the Discogs API to find vinyl and CD release matches, look up barcodes, and estimate collection value where data is available. Connect your Discogs account during setup or in Settings to preview your collection and choose which releases to import.
           </p>
           <a class="btn btn-ghost" href="https://www.discogs.com/settings/developers" target="_blank" rel="noopener noreferrer">
             Discogs Developer Settings →
@@ -608,7 +673,7 @@
             </div>
             <div class="vinyl-service-row">
               <strong>Discogs</strong>
-              <span>Release information, barcode matching, artwork and marketplace prices. Optional account connection tokens are stored securely in the iPhone Keychain.</span>
+              <span>Release information, barcode matching, artwork and marketplace prices. If you connect your account, you can preview your collection and import selected releases. PulseVinyl stores the access token in your device’s Keychain.</span>
             </div>
             <div class="vinyl-service-row">
               <strong>MusicBrainz &amp; Cover Art Archive</strong>
@@ -645,7 +710,7 @@
 
           <article class="fx-info-card">
             <h3>Description</h3>
-            <p>PulseVinyl connects your Apple Music library to vinyl and CD releases using Discogs. Track individual copies, build a wantlist, identify music with Shazam and view estimated collection values where data is available. You can also collect without Apple Music using Discogs search and barcodes, customize artwork, and share collection photos or videos. Release matches do not guarantee shop stock. Pro adds more collection capacity and CSV export.</p>
+            <p>Find vinyl and CD editions through Apple Music, Shazam, Discogs or a barcode. You can also import selected releases from your Discogs collection without Apple Music. Track individual copies, build a wantlist, customise artwork and share collection photos or videos. Estimated values depend on available pricing data. Release matches do not guarantee shop stock. Pro adds more collection capacity and CSV export.</p>
           </article>
 
           <article class="fx-info-card">
@@ -671,6 +736,30 @@
           <h2>Recent updates.</h2>
         </div>
         <div class="fx-changelog" id="changelog">
+          <article class="fx-changelog-card">
+            <span class="fx-changelog-version">Version 1.4.0</span>
+            <h3><time datetime="2026-12-28">28 December 2026</time></h3>
+            <ul>
+              <li>Preview your Discogs collection and import selected releases into Owned. PulseVinyl recognises editions you already own</li>
+              <li>Choose the precise single, EP or maxi-single for Owned or Wanted after music recognition or manual search</li>
+              <li>Disc sizes now reflect available 7-, 10- and 12-inch format metadata</li>
+              <li>More physical record effects, including liquid, sand, glitter and interactive Afterglow for supported pressings</li>
+              <li>View original format information and barcodes, and fill missing metadata from the matching Discogs edition without replacing personal edits</li>
+              <li>Remember the chosen disc and its position relative to the cover for each album, with matching glow colours in shared videos</li>
+              <li>Refreshed interactive onboarding and updated translations</li>
+            </ul>
+          </article>
+
+          <article class="fx-changelog-card">
+            <span class="fx-changelog-version">Version 1.3.1</span>
+            <h3><time datetime="2026-11-21">21 November 2026</time></h3>
+            <ul>
+              <li>Improved Discogs matching for vinyl colours and patterns, including Peach and Periwinkle</li>
+              <li>Choose custom colours with a spectrum, slider or hex code</li>
+              <li>Reuse saved Discogs colour details from previous scans while preserving personal colour choices</li>
+            </ul>
+          </article>
+
           <article class="fx-changelog-card">
             <span class="fx-changelog-version">Version 1.3.0</span>
             <h3><time datetime="2026-11-09">9 November 2026</time></h3>

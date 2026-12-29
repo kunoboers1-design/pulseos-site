@@ -242,7 +242,23 @@ body.site-refresh { --max-width: 1160px; --muted: color-mix(in srgb, var(--text)
   .policy-sidebar { position: static; max-height: 175px; margin-bottom: 24px; border-block: 1px solid var(--line); }
   .policy-sidebar nav { display: grid; grid-template-columns: 1fr 1fr; gap: 3px 14px; }
 }
+/* MARK: - Compacte navigatie met bloglink */
+@media (max-width: 430px) {
+  .site-refresh .site-header .container { width: calc(100% - 28px); }
+  .site-refresh .nav-links { gap: 10px; }
+  .site-refresh .nav-links a { letter-spacing: 0; }
+  .site-refresh .pill-btn { padding-inline: 8px; }
+}
+@media (max-width: 370px) {
+  .site-refresh .nav-links { gap: 8px; }
+  .site-refresh .nav-links a { font-size: 12px; }
+  .site-refresh .nav-inner .wordmark { font-size: 14px; letter-spacing: 1px; }
+  .site-refresh .nav-links .pill-btn { border: 0; padding-inline: 0; }
+}
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   .site-refresh *, .site-refresh *::before, .site-refresh *::after { animation: none !important; transition: none !important; }
 }
+
+/* MARK: - Rechtstreekse links naar releasenotities */
+.site-refresh .product-disclosure #changelog { scroll-margin-top: 150px; }

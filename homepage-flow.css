@@ -171,7 +171,7 @@
   .nav-r a { font-size: 14px; }
   .nav-r .pill-btn { padding: 8px 12px; }
   .wordmark { font-size: 16px; letter-spacing: 2px; }
-  .hero.hero-center { display: flex; align-items: flex-start; padding: 120px 24px 35px; }
+  .hero.hero-center { display: flex; align-items: flex-start; padding: 120px 24px 35px; overflow-x: clip; }
   .hero-center .hero-h1 { font-size: clamp(64px, 17vw, 100px); }
   .hero-center .hero-eyebrow { font-size: 12px; letter-spacing: 1px; margin-bottom: 24px; }
   .hero-center .hero-p { font-size: 24px; }
@@ -181,6 +181,12 @@
   .hero-screen .iphone-device { padding: 4px; border-radius: 24px; }
   .hero-screen .iphone-display { border-radius: 18px; }
   .hero-center .hero-scroll-inline { margin-top: 20px; }
+}
+@media (max-width: 380px) {
+  .home-flow nav { padding-inline: 14px; }
+  .nav-r { gap: 10px; }
+  .nav-r a { font-size: 13px; letter-spacing: 0; }
+  .nav-r .pill-btn { padding-inline: 9px; }
 }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }

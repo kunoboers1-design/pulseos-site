@@ -3,7 +3,7 @@
     {
       slug: 'pulsefx',
       name: 'PulseFX',
-      tagline: 'Lot size, account tracking & trading structure',
+      tagline: 'Forex lot sizes, accounts & trade journal',
       icon: '/images/PulseFX.png',
       url: '/pulsefx/',
       live: true,
@@ -19,7 +19,7 @@
     {
       slug: 'pulserecipes',
       name: 'Pulse Recipes',
-      tagline: 'Clean meals, macros & recipe management',
+      tagline: 'Save recipes and adjust serving sizes',
       icon: '/images/PulseRC.png',
       url: '/pulserecipes/',
       live: true,
@@ -35,7 +35,7 @@
     {
       slug: 'pulsewiish',
       name: 'PulseWiish',
-      tagline: 'Wishlist & shopping list management',
+      tagline: 'Wishlists from product links or photos',
       icon: '/images/PulseWW.png',
       url: '/pulsewiish/',
       live: true,
@@ -47,7 +47,6 @@
       icon: '/images/PulseLF.png',
       url: '/pulselift/',
       live: false,
-      progress: 70,
     },
     {
       slug: 'pulsesidequest',
@@ -237,7 +236,7 @@
               </span>` : ''}
               <div class="also-by-card-footer">
                 <span class="also-by-badge ${app.live ? 'also-by-badge--live' : 'also-by-badge--soon'}">
-                  ${app.live ? '<span class="also-by-live-dot" aria-hidden="true"></span>Live' : app.slug === 'pulselift' ? 'Soon live' : 'Coming soon'}
+                  ${app.live ? '<span class="also-by-live-dot" aria-hidden="true"></span>Live' : app.slug === 'pulselift' ? 'Paused' : 'In development'}
                 </span>
                 <span class="also-by-arrow">→</span>
               </div>
