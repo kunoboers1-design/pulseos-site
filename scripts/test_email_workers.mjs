@@ -24,6 +24,12 @@ const config = { cf: false, workers: [{
   },
   async outboundService(request) {
     requests.push({ url: request.url, method: request.method, body: await request.text() });
+    if (request.url === 'https://api.brevo.com/v3/contacts/lists?limit=50') {
+      return Response.json({ lists: Object.values(mapping).map(id => ({ id, name: selection.email })) });
+    }
+    if (request.url === 'https://api.brevo.com/v3/smtp/templates/88') {
+      return Response.json({ isActive: true, htmlContent: '<a href="{{ params.DOIurl }}">test-topics</a>' });
+    }
     if (request.url !== endpoint) return new Response(null, { status: 500 });
     if (status === 307) return Response.redirect('https://example.invalid/unexpected', 307);
     if (status === 400) return Response.json({
@@ -44,15 +50,18 @@ const config = { cf: false, workers: [{
   ]
 }] };
 const runtime = new Miniflare(convertV4MiniflareOptions ? convertV4MiniflareOptions(config) : config);
-const submit = (bearer, target = url) => runtime.dispatchFetch(target, {
+const submit = (bearer, target = url, body = selection) => runtime.dispatchFetch(target, {
   method: 'POST', headers: { Origin: origin, 'Content-Type': 'application/json', ...(bearer && { Authorization: 'Bearer ' + bearer }) },
-  body: JSON.stringify(selection)
+  body: JSON.stringify(body)
 });
 try {
   const options = await runtime.dispatchFetch(url, { method: 'OPTIONS' });
   assert.equal(options.headers.get('Allow'), 'POST, OPTIONS');
   for (const invalid of ['x'.repeat(40), digest]) assert.equal((await submit(invalid)).status, 403);
   assert.equal((await submit(token, 'https://preview.example.invalid/api/subscribe')).status, 403);
+  const check = { check: 'configuration' };
+  assert.equal((await submit(null, url, check)).status, 400);
+  assert.equal((await submit(token, url, { ...check, email: selection.email })).status, 400);
   assert.equal(requests.length, 0);
 
   const accepted = await submit();
@@ -76,8 +85,17 @@ try {
   }
   // Comment NL: Zelfs de beheerder ontvangt geen fouttekst of onbekende code van de provider.
   status = 400;
-  assert.deepEqual((await (await submit(token)).json()).diagnostic,
+  const rejected = await submit(token);
+  assert.equal(rejected.status, 422);
+  assert.deepEqual((await rejected.json()).diagnostic,
     { status, code: 'invalid_parameter', categories: ['template', 'inactive'] });
+  requests.length = 0;
+  assert.deepEqual(await (await submit(token, url, check)).json(), {
+    lists: { status: 200, complete: true }, template: { status: 200, active: true, link: true },
+    emptyRequest: { status, code: 'invalid_parameter', categories: ['template', 'inactive'] }
+  });
+  assert.deepEqual(requests.filter(req => req.method === 'POST'), [{ url: endpoint, method: 'POST', body: '{}' }]);
+  assert.equal(requests.length, 3);
   status = 503;
   assert.deepEqual((await (await submit(token)).json()).diagnostic, { status, code: 'other', categories: [] });
   console.log('PASS: Pages signup, all topics, no redirects and no retries.');
