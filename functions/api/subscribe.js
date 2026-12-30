@@ -1,5 +1,6 @@
 // MARK: - Nieuwsbriefaanmelding
-// Comment NL: Alleen Brevo kan een inschrijving bevestigen. We verwijderen geen lijsten en heffen geen blokkades op.
+// Comment NL: Persoonlijke uitnodiging, zonder direct een abonnement toe te voegen. We verwijderen geen lijsten en heffen geen blokkades op.
+import { initializeConfirmations, messageFor, postBrevo, requestConfirmation } from '../../server/email-updates/confirmation.mjs';
 import { authorized } from '../../server/email-updates/authorization.mjs';
 import { apps, isId, listIdsFor } from '../../server/email-updates/topics.mjs';
 
@@ -74,6 +75,18 @@ async function checkConfiguration(env) {
   return reply(200, { lists, template, withoutEmail });
 }
 
+// MARK: - Afgeschermde controle zonder ontvanger of geldige link
+async function checkPersonalized(env) {
+  try {
+    const topics = [...Object.keys(apps), 'releases', 'blog'];
+    listIdsFor(env, topics);
+    const mail = messageFor(env, topics, '0'.repeat(64));
+    await initializeConfirmations(env.BREVO_DRAFTS);
+    const response = await postBrevo(env, 'smtp/email', mail);
+    return reply(200, { storage: true, withoutRecipient: await diagnostic(response) });
+  } catch { return unavailable(); }
+}
+
 // MARK: - Aanvraag bevestigingsmail
 export async function onRequestPost({ request, env }) {
   if (request.headers.has('Origin') && ![origin, new URL(request.url).origin].includes(request.headers.get('Origin'))) {
@@ -90,6 +103,7 @@ export async function onRequestPost({ request, env }) {
   try { body = await request.json(); } catch { return reply(400, { error: 'Invalid request' }); }
   if (!body || typeof body !== 'object' || Array.isArray(body)) return reply(400, { error: 'Invalid request' });
   if (diagnose && body.check === 'configuration' && Object.keys(body).length === 1) return checkConfiguration(env);
+  if (diagnose && body.check === 'personalized' && Object.keys(body).length === 1) return checkPersonalized(env);
   const email = typeof body.email === 'string' ? body.email.trim().toLowerCase() : '';
   if (email.length > 254 || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) return reply(400, { error: 'Invalid email' });
   const choices = body.preferences === undefined ? [] : body.preferences;
@@ -115,10 +129,20 @@ export async function onRequestPost({ request, env }) {
   if (legacy && topics.length !== 1) return reply(400, { error: 'Please reload the signup form' });
   const apiKey = legacy ? env.BREVO_API_KEY : env.BREVO_TOPICS_API_KEY;
   const templateId = legacy ? env.BREVO_LEGACY_DOI_TEMPLATE_ID : env.BREVO_DOI_TEMPLATE_ID;
-  if (!apiKey || !isId(templateId) || (legacy && !isId(env.BREVO_LIST_ID))) return unavailable();
+  if (!apiKey || (legacy && !isId(env.BREVO_LIST_ID))) return unavailable();
   let includeListIds;
   try { includeListIds = legacy ? [Number(env.BREVO_LIST_ID)] : listIdsFor(env, topics); } catch { return unavailable(); }
   try {
+    if (!legacy && env.BREVO_DRAFTS?.prepare) {
+      if (new URL(request.url).origin !== origin || env.BREVO_SENDER_EMAIL !== 'support@pulseos.eu') return unavailable();
+      const response = await requestConfirmation(env, email, [...new Set(topics)], includeListIds,
+        request.headers.get('CF-Connecting-IP') || 'unknown');
+      if (!response) return reply(429, { error: 'Please wait before requesting another email.' });
+      if (response.status !== 201) return failure(diagnose, response);
+      return reply(202, { ok: true, pending: true, personalized: true });
+    }
+    // Comment NL: Oud formulier en installaties zonder D1 behouden de bestaande dubbele bevestiging.
+    if (!isId(templateId)) return unavailable();
     // Comment NL: Pages accepteert 'manual' op onze compatibiliteitsdatum. Volg geen omleiding met de sleutel of het adres.
     const response = await fetch(confirmation, {
       method: 'POST', redirect: 'manual',

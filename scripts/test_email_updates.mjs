@@ -1,13 +1,14 @@
 // MARK: - Lokale integratietest
 // Comment NL: Alle HTTP-verzoeken blijven binnen deze test. Er worden geen adressen of accounts opgezocht.
 import assert from 'node:assert/strict';
-import { readFileSync } from 'node:fs';
+import { existsSync, readFileSync } from 'node:fs';
 import { DatabaseSync } from 'node:sqlite';
 import { createHash } from 'node:crypto';
 import { onRequestPost as subscribe } from '../functions/api/subscribe.js';
 import { onRequestPost as draft } from '../functions/api/email-draft.js';
 import { fingerprint, prepareCampaign, sourcePath } from '../server/email-updates/campaign.mjs';
 import { apps } from '../server/email-updates/topics.mjs';
+import { confirmationPreview, launchEmail, releaseEmail } from '../server/email-updates/templates.mjs';
 
 const read = path => readFileSync(new URL('../' + path, import.meta.url), 'utf8');
 const token = 'x'.repeat(40);
@@ -97,6 +98,26 @@ assert.ok(!(await failed.text()).includes(env.BREVO_TOPICS_API_KEY));
 offline = false;
 assert.ok(read('email-updates/confirm.html').includes('href="{{ params.DOIurl }}"'));
 assert.ok(read('dist/updates/confirmed/index.html').includes('Subscription confirmed'));
+
+// MARK: - Logo's van de gekozen onderwerpen
+const confirmation = read('email-updates/confirm.html');
+const liftIcon = 'https://pulseos.eu/images/PulseLF.png';
+const single = confirmationPreview(confirmation, ['pulselift']);
+assert.ok(single.includes(liftIcon) && single.includes('{{ params.DOIurl }}'));
+assert.ok(!single.includes('PulseVinyl') && !confirmation.includes(liftIcon));
+assert.ok(!confirmationPreview(confirmation, ['pulsevinyl', 'blog']).includes(liftIcon));
+const combined = confirmationPreview(confirmation, ['pulselift', 'pulsevinyl', 'pulselift', 'blog']);
+assert.equal(combined.split(liftIcon).length, 2);
+assert.ok(combined.includes('PulseVinyl') && combined.includes('Blog posts &#38; tips'));
+assert.throws(() => confirmationPreview(confirmation, ['unknown']));
+const all = confirmationPreview(confirmation, [...Object.keys(apps), 'blog', 'releases']);
+const paths = [...all.matchAll(/src="https:\/\/pulseos\.eu\/(images\/Pulse\w+\.png)"/g)].map(m => m[1]);
+assert.equal(new Set(paths).size, Object.keys(apps).length);
+for (const path of paths) assert.ok(existsSync(new URL('../dist/' + path, import.meta.url)), path);
+const sample = { app: 'pulselift', version: '0.1', appStoreUrl: 'https://apps.apple.com/nl/app/example/id123', intro: 'Example' };
+assert.ok(launchEmail(sample).html.includes(liftIcon));
+assert.ok(releaseEmail({ ...sample, changes: ['Example'] }).html.includes(liftIcon));
+assert.ok(!launchEmail({ ...sample, app: 'pulsevinyl' }).html.includes(liftIcon));
 
 // MARK: - Echte SQL-reservering in het geheugen, met een kleine D1-adapter
 const db = new DatabaseSync(':memory:');

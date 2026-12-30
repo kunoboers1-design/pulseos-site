@@ -41,15 +41,21 @@ const config = { cf: false, workers: [{
   modules: [
     { type: 'ESModule', path: 'mock.mjs', contents: `
       import { onRequestPost, onRequestOptions } from './functions/api/subscribe.js';
+      import { onRequest as confirm } from './functions/api/confirm.js';
       export default { fetch(request, env) {
+        if (new URL(request.url).search === '?remap') {
+          env = { ...env, BREVO_TOPIC_LIST_IDS: JSON.stringify({ ...JSON.parse(env.BREVO_TOPIC_LIST_IDS), pulsevinyl: 99 }) };
+        }
+        if (new URL(request.url).pathname === '/api/confirm') return confirm({ request, env });
         return request.method === 'OPTIONS' ? onRequestOptions() : onRequestPost({ request, env });
       } };` },
-    ...['functions/api/subscribe.js', 'server/email-updates/topics.mjs', 'server/email-updates/authorization.mjs'].map(path => ({
+    ...['functions/api/subscribe.js', 'functions/api/confirm.js', 'server/email-updates/confirmation.mjs',
+      'server/email-updates/templates.mjs', 'server/email-updates/topics.mjs', 'server/email-updates/authorization.mjs'].map(path => ({
       type: 'ESModule', path, contents: readFileSync(new URL('../' + path, import.meta.url), 'utf8')
     }))
   ]
 }] };
-const runtime = new Miniflare(convertV4MiniflareOptions ? convertV4MiniflareOptions(config) : config);
+let runtime = new Miniflare(convertV4MiniflareOptions ? convertV4MiniflareOptions(config) : config);
 const submit = (bearer, target = url, body = selection) => runtime.dispatchFetch(target, {
   method: 'POST', headers: { Origin: origin, 'Content-Type': 'application/json', ...(bearer && { Authorization: 'Bearer ' + bearer }) },
   body: JSON.stringify(body)
@@ -102,6 +108,103 @@ try {
   status = 503;
   assert.deepEqual((await (await submit(token)).json()).diagnostic, { status, code: 'other', categories: [] });
   console.log('PASS: Pages signup, all topics, no redirects and no retries.');
+} finally {
+  await runtime.dispose();
+}
+
+// MARK: - Persoonlijke aanmelding met lokale D1 en onderschepte Brevo-verzoeken
+const smtp = 'https://api.brevo.com/v3/smtp/email';
+const contacts = 'https://api.brevo.com/v3/contacts';
+const confirm = origin + '/api/confirm';
+const worker = config.workers[0];
+worker.d1Databases = ['BREVO_DRAFTS'];
+worker.bindings.BREVO_SENDER_EMAIL = 'support@pulseos.eu';
+worker.outboundService = async request => {
+  const body = await request.json();
+  requests.push({ url: request.url, body });
+  if (request.url === smtp && !body.to) return Response.json({ code: 'missing_parameter' }, { status: 400 });
+  if (status === 307) return Response.redirect('https://example.invalid/unexpected', 307);
+  if (request.url !== smtp && request.url !== contacts) return new Response(null, { status: 500 });
+  return new Response(null, { status });
+};
+runtime = new Miniflare(convertV4MiniflareOptions ? convertV4MiniflareOptions(config) : config);
+try {
+  requests.length = 0;
+  status = 201;
+  const db = await runtime.getD1Database('BREVO_DRAFTS');
+  const check = { check: 'personalized' };
+  assert.equal((await submit(null, url, check)).status, 400);
+  const probe = await submit(token, url, check);
+  assert.equal(probe.status, 200);
+  assert.equal((await probe.json()).withoutRecipient.code, 'missing_parameter');
+  assert.equal(requests.length, 1);
+  assert.equal(requests[0].body.to, undefined);
+  requests.length = 0;
+  const invite = async (index, apps, preferences = []) => {
+    const email = 'reader' + index + '@example.invalid';
+    const before = requests.length;
+    const response = await submit(null, url, { email, apps, preferences });
+    assert.equal(response.status, 202);
+    assert.deepEqual(await response.json(), { ok: true, pending: true, personalized: true });
+    assert.equal(requests.length, before + 1);
+    const mail = requests.at(-1);
+    assert.equal(mail.url, smtp);
+    assert.deepEqual(mail.body.to, [{ email, contactPixelTrackingConsent: false }]);
+    assert.deepEqual(Object.keys(mail.body).sort(), ['htmlContent', 'sender', 'subject', 'textContent', 'to']);
+    const { htmlContent, textContent } = mail.body;
+    assert.ok(!htmlContent.includes(email) && !htmlContent.includes('{{') && !textContent.includes(email));
+    const key = htmlContent.match(/href="https:\/\/pulseos\.eu\/updates\/verify\/#([0-9a-f]{64})"/)[1];
+    assert.ok(textContent.includes(key));
+    const stored = JSON.stringify(await db.prepare('SELECT * FROM email_confirmations').all());
+    assert.ok(!stored.includes(email) && !stored.includes(key) && !stored.includes('pulsevinyl'));
+    return { key, email, htmlContent };
+  };
+  const verify = (key, action = 'review', extra = {}) => submit(null, confirm, { token: key, action, ...extra });
+  const first = await invite(1, ['pulselift', 'pulsevinyl', 'pulselift']);
+  assert.ok(first.htmlContent.includes('PulseLF.png') && first.htmlContent.includes('PulseVN.png'));
+  assert.ok(!first.htmlContent.includes('PulseFX') && !first.htmlContent.includes('Blog posts'));
+  assert.equal((await submit(null, url, { email: first.email, apps: ['pulsevinyl'] })).status, 429);
+  assert.equal((await runtime.dispatchFetch(confirm)).status, 405);
+  assert.equal((await verify(first.key, 'confirm', { topics: ['pulsefx'] })).status, 400);
+  assert.equal((await verify('f'.repeat(64), 'confirm')).status, 410);
+  assert.equal((await runtime.dispatchFetch(confirm, { method: 'POST', headers: { Origin: 'https://example.invalid',
+    'Content-Type': 'application/json' }, body: JSON.stringify({ token: first.key, action: 'confirm' }) })).status, 403);
+  assert.equal((await submit(null, confirm + '?remap', { token: first.key, action: 'confirm' })).status, 410);
+  for (let i = 0; i < 2; i++) {
+    const review = await (await verify(first.key)).json();
+    assert.deepEqual(review.choices.map(row => row.name), ['PulseLift', 'PulseVinyl']);
+    assert.ok(!JSON.stringify(review).includes(first.email));
+  }
+  assert.equal(requests.length, 1);
+  status = 204;
+  const received = await Promise.all([verify(first.key, 'confirm'), verify(first.key, 'confirm')]);
+  assert.deepEqual(received.map(response => response.status).sort(), [200, 410]);
+  assert.equal(requests.length, 2);
+  assert.deepEqual(requests[1], { url: contacts, body: { email: first.email, listIds: [7, 2], updateEnabled: true } });
+  assert.equal((await verify(first.key)).status, 410);
+  const log = await db.prepare('SELECT * FROM email_confirmations_log').first();
+  assert.ok(!JSON.stringify(log).includes(first.email));
+  assert.deepEqual(JSON.parse(log.topics), ['pulselift', 'pulsevinyl']);
+  status = 201;
+  const solo = await invite(2, ['pulsevinyl']);
+  assert.ok(!solo.htmlContent.includes('PulseLift'));
+  await db.prepare('UPDATE email_confirmations SET created = 0').run();
+  assert.equal((await verify(solo.key, 'confirm')).status, 410);
+  const all = await invite(3, selection.apps, selection.preferences);
+  assert.equal((await (await verify(all.key)).json()).choices.length, 10);
+  assert.equal((await verify(all.key, 'confirm')).status, 200);
+  assert.deepEqual(requests.at(-1).body.listIds, Object.values(mapping));
+  const blog = await invite(4, [], ['blog']);
+  assert.ok(!blog.htmlContent.includes('PulseLift') && blog.htmlContent.includes('updates-blog.png'));
+  status = 503;
+  assert.equal((await verify(blog.key, 'confirm')).status, 503);
+  assert.equal((await verify(blog.key, 'confirm')).status, 410);
+  status = 307;
+  const count = requests.length;
+  assert.equal((await submit()).status, 502);
+  assert.equal(requests.length, count + 1);
+  assert.equal(requests.at(-1).url, smtp);
+  console.log('PASS: personal messages, single, mixed and all topics, encrypted D1, expiry, consent, no replay, no redirect.');
 } finally {
   await runtime.dispose();
 }

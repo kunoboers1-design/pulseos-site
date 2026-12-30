@@ -3,10 +3,12 @@
 import assert from 'node:assert/strict';
 import { createRequire } from 'node:module';
 import { onRequestPost } from '../functions/api/subscribe.js';
+import { confirmationEmail, site, topicRows } from '../server/email-updates/templates.mjs';
 import { apps } from '../server/email-updates/topics.mjs';
 
-const { chromium } = createRequire(import.meta.url)(process.env.PLAYWRIGHT_PATH || 'playwright');
-const browser = await chromium.launch({ headless: true });
+const { chromium, webkit } = createRequire(import.meta.url)(process.env.PLAYWRIGHT_PATH || 'playwright');
+const engine = process.env.EMAIL_BROWSER === 'webkit' ? webkit : chromium;
+const browser = await engine.launch({ headless: true });
 const baseURL = 'http://127.0.0.1:8767';
 const env = { BREVO_TOPICS_API_KEY: 'test', BREVO_DOI_TEMPLATE_ID: '99',
   BREVO_TOPIC_LIST_IDS: JSON.stringify({ pulsefx: 1, pulsevinyl: 2, releases: 9, blog: 10 }) };
@@ -101,8 +103,51 @@ try {
       assert.ok(await page.evaluate(() => [...document.images].every(img => img.naturalWidth > 0)));
     }
   }
+  // MARK: - Vergelijk de inhoud van de persoonlijke mail met het overzicht en de bevestiging
+  const actions = [];
+  const dummy = '1'.repeat(64);
+  const local = '/updates/verify/#' + dummy;
+  let topics;
+  await page.route('**/api/confirm', async route => {
+    const { action, token } = route.request().postDataJSON();
+    assert.equal(token, dummy);
+    actions.push(action);
+    return route.fulfill({ json: { choices: topicRows(topics), confirmed: action === 'confirm' } });
+  });
+  for (const width of [320, 390, 768, 1440]) {
+    await page.setViewportSize({ width, height: 900 });
+    for (topics of [['pulsevinyl'], ['pulselift', 'pulsevinyl'], [...Object.keys(apps), 'blog', 'releases']]) {
+      const expected = topicRows(topics).map(row => row.name);
+      const html = confirmationEmail(topics, dummy).htmlContent.replaceAll(site + '/images/', baseURL + '/images/');
+      await page.goto('/');
+      await page.setContent(html);
+      await page.evaluate(() => document.fonts.ready);
+      assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), 'Email ' + width);
+      assert.deepEqual((await page.locator('strong').allTextContents()).slice(1), expected);
+      assert.ok(await page.evaluate(() => [...document.images].every(img => img.naturalWidth > 0)));
+      const path = await page.getByText('Confirm subscription', { exact: false }).getAttribute('href');
+      assert.equal(path, site + local);
+      actions.length = 0;
+      await page.goto(local);
+      const confirm = page.getByRole('button', { name: 'Confirm subscription' });
+      await confirm.waitFor();
+      assert.equal(page.url(), baseURL + '/updates/verify/');
+      assert.deepEqual(actions, ['review']);
+      assert.deepEqual(await page.locator('li strong').allTextContents(), expected);
+      assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), 'Review ' + width);
+      await confirm.click();
+      await page.getByText('Subscription confirmed.').waitFor();
+      assert.deepEqual(actions, ['review', 'confirm']);
+      assert.deepEqual(await page.locator('li strong').allTextContents(), expected);
+      assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), 'Confirmed ' + width);
+      assert.equal(await page.locator('script[src*="privacy-settings"]').count(), 0);
+    }
+    await page.reload();
+    await page.getByText('This link is no longer valid.').waitFor();
+    assert.equal(await page.getByRole('button').count(), 0);
+  }
   assert.deepEqual(errors, []);
-  console.log('PASS: mobile and desktop, 8 app defaults, 6 deep links, double opt-in UI, failed signup, privacy, 4 email layouts.');
+  console.log('PASS ' + engine.name() + ': mobile and desktop, 8 app defaults, 6 deep links, double opt-in UI, failed signup, privacy, personalized confirmation and 4 email layouts.');
 } finally {
   await browser.close();
 }

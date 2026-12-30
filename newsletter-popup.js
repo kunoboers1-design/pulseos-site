@@ -73,9 +73,15 @@
           method: 'POST', headers: { 'Content-Type': 'application/json' },
           body: JSON.stringify({ email: data.get('email'), apps: selectedApps, preferences })
         });
+        if (response.status === 429) {
+          message.textContent = 'Please check your inbox for a recent link or wait a little before trying again.';
+          return;
+        }
         const result = await response.json();
         if (!response.ok || !result.ok || !result.pending) throw new Error('subscribe-failed');
-        message.textContent = 'Check your inbox and click the confirmation link to finish signing up. If it’s missing, check your spam folder.';
+        message.textContent = result.personalized
+          ? 'Check your inbox. Open the link and confirm your topics on PulseOS within 24 hours. If it’s missing, check your spam folder.'
+          : 'Check your inbox and click the confirmation link to finish signing up. If it’s missing, check your spam folder.';
         if (result.simulated) {
           const link = document.createElement('a');
           link.href = '/updates/confirmed/';

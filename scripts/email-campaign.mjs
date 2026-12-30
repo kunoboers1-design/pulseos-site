@@ -26,7 +26,7 @@ async function main(args) {
   const mail = prepareCampaign(input, html, !create);
   const directory = new URL('.email-previews/', root);
   const file = new URL(mail.key + '.html', directory);
-  const preview = mail.html.replace('src="' + site + '/images/blog/', 'src="../.preview/images/blog/');
+  const preview = mail.html.replaceAll('src="' + site + '/images/', 'src="../.preview/images/');
   if (!create) {
     await mkdir(directory, { recursive: true });
     await writeFile(file, preview);

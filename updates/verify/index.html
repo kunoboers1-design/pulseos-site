@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <meta name="referrer" content="no-referrer">
+  <title>Confirm your email choices — PulseOS</title>
+  <link rel="icon" href="/pulseos-logo.png">
+  <link rel="stylesheet" href="/fonts/pulseos.css">
+  <link rel="stylesheet" href="/updates/verify/choices.css">
+  <script defer src="/updates/verify/choices.js"></script>
+</head>
+<body>
+  <main>
+    <header>
+      <a href="/" aria-label="PulseOS home">PULSE<span>OS</span></a>
+      <img alt="" src="/images/updates-mail.png" width="26" height="26" id="mail">
+      <svg hidden id="check" aria-hidden="true" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.5"/><path d="m7.5 12 3 3 6-6"/></svg>
+    </header>
+    <div role="status" aria-atomic="true">
+      <h1>Confirm your email choices</h1>
+      <p id="lead">Open the link in your confirmation email to review your topics.</p>
+    </div>
+    <noscript>Please enable JavaScript and reopen the link to confirm.</noscript>
+    <ul hidden aria-label="Selected topics"></ul>
+    <button hidden type="button">Confirm subscription <span aria-hidden="true">→</span></button>
+    <p id="note" hidden></p>
+    <footer>
+      <a id="restart" hidden href="/#email-updates">Request a new link</a>
+      <a href="/privacy/#email-preferences">Email preferences &amp; privacy</a>
+    </footer>
+  </main>
+</body>
+</html>
