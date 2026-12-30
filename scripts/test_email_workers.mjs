@@ -92,9 +92,12 @@ try {
   requests.length = 0;
   assert.deepEqual(await (await submit(token, url, check)).json(), {
     lists: { status: 200, complete: true }, template: { status: 200, active: true, link: true },
-    emptyRequest: { status, code: 'invalid_parameter', categories: ['template', 'inactive'] }
+    withoutEmail: { status, code: 'invalid_parameter', categories: ['template', 'inactive'] }
   });
-  assert.deepEqual(requests.filter(req => req.method === 'POST'), [{ url: endpoint, method: 'POST', body: '{}' }]);
+  assert.deepEqual(requests.filter(req => req.method === 'POST'), [{ url: endpoint, method: 'POST', body: JSON.stringify({
+    includeListIds: Object.values(mapping), templateId: 88,
+    redirectionUrl: origin + '/updates/confirmed/', contactPixelTrackingConsent: false
+  }) }]);
   assert.equal(requests.length, 3);
   status = 503;
   assert.deepEqual((await (await submit(token)).json()).diagnostic, { status, code: 'other', categories: [] });

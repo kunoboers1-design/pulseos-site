@@ -6,6 +6,10 @@ import { apps, isId, listIdsFor } from '../../server/email-updates/topics.mjs';
 const origin = 'https://pulseos.eu';
 const brevo = 'https://api.brevo.com/v3';
 const confirmation = brevo + '/contacts/doubleOptinConfirmation';
+const confirmationOptions = (includeListIds, templateId) => ({
+  includeListIds, templateId: Number(templateId),
+  redirectionUrl: origin + '/updates/confirmed/', contactPixelTrackingConsent: false
+});
 const preferences = new Set(['updates', 'releases', 'blog']);
 const reply = (status, body) => Response.json(body, { status, headers: {
   'Access-Control-Allow-Origin': origin, 'Cache-Control': 'no-store'
@@ -49,25 +53,25 @@ async function checkConfiguration(env) {
   let ids;
   try { ids = listIdsFor(env, [...Object.keys(apps), 'releases', 'blog']); } catch { return unavailable(); }
   const options = { headers: { 'api-key': env.BREVO_TOPICS_API_KEY, 'Content-Type': 'application/json' }, redirect: 'manual' };
-  const check = async (target, summarize, method = 'GET') => {
+  const check = async (target, summarize, optionsForPost) => {
     try {
       const response = await fetch(target, {
-        ...options, signal: AbortSignal.timeout(8000), method,
-        ...(method === 'POST' && { body: '{}' })
+        ...options, signal: AbortSignal.timeout(8000),
+        ...(optionsForPost && { method: 'POST', body: JSON.stringify(optionsForPost) })
       });
       if (!response.ok) return diagnostic(response);
       return { status: response.status, ...summarize(await response.json().catch(() => null)) };
     } catch { return diagnostic(); }
   };
-  // Comment NL: Het lege object mist alle verplichte velden. Brevo kan zo geen contact of mail aanmaken.
-  const [lists, template, emptyRequest] = await Promise.all([
+  // Comment NL: Laat het verplichte adres weg. Zo testen we de echte lijsten en instellingen zonder ontvanger.
+  const [lists, template, withoutEmail] = await Promise.all([
     check(brevo + '/contacts/lists?limit=50', data => ({ complete: ids.every(id => data?.lists?.some(item => item.id === id)) })),
     check(brevo + '/smtp/templates/' + templateId, data => ({
       active: data?.isActive === true, link: /{{\s*params\.DOIurl\s*}}/.test(data?.htmlContent || '')
     })),
-    check(confirmation, () => ({}), 'POST')
+    check(confirmation, () => ({}), confirmationOptions(ids, templateId))
   ]);
-  return reply(200, { lists, template, emptyRequest });
+  return reply(200, { lists, template, withoutEmail });
 }
 
 // MARK: - Aanvraag bevestigingsmail
@@ -119,10 +123,7 @@ export async function onRequestPost({ request, env }) {
     const response = await fetch(confirmation, {
       method: 'POST', redirect: 'manual',
       headers: { 'Content-Type': 'application/json', 'api-key': apiKey },
-      body: JSON.stringify({
-        email, includeListIds, templateId: Number(templateId),
-        redirectionUrl: origin + '/updates/confirmed/', contactPixelTrackingConsent: false
-      }),
+      body: JSON.stringify({ email, ...confirmationOptions(includeListIds, templateId) }),
       signal: AbortSignal.timeout(10000)
     });
     if (response.status === 201) return reply(202, { ok: true, pending: true });
