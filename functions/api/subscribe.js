@@ -1,5 +1,6 @@
 // MARK: - Nieuwsbriefaanmelding
 // Comment NL: Alleen Brevo kan een inschrijving bevestigen. We verwijderen geen lijsten en heffen geen blokkades op.
+import { authorized } from '../../server/email-updates/authorization.mjs';
 import { apps, isId, listIdsFor } from '../../server/email-updates/topics.mjs';
 
 const origin = 'https://pulseos.eu';
@@ -9,12 +10,45 @@ const reply = (status, body) => Response.json(body, { status, headers: {
 } });
 const unavailable = () => reply(503, { error: 'Subscriptions are temporarily unavailable' });
 
+// MARK: - Afgeschermde foutcontrole
+// Comment NL: Alleen vaste codes en categorieën teruggeven. Een fout van de provider kan persoonsgegevens bevatten.
+const codes = new Set([
+  'invalid_parameter', 'missing_parameter', 'out_of_range', 'unauthorized', 'document_not_found',
+  'method_not_allowed', 'not_enough_credits', 'duplicate_parameter', 'duplicate_request',
+  'account_under_validation', 'permission_denied', 'forbidden', 'not_acceptable', 'too_many_requests'
+]);
+const categories = {
+  template: /template/i, sender: /sender|domain/i, link: /url|link|redirect/i, tag: /\btag\b/i,
+  list: /list/i, email: /email|e-mail/i, contact: /contact/i, duplicate: /already|exist|duplicate/i,
+  permission: /scope|permission|authori[sz]|access|api[ -]?key/i, inactive: /not active|inactive|not activated|disabled/i,
+  account: /account|validat|suspend/i, blocked: /block|blacklist/i, rate: /limit|too many|quota/i,
+  tracking: /consent|tracking/i, transactional: /transactional|smtp/i, optin: /opt[ -]?in|doi/i
+};
+async function failure(diagnose, response) {
+  const result = { error: 'Could not request confirmation. Please try again later.' };
+  if (diagnose) {
+    const body = response ? await response.json().catch(() => null) : null;
+    const message = typeof body?.message === 'string' ? body.message : '';
+    result.diagnostic = {
+      status: response?.status ?? 0,
+      code: response ? (codes.has(body?.code) ? body.code : 'other') : 'network',
+      categories: Object.keys(categories).filter(key => categories[key].test(message))
+    };
+  }
+  return reply(502, result);
+}
+
+// MARK: - Aanvraag bevestigingsmail
 export async function onRequestPost({ request, env }) {
   if (request.headers.has('Origin') && ![origin, new URL(request.url).origin].includes(request.headers.get('Origin'))) {
     return reply(403, { error: 'Invalid origin' });
   }
   if (!/^application\/json(?:;|$)/i.test(request.headers.get('Content-Type') || '')) {
     return reply(415, { error: 'Expected JSON' });
+  }
+  const diagnose = request.headers.has('Authorization');
+  if (diagnose && !await authorized(request, env.BREVO_DRAFT_TOKEN_SHA256, origin)) {
+    return reply(403, { error: 'Forbidden' });
   }
   let body;
   try { body = await request.json(); } catch { return reply(400, { error: 'Invalid request' }); }
@@ -59,10 +93,10 @@ export async function onRequestPost({ request, env }) {
       signal: AbortSignal.timeout(10000)
     });
     if (response.status === 201) return reply(202, { ok: true, pending: true });
+    return failure(diagnose, response);
   } catch {
-    // Comment NL: Geen providerantwoord, adres of foutdetails terugsturen of loggen.
+    return failure(diagnose);
   }
-  return reply(502, { error: 'Could not request confirmation. Please try again later.' });
 }
 
 export async function onRequestOptions() {

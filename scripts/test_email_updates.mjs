@@ -19,7 +19,7 @@ const env = {
   BREVO_UPDATE_FORM_ID: 'z'.repeat(24), BREVO_SENDER_EMAIL: 'support@pulseos.eu'
 };
 const request = (path, body, token = '') => new Request('https://pulseos.eu/api/' + path, {
-  method: 'POST', headers: { 'Content-Type': 'application/json', Authorization: 'Bearer ' + token },
+  method: 'POST', headers: { 'Content-Type': 'application/json', ...(token && { Authorization: 'Bearer ' + token }) },
   body: JSON.stringify(body)
 });
 const email = 'reader@example.invalid';

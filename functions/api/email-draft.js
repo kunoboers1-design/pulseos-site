@@ -1,6 +1,7 @@
 // MARK: - Beveiligde concepten
 // Comment NL: De aanroeper kiest geen ontvangers, HTML, afzender of verzendtijd.
 // Alleen de productiehost mag van een gecontroleerde pagina een Brevo-concept maken.
+import { authorized } from '../../server/email-updates/authorization.mjs';
 import { fingerprint, prepareCampaign, sourcePath } from '../../server/email-updates/campaign.mjs';
 import { isId, listIdsFor } from '../../server/email-updates/topics.mjs';
 import { site } from '../../server/email-updates/templates.mjs';
@@ -9,18 +10,6 @@ const endpoint = 'https://api.brevo.com/v3/emailCampaigns';
 const reply = (status, result) => Response.json(result, { status, headers: { 'Cache-Control': 'no-store' } });
 const duplicate = () => reply(409, { error: 'already_reserved_or_created' });
 const unavailable = () => reply(503, { error: 'configuration_unavailable' });
-
-// Comment NL: De geheime toegangscode blijft lokaal. Cloudflare vergelijkt alleen de controlewaarde.
-async function authorized(request, expected) {
-  if (!/^[a-f0-9]{64}$/.test(expected || '') || new URL(request.url).origin !== site) return false;
-  const header = request.headers.get('Authorization') || '';
-  if (!/^Bearer [a-zA-Z0-9_-]{32,128}$/.test(header)) return false;
-  const bytes = new TextEncoder().encode(header.slice(7));
-  const hash = new Uint8Array(await crypto.subtle.digest('SHA-256', bytes));
-  let difference = 0;
-  for (let i = 0; i < hash.length; i++) difference |= hash[i] ^ parseInt(expected.slice(i * 2, i * 2 + 2), 16);
-  return difference === 0;
-}
 
 // MARK: - Livecontrole en bestaande campagnes
 // Comment NL: Pages ondersteunt 'manual' op onze compatibiliteitsdatum. De statuscontroles wijzen omleidingen af.
@@ -46,7 +35,7 @@ async function exists(headers, tag, name) {
 }
 
 export async function onRequestPost({ request, env }) {
-  if (!await authorized(request, env.BREVO_DRAFT_TOKEN_SHA256)) return reply(404, { error: 'not_found' });
+  if (!await authorized(request, env.BREVO_DRAFT_TOKEN_SHA256, site)) return reply(404, { error: 'not_found' });
   const sender = isId(env.BREVO_SENDER_ID) ? { id: Number(env.BREVO_SENDER_ID) }
     : env.BREVO_SENDER_EMAIL === 'support@pulseos.eu' ? { email: env.BREVO_SENDER_EMAIL, name: 'PulseOS' } : null;
   if (!env.BREVO_TOPICS_API_KEY || !sender || !/^[a-zA-Z0-9]{24}$/.test(env.BREVO_UPDATE_FORM_ID || '') ||
