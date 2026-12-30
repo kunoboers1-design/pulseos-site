@@ -48,8 +48,9 @@ export async function onRequestPost({ request, env }) {
   let includeListIds;
   try { includeListIds = legacy ? [Number(env.BREVO_LIST_ID)] : listIdsFor(env, topics); } catch { return unavailable(); }
   try {
+    // Comment NL: Pages accepteert 'manual' op onze compatibiliteitsdatum. Volg geen omleiding met de sleutel of het adres.
     const response = await fetch('https://api.brevo.com/v3/contacts/doubleOptinConfirmation', {
-      method: 'POST', redirect: 'error',
+      method: 'POST', redirect: 'manual',
       headers: { 'Content-Type': 'application/json', 'api-key': apiKey },
       body: JSON.stringify({
         email, includeListIds, templateId: Number(templateId),
@@ -66,6 +67,7 @@ export async function onRequestPost({ request, env }) {
 
 export async function onRequestOptions() {
   return new Response(null, { headers: {
+    'Allow': 'POST, OPTIONS',
     'Access-Control-Allow-Origin': origin,
     'Access-Control-Allow-Methods': 'POST, OPTIONS',
     'Access-Control-Allow-Headers': 'Content-Type'

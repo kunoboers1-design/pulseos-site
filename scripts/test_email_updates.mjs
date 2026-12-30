@@ -33,6 +33,7 @@ let remote = [];
 let timeout = false;
 const unexpected = [];
 globalThis.fetch = async (url, init) => {
+  assert.equal(init.redirect, 'manual');
   if (offline) throw new Error('Fake failure ' + env.BREVO_TOPICS_API_KEY);
   if (url.startsWith('https://itunes.apple.com/lookup?') && !init.headers) {
     return Response.json({ results: [{ trackId: Number(new URL(url).searchParams.get('id')), version: live }] });

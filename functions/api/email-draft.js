@@ -23,9 +23,10 @@ async function authorized(request, expected) {
 }
 
 // MARK: - Livecontrole en bestaande campagnes
+// Comment NL: Pages ondersteunt 'manual' op onze compatibiliteitsdatum. De statuscontroles wijzen omleidingen af.
 async function isLive(trackId, version) {
   const response = await fetch(`https://itunes.apple.com/lookup?id=${trackId}&country=nl`,
-    { redirect: 'error', signal: AbortSignal.timeout(10000) });
+    { redirect: 'manual', signal: AbortSignal.timeout(10000) });
   if (!response.ok) return false;
   const { results } = await response.json();
   return results?.length === 1 && String(results[0].trackId) === trackId && results[0].version === version;
@@ -34,7 +35,7 @@ async function isLive(trackId, version) {
 async function exists(headers, tag, name) {
   for (let offset = 0; ; offset += 100) {
     const response = await fetch(`${endpoint}?limit=100&offset=${offset}&excludeHtmlContent=true`,
-      { headers, redirect: 'error', signal: AbortSignal.timeout(10000) });
+      { headers, redirect: 'manual', signal: AbortSignal.timeout(10000) });
     if (!response.ok) throw new Error('Campaign lookup failed');
     const { campaigns = [], count } = await response.json();
     if (!Number.isSafeInteger(count) || count < 0 || !Array.isArray(campaigns)) throw new Error('Invalid list');
@@ -91,7 +92,7 @@ export async function onRequestPost({ request, env }) {
   // Comment NL: Na een time-out blijft de reservering staan tot handmatige controle in Brevo.
   try {
     const created = await fetch(endpoint, {
-      method: 'POST', headers, redirect: 'error', signal: AbortSignal.timeout(12000),
+      method: 'POST', headers, redirect: 'manual', signal: AbortSignal.timeout(12000),
       body: JSON.stringify({
         name, tag, sender, subject: mail.subject,
         htmlContent: mail.html, recipients: { listIds }, updateFormId: env.BREVO_UPDATE_FORM_ID
