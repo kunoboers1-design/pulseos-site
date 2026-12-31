@@ -1,14 +1,37 @@
 import { canonicalPath, friendsAccess, needsAccess } from '../server/pulsefx-access/gate.mjs';
 
+// MARK: - Openbare voorkeursadressen
+// Comment NL: Beperk oude adressen tot de hoofdpagina's. Subpaden, API's en andere
+// campagnes houden hun eigen bestemming en parameters.
+function publicRedirect(url) {
+  const path = url.pathname;
+  let target = path;
+  if (/^\/pulseos\/?$/i.test(path)) target = '/';
+  if (/^\/pulsewiish\/?$/i.test(path)) target = '/pulsewiish/';
+
+  // Comment NL: Alleen de twee volledig herkende AppAgg-links uit Search Console.
+  if ((path === '/pulsefx/' || path === '/pulsesidequest/') && url.search) {
+    const params = url.searchParams;
+    if ([...params].length === 4 && params.get('from') === 'AppAgg.com'
+      && params.get('utm_source') === 'AppAgg.com' && params.get('utm_campaign') === 'AppAgg.com'
+      && params.get('utm_medium') === 'referral') return path;
+  }
+  return target === path ? null : target + url.search;
+}
+
 // MARK: - Centrale toegangscontrole vóór statische webapp en API-routes
 export async function onRequest(context) {
+  const url = new URL(context.request.url);
+  if (context.request.method === 'GET' || context.request.method === 'HEAD') {
+    const location = publicRedirect(url);
+    if (location) return new Response(null, { status: 301, headers: { Location: location } });
+  }
   const response = await friendsAccess(context);
   if (!response.headers.get('Content-Type')?.toLowerCase().startsWith('text/html')) return response;
 
   // Comment NL: De toegangspagina en iCloud behouden hun eigen strengere regels.
   const page = new Response(response.body, response);
   page.headers.append('Cache-Control', 'no-transform');
-  const url = new URL(context.request.url);
   if (needsAccess(url.pathname) || canonicalPath(url.pathname)?.startsWith('/pulsefx/access')) {
     const cloud = /^\/pulsefx\/icloud(?:\/|$)/.test(canonicalPath(url.pathname) || '');
     page.headers.append('Content-Security-Policy', cloud ? "script-src 'self' https://cdn.apple-cloudkit.com" : "script-src 'self'");
